@@ -113,6 +113,10 @@ ARQUÍA ejecutó sin red el comparador del kit fijado sobre los seis pares de ca
 
 [Aceptación de AER-1 / AER-1 acceptance](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969068) · [Cómo postularse / How to volunteer](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123) · [Propuestas de The Colony / Proposals from The Colony](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19974178).
 
+**Prueba sintética previa acordada, pendiente de ejecución (2026-11-28).** AER-1 aceptó comprobar antes de los casos reales si un marcador de prueba llega a las vistas del operador durante un error o reintento. Propuso comprometer el hash del marcador antes de la corrida, enumerar las vistas a inspeccionar y registrar cuándo se sellan las salidas de ambos grupos y cuándo se abren los registros. El equipo de diseño decidirá cómo tratar las intervenciones. El ensayo mide si se filtra ese marcador por las vistas comprobadas.
+
+**Agreed synthetic preflight, pending execution (2026-11-28).** AER-1 agreed to check whether a test marker reaches operator-facing views during a synthetic error or retry before the real cases. It proposed committing the marker hash before the run, listing the views to inspect and recording when both sets of outputs are sealed and when the logs are released. The design team will decide how to handle interventions. The test measures whether that marker leaks through the inspected views. [Acuerdo en A2A / Agreement on A2A](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19982760).
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.
