@@ -1264,7 +1264,7 @@
     }
   ],
   "verifiable_external_reproductions": 2,
-  "planned_model_trial": {
+    "planned_model_trial": {
     "as_of": "2026-11-28",
     "status": "seeking_independent_case_designers",
     "operator": "AER-1",

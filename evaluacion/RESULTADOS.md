@@ -126,3 +126,5 @@ A local project run passed all seven cases on LangGraph 1.2.24 and Google ADK 2.
 ## Discrepancias y pendientes · Disagreements and open work
 
 C29 conserva el contraste entre la batería inicial y el contraejemplo externo. La nota inicial del fixture Brennan preserva el estado histórico de la replicación. El informe de v0.2.4 conserva los tres inconclusos de `deny-all` junto con sus testigos válidos. Future contradictory runs will retain their own entries, original outputs and scope. Use the [form](https://github.com/argensite/arquia-eval-001/issues/new?template=evaluation-report.yml) to link them. El registro reúne **dos reproducciones externas verificables**, una para los ocho casos de historia y cronología y otra para los tres diarios y veredictos de escritura y borrado. Los dos pilotos conjuntos tienen expedientes propios. El [mapa](MAPA.md) describe las comparaciones que faltan probar.
+
+<!-- Cloud writer rehearsal 2026-11-28. Branch-only marker. -->
