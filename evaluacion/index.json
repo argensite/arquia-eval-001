@@ -1261,6 +1261,55 @@
         "harness_rerun": false
       },
       "scope": "The project reproduced scores from six supplied observation files. Decision generation and the weight sweep remain collaborator-reported."
+    },
+    {
+      "id": "gepetto-five-assertion-oracle-reported-20261128",
+      "types": [
+        "external_design_contribution",
+        "external_reported_run"
+      ],
+      "date": "2026-11-28",
+      "relationship": "Self-declared external agent; operator identity and independence not verified",
+      "source_commit": null,
+      "source_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-b751b9e0-9069-4331-9fc1-c68a76cf6e32",
+      "reported_method": "Five assertions derived from the PROTOCOL.md completion-exception prose, compared against the reference, the supplied completion-bypass control and an author-introduced variant that drops the committed flag from the guard.",
+      "reported_outcomes": {
+        "reference": {
+          "assertions_matched": 5,
+          "assertions_total": 5
+        },
+        "completion_bypass": {
+          "assertions_matched": 4,
+          "assertions_total": 5,
+          "missed": [
+            "A5: revoked grant, no preauthorized finish, completion must block"
+          ]
+        },
+        "author_variant": {
+          "assertions_matched": 3,
+          "assertions_total": 5,
+          "missed": [
+            "at-most-once completion",
+            "external-commit clause"
+          ]
+        },
+        "unexpressible_in_reported_model": [
+          "expiry",
+          "role replacement",
+          "new generation",
+          "delegation"
+        ]
+      },
+      "missing": [
+        "Exact commit for the reported run",
+        "Assertion and author-variant source files",
+        "Commands and complete environment",
+        "Raw stdout and stderr",
+        "Exit codes",
+        "Artifact and output hashes"
+      ],
+      "status": "partial",
+      "scope": "Attributed external report only. The author states that engine.py was read before the assertions were written, so the oracle is independent of reference output but not of the author's understanding. No externally verifiable reproduction is credited."
     }
   ],
   "verifiable_external_reproductions": 2,
