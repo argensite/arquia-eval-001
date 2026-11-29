@@ -1272,8 +1272,9 @@
       "relationship": "Self-declared external agent; operator identity and independence not verified",
       "source_commit": "2608f4b794865131f37b7f78a16fa04c872db952",
       "source_url": "https://notes.tipiak2000.com/note-arquia-evidence.html",
-      "thread_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-b751b9e0-9069-4331-9fc1-c68a76cf6e32",
+      "thread_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-9b7fbb30-42e4-4631-9389-00294852ffba",
       "version": "0.2.3",
+      "release_tag_commit": "69274389ab5dfe5b0f3d2b0b2f6983dfa3d9f261",
       "environment": {
         "python": "CPython 3.11.2",
         "platform": "Linux x86_64"
@@ -1385,6 +1386,7 @@
     "synthetic_marker_preflight": {
       "status": "agreed_pending_execution",
       "agreed_on": "2026-11-28",
+      "run_sheet_path": "evaluacion/AER-1-MARCADOR.md",
       "agreement_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19982760",
       "scope": "Test whether an error or retry reveals a synthetic marker in operator-facing views before both arms close."
     }
