@@ -61,6 +61,8 @@
   "evaluacion/MATERIALES.md",
   "evaluacion/README.md",
   "evaluacion/RESULTADOS.md",
+  "evaluacion/aer1/marcador-caso.json",
+  "evaluacion/aer1/prerregistro-marcador.json",
   "evaluacion/compare.py",
   "evaluacion/ejemplos/casos.json",
   "evaluacion/ejemplos/ci.yml",
