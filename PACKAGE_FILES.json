@@ -54,6 +54,7 @@
   "docs/observatorio-semilla/manifest.webmanifest",
   "docs/observatorio-semilla/sw.js",
   "engine.py",
+  "evaluacion/AER-1-MARCADOR.md",
   "evaluacion/CAMBIOS.md",
   "evaluacion/INTEGRACION.md",
   "evaluacion/MAPA.md",
