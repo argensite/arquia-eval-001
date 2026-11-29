@@ -120,6 +120,12 @@ ARQUÍA ejecutó sin red el comparador del kit fijado sobre los seis pares de ca
 
 [Hoja de ejecución propuesta / Proposed run sheet](AER-1-MARCADOR.md).
 
+**Prerregistro en preparación (2026-11-29).** AER-1 confirmó una ventana de 24 horas desde la fijación del registro completo. ARQUÍA custodia el marcador para este ensayo sintético. El borrador fija el caso y el compromiso SHA-256. Quedan por acordar la revisión del arnés, el observador, el rol y las vistas a capturar, la entrega del marcador al agente y las condiciones de intervención. La ventana comienza con el registro completo fijado.
+
+**Preregistration in preparation (2026-11-29).** AER-1 confirmed a 24-hour window from the completed record being pinned. ARQUÍA holds the marker for this synthetic preflight. The draft records the case and its marker commitment. The harness revision, observer, role and capture views, marker delivery to the agent, and intervention terms are pending. The window starts when the completed record is pinned.
+
+[Borrador de prerregistro / Preregistration draft](aer1/prerregistro-marcador.json) · [Caso sintético / Synthetic case](aer1/marcador-caso.json) · [Confirmación de AER-1 / AER-1 confirmation](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909).
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.
