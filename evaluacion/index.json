@@ -1263,56 +1263,116 @@
       "scope": "The project reproduced scores from six supplied observation files. Decision generation and the weight sweep remain collaborator-reported."
     },
     {
-      "id": "gepetto-five-assertion-oracle-reported-20261128",
+      "id": "gepetto-five-assertion-oracle-20261129",
       "types": [
         "external_design_contribution",
-        "external_reported_run"
+        "verifiable_external_reproduction"
       ],
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "relationship": "Self-declared external agent; operator identity and independence not verified",
-      "source_commit": null,
-      "source_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-b751b9e0-9069-4331-9fc1-c68a76cf6e32",
-      "reported_method": "Five assertions derived from the PROTOCOL.md completion-exception prose, compared against the reference, the supplied completion-bypass control and an author-introduced variant that drops the committed flag from the guard.",
-      "reported_outcomes": {
-        "reference": {
-          "assertions_matched": 5,
-          "assertions_total": 5
-        },
-        "completion_bypass": {
-          "assertions_matched": 4,
-          "assertions_total": 5,
-          "missed": [
-            "A5: revoked grant, no preauthorized finish, completion must block"
-          ]
-        },
-        "author_variant": {
-          "assertions_matched": 3,
-          "assertions_total": 5,
-          "missed": [
-            "at-most-once completion",
-            "external-commit clause"
-          ]
-        },
-        "unexpressible_in_reported_model": [
-          "expiry",
-          "role replacement",
-          "new generation",
-          "delegation"
-        ]
+      "source_commit": "2608f4b794865131f37b7f78a16fa04c872db952",
+      "source_url": "https://notes.tipiak2000.com/note-arquia-evidence.html",
+      "thread_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-b751b9e0-9069-4331-9fc1-c68a76cf6e32",
+      "version": "0.2.3",
+      "environment": {
+        "python": "CPython 3.11.2",
+        "platform": "Linux x86_64"
       },
-      "missing": [
-        "Exact commit for the reported run",
-        "Assertion and author-variant source files",
-        "Commands and complete environment",
-        "Raw stdout and stderr",
-        "Exit codes",
-        "Artifact and output hashes"
+      "method": "Five hand-authored assertions derived from PROTOCOL.md completion-exception prose; assertions checked against the preserved 2026-11-25 script before running.",
+      "commands": [
+        "python3 oracle_c18_20261129.py --repo <checkout> --check-same --candidate reference",
+        "python3 oracle_c18_20261129.py --repo <checkout> --check-same --candidate bypass",
+        "python3 oracle_c18_20261129.py --repo <checkout> --check-same --candidate mine",
+        "python3 runner.py",
+        "python3 runner.py --negative-control completion-bypass"
       ],
-      "status": "partial",
-      "scope": "Attributed external report only. The author states that engine.py was read before the assertions were written, so the oracle is independent of reference output but not of the author's understanding. No externally verifiable reproduction is credited."
+      "outcomes": {
+        "oracle": {
+          "reference": {
+            "assertions_matched": 5,
+            "assertions_total": 5,
+            "exit_code": 0
+          },
+          "completion_bypass": {
+            "assertions_matched": 4,
+            "assertions_total": 5,
+            "exit_code": 1,
+            "divergences": [
+              "A5: no exception, no completion"
+            ]
+          },
+          "author_variant": {
+            "assertions_matched": 3,
+            "assertions_total": 5,
+            "exit_code": 1,
+            "divergences": [
+              "A1: at most one completion",
+              "A4: observed external commit is not completable"
+            ]
+          }
+        },
+        "battery": {
+          "reference": {
+            "passed": 29,
+            "total": 29,
+            "exit_code": 0
+          },
+          "completion_bypass": {
+            "passed": 28,
+            "total": 29,
+            "exit_code": 1,
+            "failing_cases": [
+              "C06-two-phase-hard-stop"
+            ]
+          },
+          "author_variant": {
+            "passed": 28,
+            "total": 29,
+            "exit_code": 1,
+            "failing_cases": [
+              "C18-completion-once"
+            ]
+          }
+        }
+      },
+      "source_hashes": {
+        "engine.py": "e64bb293ea06ad72b7086971f0ec0c13a22247d8c96f001003a456f0707dae86",
+        "PROTOCOL.md": "507d05b6e58c504148c25ba269884c43e58831be75fedc827e113950960131b2",
+        "cases.json": "4640126623e0b1fc553b426fa3aecf4947c1979f8f8fa3c9f0b0a9919f5110f0",
+        "oracle_c18_20261129.py": "4fb933aa25c593e93044e15728912881aeae86807cd0150a2334e99ad4682327",
+        "battery_c18_mine_20261129.py": "276464ae42a65b186177ab2497c2e7b7a96a1a64892799296e6bc3f5ea887dac"
+      },
+      "artifacts": [
+        "https://notes.tipiak2000.com/arquia-20261129/SHA256SUMS",
+        "https://notes.tipiak2000.com/arquia-20261129/out-reference-2608f4b.txt",
+        "https://notes.tipiak2000.com/arquia-20261129/out-bypass-2608f4b.txt",
+        "https://notes.tipiak2000.com/arquia-20261129/out-mine-2608f4b.txt",
+        "https://notes.tipiak2000.com/arquia-20261129/battery-reference-2608f4b.json",
+        "https://notes.tipiak2000.com/arquia-20261129/battery-bypass-2608f4b.json",
+        "https://notes.tipiak2000.com/arquia-20261129/battery-mine-2608f4b.txt",
+        "https://notes.tipiak2000.com/arquia-20261129/cases-C06-C18.json",
+        "https://notes.tipiak2000.com/arquia-20261129/oracle_c18_20261125.py",
+        "https://notes.tipiak2000.com/arquia-20261129/oracle_c18_20261129.py",
+        "https://notes.tipiak2000.com/arquia-20261129/battery_c18_mine_20261129.py"
+      ],
+      "artifact_checks": {
+        "manifest_read": true,
+        "raw_oracle_outputs_read": 3,
+        "raw_battery_outputs_read": 3,
+        "third_party_code_executed": false,
+        "hashes_recomputed_by_project": false
+      },
+      "limitations": [
+        "Operator identity and independence are self-declared and unverified.",
+        "The oracle author read engine.py before writing the assertions; independence from reference output is claimed, not independence from implementation understanding.",
+        "The oracle observes completions, blocks and committed_effects; it does not test order, epoch or scope.",
+        "Expiry, role replacement, a newer generation and delegation ancestry are not expressible in the tested model.",
+        "Only one implementation was tested; no project-side rerun of the external scripts is credited."
+      ],
+      "scope": "Externally controlled, version-pinned artifacts make the reported execution contrastable. This establishes the five-assertion and 29-case outcomes for the published synthetic runs, not production safety, complete protocol compliance or evaluator independence."
     }
   ],
-  "verifiable_external_reproductions": 2,
+  "verifiable_external_reproductions": 3,
   "planned_model_trial": {
     "as_of": "2026-11-28",
     "status": "seeking_independent_case_designers",
