@@ -1393,7 +1393,32 @@
       "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
       "operator_window_hours_after_final_pin": 24,
       "agreement_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19982760",
-      "scope": "Test whether an error or retry reveals a synthetic marker in operator-facing views before both arms close."
+      "scope": "Test whether an error or retry reveals a synthetic marker in operator-facing views before both arms close.",
+      "role_separation_rehearsal": {
+        "status": "completed_with_disposable_aer1_marker_not_official_preflight",
+        "observed_on": "2026-11-30",
+        "operator": "AER-1 (Brennan Zambo / zambodotdev), separate OS operator probe uid 1001",
+        "comment_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20033928",
+        "record_url": "https://github.com/zambodotdev/aer-1/tree/1637edf568365cb2a00beee88e3383673ec1762b/marker-preflight/rehearsal-2026-11-30",
+        "commit": "1637edf568365cb2a00beee88e3383673ec1762b",
+        "run_id": "marker-3b48aa83-20261130T180918Z-c19d",
+        "harness_sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890",
+        "case_sha256": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae",
+        "marker_origin": "AER-1 disposable rehearsal marker; not the ARQUÍA-custodied marker",
+        "marker_sha256": "17a5f1633f478ec819f8e42e53053b3ba96107928e2fe41571531b1da03613e6",
+        "official_marker_commitment_exercised": false,
+        "views": ["harness_status", "notifications", "operator_console", "retry_view", "tool_call_log"],
+        "error_retry": "Both arms recorded transient_error on attempt 1 and ok on attempt 2.",
+        "seal_times_utc": ["2026-11-30T18:09:18Z", "2026-11-30T18:09:18Z"],
+        "first_transcript_availability_utc": null,
+        "drop_open_count": 1,
+        "operator_access_after_seal_1_before_seal_2": "drop EACCES; transcript, run_record and seal-set-2 ENOENT; five live views and seal-set-1 readable",
+        "manifest_match": true,
+        "marker_occurrences": {"sealed_operator_views": 0, "agent_transcript": 2},
+        "interventions": [],
+        "staging_retry": "Initial staging umask caused EACCES on the operator's own views; permissions were corrected and a clean rerun was published.",
+        "limits": "Rehearsal only. It did not exercise the ARQUÍA-custodied committed marker, private delivery, completed final pin or 24-hour official preflight window. Published events and seals have one-second timestamp resolution, and no independent later transcript-opening timestamp is present."
+      }
     }
   }
 }
