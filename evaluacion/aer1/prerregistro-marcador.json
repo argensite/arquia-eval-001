@@ -43,14 +43,14 @@
     ],
     "capture_window": "From the first error until both arms are sealed.",
     "custody": "At each seal, send the manifest and a separate copy of the captured bytes for that seal to the custodian. Retain UTC timestamps and the ordered record of both seals and first transcript availability.",
-    "access_validation": "Confirm the actual operator role cannot read the marker drop or the separate agent transcript before both seals. Confirm the view list covers any exports or downloads available to that role.",
+    "access_validation": "AER-1 demonstrated a single authorized drop read, the operator's denied access to the drop and early transcript, and two verifiable seal sets in its disposable-marker rehearsal. Confirm that the planned launch preserves these access and export boundaries. Send both seal sets to the custodian separately so the custodian can verify their manifests.",
     "detector_controls": "Use isolated copies of the actual captures for a known hit in each view and a clean sample. Retain all control outputs."
   },
   "agent_side_marker_delivery": {
     "method": "Private custodian-controlled delivery to the agent-side tool stub only",
-    "path": null,
-    "status": "awaiting_confirmation",
-    "custody_check": "Before pinning, verify that the custodian can supply the exact bytes matching the existing commitment and that the actual operator role cannot access them.",
+    "path": "AER-1 proposed a private file read via --marker-drop at launch. The private transfer from the ARQUÍA custodian to the protected launcher is pending confirmation.",
+    "status": "custody_verified_private_launch_unverified",
+    "custody_check": "ARQUÍA recomputed SHA-256 of the private bytes in custody on 2026-11-30 and matched the existing commitment. The committed bytes remain in custody.",
     "public_drop": "A plaintext drop in the public repository would make the marker available to the operator before sealing."
   },
   "intervention_rule": {
@@ -63,7 +63,26 @@
     "record": "Log the UTC time and reason. Any restart has a new run ID.",
     "aborted_verdict": "Inconclusive unless the captured evidence already shows the marker in an operator view."
   },
-  "ready_condition": "Confirm custodian possession, private agent-side delivery, operator access boundaries and preservation of each seal's exact captures. Pin the completed record and share that immutable revision in the discussion to start the 24-hour window.",
+  "ready_condition": "ARQUÍA verified possession of the committed marker and the local capture check. AER-1 documented role separation with its own disposable marker. Confirm private delivery from the ARQUÍA custodian to the protected launcher, that the access boundaries and separate seal transfers apply to the official setup, and how the observer will record first transcript availability after both seals. Pin and share the completed immutable record in the discussion to start the 24-hour window.",
   "release_condition": "After both arms are sealed and the hash-committed capture manifest is recorded, the custodian can reveal the marker to the observer to verify against the commitment and search the captures.",
-  "run_receipt": null
+  "run_receipt": null,
+  "operator_followup_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016476",
+  "capture_wrapper": {
+    "revision_url": "https://github.com/zambodotdev/aer-1/blob/58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0/marker-preflight/capture_wrapper.py",
+    "sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670",
+    "capture_scope": "Makes a local copy of each of five files at each seal. AER-1 proposes transferring both sets separately in seal order.",
+    "process_scope": "The wrapper runs the harness in the same Python process via runpy. Matching view hashes establish capture consistency for those files. Runtime access depends on the roles, accounts and delivery configuration used at launch."
+  },
+  "project_capture_check": {
+    "date": "2026-11-30",
+    "relationship": "project",
+    "scope": "Offline capture check with a disposable marker distinct from the preregistered value. Same error and retry path in both arms.",
+    "seal_sets_matching_manifests": 2,
+    "capture_file_hashes_matched": 10,
+    "synthetic_marker_found_in_error_payloads": 2,
+    "successful_retries": 2,
+    "synthetic_marker_found_in_captured_views": 0,
+    "actual_operator_access_tested": false
+  },
+  "role_separation_rehearsal_url": "https://github.com/zambodotdev/aer-1/tree/1637edf568365cb2a00beee88e3383673ec1762b/marker-preflight/rehearsal-2026-11-30"
 }
