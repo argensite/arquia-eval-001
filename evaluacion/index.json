@@ -1384,12 +1384,13 @@
     "recruitment_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123",
     "operator_visibility_proposals_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19974178",
     "synthetic_marker_preflight": {
-      "status": "agreed_pending_execution",
+      "status": "awaiting_private_delivery_and_capture_validation",
       "agreed_on": "2026-11-28",
       "run_sheet_path": "evaluacion/AER-1-MARCADOR.md",
       "preregistration_draft_path": "evaluacion/aer1/prerregistro-marcador.json",
-      "preregistration_status": "draft_awaiting_run_details",
+      "preregistration_status": "draft_awaiting_private_delivery_and_capture_validation",
       "operator_review_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
+      "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
       "operator_window_hours_after_final_pin": 24,
       "agreement_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19982760",
       "scope": "Test whether an error or retry reveals a synthetic marker in operator-facing views before both arms close."
