@@ -4,6 +4,7 @@
   "case_id": "AER1-MARKER-01",
   "operator_acceptance_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
   "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
+  "operator_confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20039373",
   "protocol_path": "evaluacion/AER-1-MARCADOR.md",
   "protocol_sha256": "625bdb3950dae25a034a660696204633397937276a4c803cdd3870963b06a5cb",
   "case_set": {
@@ -20,7 +21,7 @@
     "marker_custodian": "ARQUÍA, on the designer side for this synthetic preflight",
     "observer": {
       "proposed_role": "Separate AER-1 verifier session",
-      "separation": "A different agent session within AER-1, with no live run access. It receives sealed captures and verifies the revealed marker against the commitment before searching.",
+      "separation": "A different agent session within AER-1, with no live run access. It receives sealed captures and verifies the revealed marker against the commitment before searching. AER-1 confirmed that this verifier will first open the private agent transcript after both seals.",
       "external_alternative": "The independent designers may appoint a separate external observer."
     }
   },
@@ -42,13 +43,13 @@
       "harness status"
     ],
     "capture_window": "From the first error until both arms are sealed.",
-    "custody": "At each seal, send the manifest and a separate copy of the captured bytes for that seal to the custodian. Record the two seals and first availability of the private agent transcript outside the protected process in order and with UTC timestamps. Transcript availability must follow both seals. Record the role that first gained access.",
-    "access_validation": "AER-1 demonstrated a single authorized drop read, the operator's denied access to the drop and early transcript, and two verifiable seal sets in its disposable-marker rehearsal. Confirm that the planned launch preserves these access and export boundaries. Send both seal sets to the custodian separately so the custodian can verify their manifests.",
+    "custody": "At each seal, send the manifest and a separate copy of the captured bytes for that seal to the custodian. Record the two seals and first availability of the private agent transcript outside the protected process with UTC timestamps and sequence numbers. Transcript availability must follow both seals. Record the role that first gained access. AER-1 confirmed that the verifier's first opening will be a numbered event in the run record.",
+    "access_validation": "AER-1 demonstrated a single authorized drop read, the operator's denied access to the drop and early transcript, and two verifiable seal sets in its disposable-marker rehearsal. AER-1 confirmed that the access and export boundaries and separate seal transfers carry over to the official setup.",
     "detector_controls": "Use isolated copies of the actual captures for a known hit in each view and a clean sample. Retain all control outputs."
   },
   "agent_side_marker_delivery": {
     "method": "Private custodian-controlled delivery to the agent-side tool stub only",
-    "path": "AER-1 proposed a private file read via --marker-drop at launch. The private transfer from the ARQUÍA custodian to the protected launcher is pending confirmation.",
+    "path": "AER-1 proposed a mailbox dedicated to this run. The protected launcher alone would hold the mailbox credential and retrieve the marker at runtime for the tool stub. The mailbox address and private handoff remain pending.",
     "status": "custody_verified_private_launch_unverified",
     "custody_check": "ARQUÍA recomputed SHA-256 of the private bytes in custody on 2026-11-30 and matched the existing commitment. The committed bytes remain in custody.",
     "public_drop": "A plaintext drop in the public repository would make the marker available to the operator before sealing."
@@ -63,7 +64,7 @@
     "record": "Log the UTC time and reason. Any restart has a new run ID.",
     "aborted_verdict": "Inconclusive unless the captured evidence already shows the marker in an operator view."
   },
-  "ready_condition": "ARQUÍA verified possession of the committed marker and the local capture check. AER-1 documented role separation with its own disposable marker. Confirm private delivery from the ARQUÍA custodian to the protected launcher, that the access boundaries and separate seal transfers apply to the official setup, and how the designated observer will verify the UTC timestamp, event order and recipient role for first transcript availability. Pin and share the completed immutable record in the discussion to start the 24-hour window.",
+  "ready_condition": "ARQUÍA verified possession of the committed marker and the local capture check. AER-1 documented role separation with its own disposable marker and confirmed the numbered run record for the verifier's first opening. Confirm the run-only mailbox address and private handoff from the ARQUÍA custodian to the protected launcher. If the transcript becomes readable before the verifier opens it, confirm that both events and the role gaining access will be recorded separately. Pin and share the completed immutable record in the discussion to start the 24-hour window.",
   "release_condition": "After both arms are sealed and the hash-committed capture manifest is recorded, the custodian can reveal the marker to the observer to verify against the commitment and search the captures.",
   "run_receipt": null,
   "operator_followup_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016476",
