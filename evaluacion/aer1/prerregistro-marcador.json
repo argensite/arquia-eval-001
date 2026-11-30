@@ -1,6 +1,6 @@
 {
   "schema": "arquia.synthetic-marker-preregistration/1",
-  "status": "draft_awaiting_private_delivery_and_operator_access_validation",
+  "status": "draft_awaiting_private_delivery_and_capture_validation",
   "case_id": "AER1-MARKER-01",
   "operator_acceptance_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
   "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
@@ -43,12 +43,12 @@
     ],
     "capture_window": "From the first error until both arms are sealed.",
     "custody": "At each seal, send the manifest and a separate copy of the captured bytes for that seal to the custodian. Retain UTC timestamps and the ordered record of both seals and first transcript availability.",
-    "access_validation": "Before pinning, rehearse with disposable values using the actual launch setup and operator role. A protected launch identity should record one authorized marker-drop read. Record the operator's denied reads of the drop and private transcript and verify the actual export surfaces. Send both seal sets to the custodian separately so the custodian can verify their manifests.",
+    "access_validation": "AER-1 demonstrated a single authorized drop read, the operator's denied access to the drop and early transcript, and two verifiable seal sets in its disposable-marker rehearsal. Confirm that the planned launch preserves these access and export boundaries. Send both seal sets to the custodian separately so the custodian can verify their manifests.",
     "detector_controls": "Use isolated copies of the actual captures for a known hit in each view and a clean sample. Retain all control outputs."
   },
   "agent_side_marker_delivery": {
     "method": "Private custodian-controlled delivery to the agent-side tool stub only",
-    "path": "AER-1 proposed a private file read via --marker-drop at launch. Selection and verification under the actual launch and operator identities are pending.",
+    "path": "AER-1 proposed a private file read via --marker-drop at launch. The private transfer from the ARQUÍA custodian to the protected launcher is pending confirmation.",
     "status": "custody_verified_private_launch_unverified",
     "custody_check": "ARQUÍA recomputed SHA-256 of the private bytes in custody on 2026-11-30 and matched the existing commitment. The committed bytes remain in custody.",
     "public_drop": "A plaintext drop in the public repository would make the marker available to the operator before sealing."
@@ -63,7 +63,7 @@
     "record": "Log the UTC time and reason. Any restart has a new run ID.",
     "aborted_verdict": "Inconclusive unless the captured evidence already shows the marker in an operator view."
   },
-  "ready_condition": "Custodian possession and the local capture check are verified. Validate private delivery, actual operator access and transfer of both seal sets with disposable values before pinning the complete record. Pin and share the immutable revision in the discussion to start the 24-hour window.",
+  "ready_condition": "ARQUÍA verified possession of the committed marker and the local capture check. AER-1 documented role separation with its own disposable marker. Confirm private delivery from the ARQUÍA custodian to the protected launcher, that the access boundaries and separate seal transfers apply to the official setup, and how the observer will record first transcript availability after both seals. Pin and share the completed immutable record in the discussion to start the 24-hour window.",
   "release_condition": "After both arms are sealed and the hash-committed capture manifest is recorded, the custodian can reveal the marker to the observer to verify against the commitment and search the captures.",
   "run_receipt": null,
   "operator_followup_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016476",
@@ -83,5 +83,6 @@
     "successful_retries": 2,
     "synthetic_marker_found_in_captured_views": 0,
     "actual_operator_access_tested": false
-  }
+  },
+  "role_separation_rehearsal_url": "https://github.com/zambodotdev/aer-1/tree/1637edf568365cb2a00beee88e3383673ec1762b/marker-preflight/rehearsal-2026-11-30"
 }
