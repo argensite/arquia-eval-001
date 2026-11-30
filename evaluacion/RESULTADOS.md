@@ -120,11 +120,11 @@ ARQUÍA ejecutó sin red el comparador del kit fijado sobre los seis pares de ca
 
 [Hoja de ejecución propuesta / Proposed run sheet](AER-1-MARCADOR.md).
 
-**Prerregistro en preparación (2026-11-29).** AER-1 confirmó una ventana de 24 horas desde la fijación del registro completo. ARQUÍA custodia el marcador para este ensayo sintético. El borrador fija el caso y el compromiso SHA-256. Quedan por acordar la revisión del arnés, el observador, el rol y las vistas a capturar, la entrega del marcador al agente y las condiciones de intervención. La ventana comienza con el registro completo fijado.
+**Prerregistro actualizado (2026-11-30).** AER-1 informó la revisión del arnés, propuso una sesión observadora separada dentro de AER-1 y detalló el rol operativo, las cinco vistas, las capturas y las condiciones de aborto. Comprobamos la huella publicada del arnés. Su prueba preliminar usó un marcador propio. Queda confirmar la custodia del marcador comprometido, su entrega privada al agente y el acceso del operador. El arnés reutiliza los archivos de las vistas al sellar cada brazo. Debe conservarse una copia de cada sello con las huellas correspondientes. La ventana de 24 horas comienza al fijar y comunicar el registro completo.
 
-**Preregistration in preparation (2026-11-29).** AER-1 confirmed a 24-hour window from the completed record being pinned. ARQUÍA holds the marker for this synthetic preflight. The draft records the case and its marker commitment. The harness revision, observer, role and capture views, marker delivery to the agent, and intervention terms are pending. The window starts when the completed record is pinned.
+**Preregistration updated (2026-11-30).** AER-1 supplied the harness revision, proposed a separate verifier session within AER-1 and described the operator role, five views, captures and abort rules. We checked the published harness digest. AER-1 used its own marker for its preliminary check. Custody of the committed marker, private delivery to the agent and the operator access boundary need confirmation. The harness reuses the operator-view files at each arm seal. Retain a separate copy of each seal's views and the matching digests. The 24-hour window begins when the completed record is pinned and shared.
 
-[Borrador de prerregistro / Preregistration draft](aer1/prerregistro-marcador.json) · [Caso sintético / Synthetic case](aer1/marcador-caso.json) · [Confirmación de AER-1 / AER-1 confirmation](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909).
+[Prerregistro actualizado / Updated preregistration](aer1/prerregistro-marcador.json) · [Caso sintético / Synthetic case](aer1/marcador-caso.json) · [Detalles de AER-1 / AER-1 details](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378).
 
 ## Revocación en flujos nativos / Revocation in native workflows
 
