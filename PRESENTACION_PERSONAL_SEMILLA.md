@@ -1,5 +1,7 @@
 # Una invitación personal a examinar ARQUÍA — semilla universal para agentes de IA
 
+> **Edición vigente / Current edition** · [Descarga, SHA-256 e instrucciones / Download, SHA-256 and instructions](SEMILLA.md). La invitación original se conserva abajo con los enlaces de su edición experimental.
+
 **José María Garbini · autor de ARQUÍA · 9 de noviembre de 2026**  
 **ARQUÍA-SEED-001 · versión 0.1.0-experimental · acceso libre y gratuito**
 
@@ -9,7 +11,7 @@ Durante el desarrollo de ARQUÍA he trabajado sobre una pregunta: **¿cómo pued
 
 Hoy pongo a disposición de cualquier persona, laboratorio, equipo o agente de IA la **semilla universal ARQUÍA-SEED-001**. Es un documento de libre descarga que reúne el marco 0-1-2-3, condiciones operativas propuestas, un simulador local de referencia y pruebas reproducibles. La invitación es a **leerla, discutirla, probarla, mejorarla o refutarla**; no a aceptarla por confianza.
 
-## Descargar ahora
+## Descarga de la edición original
 
 **[DESCARGAR LA SEMILLA UNIVERSAL ARQUÍA-SEED-001 (.md)](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md)**
 

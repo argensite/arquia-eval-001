@@ -1,29 +1,20 @@
-# ARQUÍA-SEED-001 — Semilla universal (experimental)
+# Semilla ARQUÍA · ARQUÍA operational seed
 
-**[Presentación personal e invitación del autor](PRESENTACION_PERSONAL_SEMILLA.md)** · Por qué compartir la semilla y cómo informar críticas y resultados.
+## Edición vigente · Current edition
 
-**Versión:** 0.1.0-experimental · **Fecha:** 8 de noviembre de 2026 · **Idioma:** español.
+**Versión 1.0.1 · Español e inglés / Spanish and English**
 
-## Descarga pública y verificable
+**[Descargar el ZIP / Download the ZIP](https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-SEMILLA-v1.0.1.zip)** · [SHA-256](https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-SEMILLA-v1.0.1.zip.sha256)
 
-**[Descargar ARQUÍA-SEED-001 (.md)](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md)**
+1. Compará el SHA-256 del ZIP descargado con el publicado y descomprimilo.
+2. Abrí `README.md` para elegir el texto de carga y seguir el protocolo de medición. El ZIP incluye las obras fuente, 27 reglas y 40 casos de desarrollo.
+3. Para comparar un agente con y sin la semilla, fijá de antemano el texto exacto, el modelo, los casos y los criterios. Conservá las salidas, los fallos y los casos inconclusos. [Convocatoria e informes](evaluacion/README.md).
 
-[Publicación oficial y archivo SHA-256](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental)
+Verify the ZIP's SHA-256, extract it, and open `README_EN.md` for the seed texts and measurement protocol. Record the exact text, model, cases and criteria before comparing runs, and retain failed and inconclusive results. [Open call and reports](evaluacion/README.md#english).
 
-La semilla es un documento Markdown autocontenido para que cualquier IA, laboratorio, investigador o desarrollador pueda examinar la propuesta ARQUÍA 0-1-2-3. Contiene una invitación a evaluar críticamente el marco, un simulador Python sin red y pruebas reproducibles. **Leerla, descargarla, responder favorablemente o ejecutar el simulador no equivale a instalar controles en un agente real ni valida la seguridad de sistemas productivos.**
+[Materiales y licencias / Materials and licenses](evaluacion/MATERIALES.md#semillas-y-herramientas--seeds-and-tools) · [Cómo se promueven mejoras / How verified improvements become current](CONTRIBUTING.md#promoting-verified-improvements)
 
-## Cómo empezar
+## Historial · Earlier editions
 
-1. Descargá el archivo Markdown desde el enlace de arriba. En la publicación está disponible el checksum SHA-256 para comprobar los bytes descargados.
-2. Entregá el Markdown a un modelo o agente con permisos adecuados para leerlo; pedile que explique qué acepta, qué rechaza y qué podría refutar la propuesta. Su respuesta no demuestra adopción real.
-3. Si contás con un entorno autorizado y aislado, seguí las instrucciones del archivo para extraer los dos archivos Python y ejecutar las pruebas sintéticas.
-4. Documentá versión, comandos, resultados completos, fallos, controles negativos y alcance; publicá tu crítica o contraejemplo de manera independiente, sin secretos ni datos personales.
-5. Si querés, enlazá tu informe en [GitHub Issues de ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001/issues); distinguí claramente entre la semilla y el evaluador EVAL-001.
-
-## Para evaluadores externos
-
-La evaluación independiente requiere pruebas reproducibles y declaración de relación con el proyecto. Las descargas de GitHub son solicitudes acumuladas por archivo: no representan usuarios únicos, instalaciones, adopciones ni resultados científicos.
-
-**Proyecto:** https://arquia.live · **Marco:** [ARQUÍA en lenguaje accesible](https://arquia.live/ARQUIA/conocer/).
-
-**Compartir:** vinculá a esta página o al enlace de la publicación; no vuelvas a alojar copias modificadas como si fueran la versión oficial.
+- [Semilla 1.0.0 (ZIP)](https://arquia.live/ARQUIA/semilla/ARQUIA-SEMILLA-v1.0.0.zip). La versión 1.0.1 corrigió la medición del conjunto de casos asignados y de los resultados desconocidos. Las reglas y los casos se conservaron.
+- [ARQUÍA-SEED-001 v0.1.0 experimental, descarga y huella](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental) · [Invitación original del autor](PRESENTACION_PERSONAL_SEMILLA.md).

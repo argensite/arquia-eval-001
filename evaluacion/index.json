@@ -4,6 +4,10 @@
   "landing_page": "https://github.com/argensite/arquia-eval-001/tree/main/evaluacion",
   "snapshot_ref": "open-evaluation-2026-11-26",
   "snapshot_url": "https://github.com/argensite/arquia-eval-001/tree/open-evaluation-2026-11-26/evaluacion",
+  "current": {
+    "seed": "seed-1.0.1",
+    "evaluator": "eval-53415a6"
+  },
   "archive": {
     "url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-open-evaluation-kit.zip",
     "checksum_url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/SHA256SUMS.txt"
@@ -20,6 +24,17 @@
     "url": "https://github.com/argensite/arquia-eval-001/issues/new?template=evaluation-report.yml"
   },
   "materials": [
+    {
+      "id": "eval-53415a6",
+      "kind": "git_snapshot",
+      "version": "53415a6",
+      "commit": "53415a60abba3b378d9d41f22598d62b6fc883a6",
+      "url": "https://github.com/argensite/arquia-eval-001/tree/53415a60abba3b378d9d41f22598d62b6fc883a6",
+      "archive_url": "https://github.com/argensite/arquia-eval-001/archive/53415a60abba3b378d9d41f22598d62b6fc883a6.zip",
+      "manifest_url": "https://github.com/argensite/arquia-eval-001/blob/53415a60abba3b378d9d41f22598d62b6fc883a6/CHECKSUMS.sha256",
+      "manifest_sha256": "01dda10e3888ab8ad110db3c016656d4822fe8e83049fcad87d2b524c2aa5e18",
+      "compared_with": "v0.2.4"
+    },
     {
       "id": "v0.2.4",
       "kind": "git_release",

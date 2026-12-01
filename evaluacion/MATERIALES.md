@@ -15,6 +15,8 @@ La convocatoria es gratuita y sin fines de lucro. Each work retains its own term
 
 ## Semillas y herramientas · Seeds and tools
 
+Acceso vigente / Current downloads · [Semilla ARQUÍA / ARQUÍA seed](../SEMILLA.md) · [Evaluador / Evaluator](../QUICKSTART.md)
+
 | Material | Identidad y descarga / Identity and download | Reutilización / Reuse |
 | --- | --- | --- |
 | **ARQUÍA-SEED-001 experimental** | [Markdown + SHA-256](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental), tag en [`a2b7460…`](https://github.com/argensite/arquia-eval-001/commit/a2b7460391cb699707f28b818f098b960d3e744a). Contiene código de referencia y 14 tests. | El archivo de descarga carece de licencia adjunta y el Markdown pide revisar licencias. El [aviso MIT del árbol fuente exacto](https://github.com/argensite/arquia-eval-001/blob/a2b7460391cb699707f28b818f098b960d3e744a/LICENSE) y el [README de ese árbol](https://github.com/argensite/arquia-eval-001/blob/a2b7460391cb699707f28b818f098b960d3e744a/README.md) cubren el software y la documentación original. Conservá MIT al redistribuir ese material original. Para reproducir o adaptar obras citadas, aplicá CC BY donde corresponda. No hay un manifiesto por fragmento que resuelva atribuciones ambiguas. Si un fragmento tiene origen incierto, enlazá la versión íntegra y consultá al titular antes de republicarlo. |
