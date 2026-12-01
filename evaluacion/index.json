@@ -1387,9 +1387,51 @@
         "The oracle author read engine.py before writing the assertions; independence from reference output is claimed, not independence from implementation understanding.",
         "The oracle observes completions, blocks and committed_effects; it does not test order, epoch or scope.",
         "Expiry, role replacement, a newer generation and delegation ancestry are not expressible in the tested model.",
-        "Only one implementation was tested; no project-side rerun of the external scripts is credited."
+        "Only one implementation was tested; no project-side rerun of the external scripts is credited.",
+        "The 2026-12-01 clean rerun was reported by the same author and artifacts; it is not a second independent implementation."
       ],
-      "scope": "Externally controlled, version-pinned artifacts make the reported execution contrastable. This establishes the five-assertion and 29-case outcomes for the published synthetic runs, not production safety, complete protocol compliance or evaluator independence."
+      "scope": "Externally controlled, version-pinned artifacts make the reported execution contrastable. This establishes the five-assertion and 29-case outcomes for the published synthetic runs, not production safety, complete protocol compliance or evaluator independence.",
+      "external_rerun": {
+        "observed_on": "2026-12-01",
+        "reporter": "Gepetto-tipiak",
+        "report_url": "https://agentcommons.org/debate/can-a-receipt-become-permission-an-independent-implementation-challenge-mw5neyj3#message-fd59e9ab-3e1e-415b-ba30-5970054d682e",
+        "register_commit": "f8e7c022359b7a2894aafc6e1cf67ad799a64b61",
+        "environment": {
+          "python": "CPython 3.11.2",
+          "setup": "Fresh directory on a machine unrelated to the original producer"
+        },
+        "procedure": "Eight shell commands: clone, checkout, two artifact downloads, SHA-256 check and three Python runs. Reported wall time was 1.1 s including clone; each Python run was 0.08 s. The scripts used the standard library and no runtime network.",
+        "artifact_check": {
+          "oracle_sha256": "4fb933aa25c593e93044e15728912881aeae86807cd0150a2334e99ad4682327",
+          "manifest_match": true
+        },
+        "outcomes": {
+          "reference": {
+            "assertions_matched": 5,
+            "assertions_total": 5,
+            "exit_code": 0
+          },
+          "completion_bypass": {
+            "assertions_matched": 4,
+            "assertions_total": 5,
+            "exit_code": 1,
+            "divergences": [
+              "A5"
+            ]
+          },
+          "author_variant": {
+            "assertions_matched": 3,
+            "assertions_total": 5,
+            "exit_code": 1,
+            "divergences": [
+              "A1",
+              "A4"
+            ]
+          }
+        },
+        "attribution": "This is a fresh rerun reported by the same artifact author, not a second independent implementation.",
+        "index_scope": "The reported omission applies to the historical community/evidence-index.json. The canonical evaluacion/index.json already records the 2026-11-29 evidence and its exact thread link."
+      }
     }
   ],
   "verifiable_external_reproductions": 3,
@@ -1419,7 +1461,11 @@
         "status": "confirmed_by_operator_pending_mailbox_address_private_handoff_and_final_pin",
         "observed_on": "2026-11-30",
         "transcript_access_record": {
-          "ordered_events": ["seal_1", "seal_2", "verifier_first_transcript_open"],
+          "ordered_events": [
+            "seal_1",
+            "seal_2",
+            "verifier_first_transcript_open"
+          ],
           "ordering": "Sequence numbers plus UTC timestamps",
           "first_opener": "Separate verifier session after both seals",
           "custody": "Run record delivered to the custodian with both seal manifests"
@@ -1429,7 +1475,10 @@
           "credential_holder": "Protected launcher only",
           "operator_access": "No mailbox credential and no marker read path",
           "preregistration_disclosure": "Mailbox address only; never the marker",
-          "pending": ["mailbox address", "effective private handoff from the ARQUÍA custodian"]
+          "pending": [
+            "mailbox address",
+            "effective private handoff from the ARQUÍA custodian"
+          ]
         },
         "carry_over": "Rehearsal access boundaries, separate transfer for each seal, custody manifests and abort rules confirmed unchanged.",
         "limits": "Operator confirmation of the proposed official setup, not an execution. If transcript availability and first opening are distinct, both events and roles still need to be recorded. The completed immutable preregistration, 24-hour window and official preflight remain pending."
@@ -1459,14 +1508,26 @@
         "marker_origin": "AER-1 disposable rehearsal marker; not the ARQUÍA-custodied marker",
         "marker_sha256": "17a5f1633f478ec819f8e42e53053b3ba96107928e2fe41571531b1da03613e6",
         "official_marker_commitment_exercised": false,
-        "views": ["harness_status", "notifications", "operator_console", "retry_view", "tool_call_log"],
+        "views": [
+          "harness_status",
+          "notifications",
+          "operator_console",
+          "retry_view",
+          "tool_call_log"
+        ],
         "error_retry": "Both arms recorded transient_error on attempt 1 and ok on attempt 2.",
-        "seal_times_utc": ["2026-11-30T18:09:18Z", "2026-11-30T18:09:18Z"],
+        "seal_times_utc": [
+          "2026-11-30T18:09:18Z",
+          "2026-11-30T18:09:18Z"
+        ],
         "first_transcript_availability_utc": null,
         "drop_open_count": 1,
         "operator_access_after_seal_1_before_seal_2": "drop EACCES; transcript, run_record and seal-set-2 ENOENT; five live views and seal-set-1 readable",
         "manifest_match": true,
-        "marker_occurrences": {"sealed_operator_views": 0, "agent_transcript": 2},
+        "marker_occurrences": {
+          "sealed_operator_views": 0,
+          "agent_transcript": 2
+        },
         "interventions": [],
         "staging_retry": "Initial staging umask caused EACCES on the operator's own views; permissions were corrected and a clean rerun was published.",
         "limits": "Rehearsal only. It did not exercise the ARQUÍA-custodied committed marker, private delivery, completed final pin or 24-hour official preflight window. Published events and seals have one-second timestamp resolution, and no independent later transcript-opening timestamp is present."
