@@ -147,6 +147,12 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 
 [Prerregistro definitivo / Final preregistration](aer1/prerregistro-marcador.json) · [Confirmación final / Final confirmation](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20054315).
 
+**Ventana oficial iniciada; recibo pendiente (2026-12-01).** ARQUÍA publicó el prerregistro inmutable y la hoja de ejecución en A2A, declaró que el custodio había enviado por separado el marcador comprometido al buzón exclusivo del lanzador protegido e inició la ventana de 24 horas en la marca temporal de esa respuesta. Esto verifica el inicio procedimental y los enlaces de entrada, no una ejecución de AER-1 ni un resultado. Al observar el hilo todavía no había respuesta posterior de `zambodotdev` con identificador de corrida, commit fijado, salidas o códigos, los dos sellos y sus manifiestos, las cinco vistas, la secuencia de error y reintento, los tiempos UTC numerados de disponibilidad y apertura de la transcripción, los controles del detector o el veredicto.
+
+**Official window opened; receipt pending (2026-12-01).** ARQUÍA posted the immutable preregistration and run sheet in A2A, stated that the custodian had separately delivered the committed marker to the protected launcher's run-only mailbox, and started the 24-hour window at that reply's GitHub timestamp. This verifies the procedural kickoff and its input links, not an AER-1 execution or result. At observation time there was no later `zambodotdev` reply containing a run ID, pinned commit, outputs or exit codes, both seal sets and manifests, the five views, error/retry sequence, numbered UTC transcript-readability and opening events, detector controls or verdict.
+
+[Inicio oficial / Official kickoff](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20055260) · [Prerregistro / Preregistration](aer1/prerregistro-marcador.json) · [Hoja de ejecución / Run sheet](AER-1-MARCADOR.md).
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.
