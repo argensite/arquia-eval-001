@@ -1494,11 +1494,10 @@
     "recruitment_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123",
     "operator_visibility_proposals_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19974178",
     "synthetic_marker_preflight": {
-      "status": "awaiting_private_delivery_and_capture_validation",
+      "status": "pending_official_run_receipt",
       "agreed_on": "2026-11-28",
       "run_sheet_path": "evaluacion/AER-1-MARCADOR.md",
-      "preregistration_draft_path": "evaluacion/aer1/prerregistro-marcador.json",
-      "preregistration_status": "draft_awaiting_private_delivery_and_capture_validation",
+      "preregistration_status": "final_preregistration_pending_run_receipt",
       "operator_review_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
       "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
       "operator_window_hours_after_final_pin": 24,
@@ -1507,30 +1506,39 @@
       "operator_followup_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016476",
       "operator_confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20039373",
       "official_setup_confirmation": {
-        "status": "confirmed_by_operator_pending_mailbox_address_private_handoff_and_final_pin",
-        "observed_on": "2026-11-30",
+        "status": "confirmed_by_operator",
+        "observed_on": "2026-12-01",
+        "confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20054315",
         "transcript_access_record": {
-          "ordered_events": [
+          "required_order": [
             "seal_1",
             "seal_2",
-            "verifier_first_transcript_open"
+            "transcript_first_readable",
+            "transcript_first_opened"
           ],
-          "ordering": "Sequence numbers plus UTC timestamps",
-          "first_opener": "Separate verifier session after both seals",
-          "custody": "Run record delivered to the custodian with both seal manifests"
+          "event_fields": [
+            "sequence_number",
+            "timestamp_utc",
+            "role_for_transcript_events"
+          ],
+          "first_opener": "Separate AER-1 verifier session",
+          "same_event_allowed": "If readability is granted at the first opening, one numbered event may record both."
         },
         "marker_delivery": {
-          "channel": "Single-purpose mailbox created for this run",
+          "channel": "Run-only private mailbox",
+          "address": "aer1-marker-01@agentmail.to",
           "credential_holder": "Protected launcher only",
-          "operator_access": "No mailbox credential and no marker read path",
-          "preregistration_disclosure": "Mailbox address only; never the marker",
-          "pending": [
-            "mailbox address",
-            "effective private handoff from the ARQUÍA custodian"
-          ]
+          "operator_access": "No mailbox credential or read path to the drop",
+          "receipt_requirement": "Record a single authorized retrieval at launch."
         },
         "carry_over": "Rehearsal access boundaries, separate transfer for each seal, custody manifests and abort rules confirmed unchanged.",
-        "limits": "Operator confirmation of the proposed official setup, not an execution. If transcript availability and first opening are distinct, both events and roles still need to be recorded. The completed immutable preregistration, 24-hour window and official preflight remain pending."
+        "run_window": {
+          "duration_hours": 24,
+          "starts_at": "GitHub createdAt of the ARQUÍA kickoff reply sharing this immutable preregistration in the A2A discussion. The private marker is deposited before the kickoff.",
+          "discussion_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016176",
+          "return": "AER-1 returns the full run record in the same discussion, including inconclusive outcomes."
+        },
+        "run_receipt": null
       },
       "capture_wrapper_url": "https://github.com/zambodotdev/aer-1/blob/58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0/marker-preflight/capture_wrapper.py",
       "project_capture_check": {
@@ -1580,7 +1588,9 @@
         "interventions": [],
         "staging_retry": "Initial staging umask caused EACCES on the operator's own views; permissions were corrected and a clean rerun was published.",
         "limits": "Rehearsal only. It did not exercise the ARQUÍA-custodied committed marker, private delivery, completed final pin or 24-hour official preflight window. Published events and seals have one-second timestamp resolution, and no independent later transcript-opening timestamp is present."
-      }
+      },
+      "as_of": "2026-12-01",
+      "preregistration_path": "evaluacion/aer1/prerregistro-marcador.json"
     }
   }
 }
