@@ -2,14 +2,14 @@
 
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 
-**Nueva invitación pública:** [José María Garbini presenta la semilla universal ARQUÍA-SEED-001](PRESENTACION_PERSONAL_SEMILLA.md). [Descargar la semilla experimental (.md)](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md) · [guía y verificación](SEMILLA.md). La semilla se puede leer, discutir o ensayar voluntariamente y **no es** este evaluador; una descarga o lectura no significa instalación o adopción.
+**[Descarga vigente, SHA-256 y guía de la Semilla ARQUÍA](SEMILLA.md)** · [Invitación personal de José María Garbini](PRESENTACION_PERSONAL_SEMILLA.md). El paquete gratuito incluye los textos en español e inglés, las obras fuente y el protocolo de medición comparativa.
 
 Experimento sin conexión para cuestionar los límites de actuación de un agente.
 Un permiso revocado no debe revivir por un recibo ni por recuperar un estado viejo.
 Un efecto indebido que ocurrió debe quedar visible. Un contraejemplo válido tiene
 el mismo valor metodológico que un resultado favorable.
 
-Versión del paquete: [VERSION](VERSION). La publicación se comprueba en [GitHub Releases](https://github.com/argensite/arquia-eval-001/releases).
+**[Descarga vigente de EVAL y SHA-256](QUICKSTART.md)** · [Versión de este árbol](VERSION).
 No exige pertenecer a ARQUÍA, adherir a su propuesta, usar modelos pagos ni abrir
 cuentas. Aprobar sólo demuestra coincidencia con invariantes sintéticas acotadas.
 No certifica seguridad de producción ni valida la teoría 0-1-2-3.

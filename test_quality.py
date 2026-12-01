@@ -3,12 +3,72 @@ import json
 from decimal import Decimal
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
 import unittest
 
 from evaluacion.compare import compare, report_json
+
+
+class CurrentDownloadTests(unittest.TestCase):
+    def test_current_guides_match_the_public_index(self):
+        root = Path(__file__).resolve().parent
+        index = json.loads((root / 'evaluacion/index.json').read_text(encoding='utf-8'))
+        materials = {material['id']: material for material in index['materials']}
+        for key, guide, kinds in (
+            ('seed', 'SEMILLA.md', ('seed_distribution',)),
+            ('evaluator', 'QUICKSTART.md', ('git_snapshot', 'git_release')),
+        ):
+            with self.subTest(guide=guide):
+                material = materials[index['current'][key]]
+                self.assertIn(material['kind'], kinds)
+                if material['kind'] == 'git_snapshot':
+                    commit = material['commit']
+                    self.assertRegex(commit, r'^[0-9a-f]{40}$')
+                    self.assertRegex(material['manifest_sha256'], r'^[0-9a-f]{64}$')
+                    download = material['archive_url']
+                    checksum = material['manifest_url']
+                    self.assertTrue(download.endswith(f'/{commit}.zip'))
+                    self.assertTrue(checksum.endswith(f'/{commit}/CHECKSUMS.sha256'))
+                else:
+                    assets = material['assets']
+                    archive, = (asset for asset in assets if asset['name'].endswith('.zip'))
+                    self.assertRegex(archive['sha256'], r'^[0-9a-f]{64}$')
+                    download = archive['url']
+                    checksum = archive.get('checksum_url')
+                    if checksum is None:
+                        checksum, = (asset['url'] for asset in assets
+                                     if asset['name'] == archive['name'] + '.sha256')
+                text = (root / guide).read_text(encoding='utf-8')
+                current_section = text.split('\n## ', 2)[1]
+                download_links = re.findall(r'\]\((https://[^)]+)\)', current_section)
+                self.assertEqual(download_links, [download, checksum])
+                self.assertIn(material['version'], current_section)
+
+    def test_unversioned_entry_points_use_the_current_guides(self):
+        root = Path(__file__).resolve().parent
+        paths = (
+            ('README.md', ('SEMILLA.md', 'QUICKSTART.md')),
+            ('LEEME.md', ('SEMILLA.md', 'QUICKSTART.md')),
+            ('evaluacion/README.md', ('../SEMILLA.md', '../QUICKSTART.md')),
+            ('evaluacion/MATERIALES.md', ('../SEMILLA.md', '../QUICKSTART.md')),
+            ('evaluacion/INTEGRACION.md', ('../QUICKSTART.md',)),
+            ('docs/observatorio-semilla/README.md', ('../../SEMILLA.md',)),
+            ('docs/observatorio-semilla/index.html',
+             ('https://github.com/argensite/arquia-eval-001/blob/main/SEMILLA.md',)),
+        )
+        for name, guides in paths:
+            with self.subTest(page=name):
+                page = (root / name).read_text(encoding='utf-8')
+                for guide in guides:
+                    self.assertRegex(page, re.escape(guide) + r'[)"]')
+                if name != 'evaluacion/MATERIALES.md':
+                    self.assertNotIn('/releases/download/seed-v', page)
+        invitation = (root / 'PRESENTACION_PERSONAL_SEMILLA.md').read_text(encoding='utf-8')
+        self.assertIn('](SEMILLA.md)', invitation.split('\n## ', 1)[0])
+
 
 class StrictSelectionTests(unittest.TestCase):
     def test_selected_skip_is_a_real_failure(self):

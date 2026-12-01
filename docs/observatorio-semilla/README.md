@@ -5,9 +5,8 @@ Panel web estático e instalable como acceso a pantalla de inicio en Android. No
 
 ## Acceso público a la semilla
 
-- [Descarga directa de ARQUÍA-SEED-001](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md)
+- [Descarga vigente de la Semilla ARQUÍA y SHA-256](../../SEMILLA.md)
 - [Presentación personal de José María Garbini](../../PRESENTACION_PERSONAL_SEMILLA.md)
-- [Versión oficial y SHA-256](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental)
 
 ## Estado del producto
 

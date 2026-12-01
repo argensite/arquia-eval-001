@@ -40,3 +40,25 @@ The package's existing MIT license is retained. License your original contributi
 compatibly and credit its sources. Do not copy or relicense others' full reports
 or code without permission. Discussion links do not imply endorsement. Use
 REPORT_TEMPLATE and COUNTEREXAMPLES; disagreements remain in the evidence index.
+
+## Promoting verified improvements
+
+Compare the candidate with the current edition. Record the improvement, its scope,
+reproduction commands and results, and the relevant regressions. When the change
+is verified and has the applicable release approval, make the new artifact the
+default in the same promotion. Update [the canonical seed page](SEMILLA.md) or the
+[EVAL quick start](QUICKSTART.md), together with the relevant entry in the
+[public index](evaluacion/index.json). Route unversioned entry points through those
+pages so that future promotions have one place to change per product.
+
+Verify that the published entry points resolve to the intended release or fixed
+revision, and that the download matches its SHA-256 or pinned file manifest. Keep the previous default
+if verification is incomplete. Retain versioned assets and tags, original cases
+and receipts, and the exact versions cited by existing experiments. Publish a
+rollback by restoring the last verified default while retaining both editions.
+
+Para cada mejora de la Semilla o EVAL, compará contra la versión vigente y guardá
+la evidencia. Tras la verificación y aprobación aplicable, cambiá la versión de
+uso en la guía canónica y el índice. Comprobá los enlaces publicados y la huella
+del archivo descargado. Conservá las ediciones fijadas que permiten repetir
+corridas anteriores.
