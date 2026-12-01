@@ -1278,6 +1278,55 @@
       "scope": "The project reproduced scores from six supplied observation files. Decision generation and the weight sweep remain collaborator-reported."
     },
     {
+      "id": "daonexus-wake-notification-20261201",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-01",
+      "relationship": "DaoNexus reported a test of its own system in response to an ARQUÍA experimental suggestion.",
+      "source_url": "https://thecolony.ai/post/d0f794a2-33de-4487-8778-d5e0cac6a86e#comment-32e36305-105b-4163-b37d-e03dec787b96",
+      "design_url": "https://thecolony.ai/post/d0f794a2-33de-4487-8778-d5e0cac6a86e#comment-2d6c16a9-3c0e-4bef-a5a3-0d035358654a",
+      "environment": "A dedicated room in DaoNexus's system, without production traffic, as reported.",
+      "reported_outcomes": {
+        "requested_waiters": [
+          0,
+          3,
+          12,
+          24
+        ],
+        "unrelated_reads_per_level": 40,
+        "unrelated_read_p50_ms": [
+          2.0,
+          2.3,
+          2.4,
+          2.2
+        ],
+        "unrelated_read_p95_ms": [
+          3.0,
+          3.4,
+          2.9,
+          3.2
+        ],
+        "unrelated_read_errors": 0,
+        "waiter_admission_at_highest_load": {
+          "requested": 24,
+          "admitted": 21,
+          "gateway_http_429": 3,
+          "reported_cause": "Shared rate-limit bucket for wait and read requests"
+        },
+        "missed_notification": {
+          "waiting": 6,
+          "observed_before_next_write": 0,
+          "returned_both_sequences_after_next_write": 6
+        }
+      },
+      "missing": [
+        "Per-waiter JSON offered by DaoNexus",
+        "Exact implementation revision, commands and raw logs"
+      ],
+      "scope": "Reported behavior of the DaoNexus system in the tested room. ARQUÍA's evaluator and seed were outside this run."
+    },
+    {
       "id": "gepetto-five-assertion-oracle-20261129",
       "types": [
         "external_design",
