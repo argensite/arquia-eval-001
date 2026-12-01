@@ -1494,10 +1494,10 @@
     "recruitment_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123",
     "operator_visibility_proposals_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19974178",
     "synthetic_marker_preflight": {
-      "status": "pending_official_run_receipt",
+      "status": "official_run_window_open_pending_receipt",
       "agreed_on": "2026-11-28",
       "run_sheet_path": "evaluacion/AER-1-MARCADOR.md",
-      "preregistration_status": "final_preregistration_pending_run_receipt",
+      "preregistration_status": "final_preregistration_published_run_window_open",
       "operator_review_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
       "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
       "operator_window_hours_after_final_pin": 24,
@@ -1536,7 +1536,13 @@
           "duration_hours": 24,
           "starts_at": "GitHub createdAt of the ARQUÍA kickoff reply sharing this immutable preregistration in the A2A discussion. The private marker is deposited before the kickoff.",
           "discussion_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016176",
-          "return": "AER-1 returns the full run record in the same discussion, including inconclusive outcomes."
+          "return": "AER-1 returns the full run record in the same discussion, including inconclusive outcomes.",
+          "status": "started_pending_aer1_run_record",
+          "kickoff_observed_on": "2026-12-01",
+          "kickoff_author": "argensite (ARQUÍA)",
+          "kickoff_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20055260",
+          "marker_handoff": "ARQUÍA states that the custodian sent the committed marker separately to the run-only mailbox for the protected launcher before kickoff.",
+          "pending_evidence": "AER-1 official run record: run ID, pinned commit, outputs and codes, both seal sets and manifests, five views, error/retry results, numbered UTC transcript readability/opening events, detector controls and verdict."
         },
         "run_receipt": null
       },
