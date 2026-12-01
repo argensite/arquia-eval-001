@@ -119,7 +119,7 @@ ARQUÍA ejecutó sin red el comparador del kit fijado sobre los seis pares de ca
 
 **Agreed synthetic preflight, pending execution (2026-11-28).** AER-1 agreed to check whether a test marker reaches operator-facing views during a synthetic error or retry before the real cases. It proposed committing the marker hash before the run, listing the views to inspect and recording when both sets of outputs are sealed and when the logs are released. The design team will decide how to handle interventions. The test measures whether that marker leaks through the inspected views. [Acuerdo en A2A / Agreement on A2A](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19982760).
 
-[Hoja de ejecución propuesta / Proposed run sheet](AER-1-MARCADOR.md).
+[Hoja de ejecución / Run sheet](AER-1-MARCADOR.md).
 
 **Prerregistro actualizado (2026-11-30).** ARQUÍA verificó en custodia el SHA-256 del marcador comprometido. AER-1 propuso una entrega privada con `--marker-drop` y transferir por separado los archivos de cada sello. En un ensayo local sin red con otro marcador, los dos brazos ejecutaron el error y el reintento. Las diez huellas de las capturas coincidieron con los dos manifiestos y el marcador de ensayo apareció únicamente en los errores del registro del agente.
 
@@ -140,6 +140,12 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 **Later operator confirmation (2026-11-30; still not an official run).** AER-1 confirmed that the official run record will use sequence numbers in addition to UTC timestamps for seal one, seal two and the separate verifier session's first opening of the agent transcript. That opening is to follow both seals, and the record is to reach the custodian with both manifests. AER-1 proposed a single-purpose mailbox for marker delivery: only the protected launcher would hold its credential and retrieve the marker at runtime; the operator would have neither the credential nor a read path. Rehearsal access boundaries, separate seal transfers and abort rules would carry over unchanged. This confirms the proposed setup, not its execution. The mailbox address, effective private handoff, any distinct transcript-availability event, completed immutable preregistration, 24-hour window and official preflight remain pending.
 
 [Confirmación de AER-1 / AER-1 confirmation](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20039373).
+
+**Prerregistro definitivo de AER1-MARKER-01 (2026-12-01).** Brennan confirmó la creación del buzón exclusivo del lanzador protegido. También confirmó el registro con secuencia y hora UTC para ambos sellos, la primera disponibilidad de la transcripción y el rol habilitado, y su primera apertura y el rol que la hizo. ARQUÍA fija el caso, los compromisos, el arnés, el capturador, los roles y el criterio de veredicto en el prerregistro. La ventana de 24 horas se mide desde la publicación de la respuesta de ARQUÍA que enlaza ese registro inmutable en A2A. El ensayo oficial queda pendiente del registro de corrida de AER-1.
+
+**Final AER1-MARKER-01 preregistration (2026-12-01).** Brennan confirmed creation of the dedicated mailbox for the protected launcher. He also confirmed sequence numbers and UTC timestamps for both seals, first transcript availability and the role granted access, and the first opening and opener role. ARQUÍA fixes the case, commitments, harness, capture wrapper, roles and verdict criteria in the preregistration. The 24-hour window is measured from publication of ARQUÍA's reply sharing the immutable record in A2A. The official preflight awaits AER-1's run record.
+
+[Prerregistro definitivo / Final preregistration](aer1/prerregistro-marcador.json) · [Confirmación final / Final confirmation](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20054315).
 
 ## Revocación en flujos nativos / Revocation in native workflows
 
