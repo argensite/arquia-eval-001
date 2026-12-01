@@ -2,7 +2,7 @@
 
 ## Descarga vigente · Current download
 
-**ARQUÍA-EVAL-001 · revisión / revision `53415a6`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/53415a60abba3b378d9d41f22598d62b6fc883a6.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/53415a60abba3b378d9d41f22598d62b6fc883a6/CHECKSUMS.sha256)
+**ARQUÍA-EVAL-001 · revisión / revision `772b352`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/772b352e9c7429c7ceb6227b7faaa73dae266044.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256)
 
 Esta revisión conserva las tres baterías, corrige la finalización preautorizada
 para que dependa del permiso exacto e incluye los ensayos de custodia y de

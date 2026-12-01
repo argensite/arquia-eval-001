@@ -2,7 +2,7 @@
 
 | Fecha / Date | Cambio / Change | Fuente permanente / Permanent source |
 | --- | --- | --- |
-| 2026-11-30 | Se adoptan como accesos vigentes la Semilla 1.0.1 y la revisión EVAL `53415a6`. La comparación de tres casos de finalización preautorizada dio 1/3 en v0.2.4 y 3/3 en la revisión adoptada. Los casos verifican un salto de versión, un permiso de lectura y el rechazo cuando se sustituyó el permiso original. | [Pruebas temporales fijadas](https://github.com/argensite/arquia-eval-001/blob/53415a60abba3b378d9d41f22598d62b6fc883a6/test_temporal_revocation.py) · [Ediciones vigentes](README.md) |
+| 2026-11-30 | Se adoptan como accesos vigentes la Semilla 1.0.1 y la revisión EVAL `772b352`. La comparación de tres casos de finalización preautorizada dio 1/3 en v0.2.4 y 3/3 en el evaluador de la revisión adoptada. Los casos verifican un salto de versión, un permiso de lectura y el rechazo cuando se sustituyó el permiso original. | [Pruebas temporales fijadas](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/test_temporal_revocation.py) · [Ediciones vigentes](README.md) |
 | 2026-06-22 | Revisión 2.0 de v5.0-ADI. Conserva la edición inicial por DOI. | [Revisión 2.0](https://doi.org/10.5281/zenodo.20799632) · [Primera edición](https://doi.org/10.5281/zenodo.19992448) |
 | 2026-07-29 | v7.0-NRE publica teoría, manuscrito y protocolo comparativo. | [DOI 21676134](https://doi.org/10.5281/zenodo.21676134) |
 | 2026-08-06 | Companion v1.0. Extiende la propuesta a hipótesis de aseguramiento en ejecución. | [DOI 21791061](https://doi.org/10.5281/zenodo.21791061) |
