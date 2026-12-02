@@ -14,6 +14,20 @@ completion and includes the custody and observed-write trials. Extract the ZIP
 and verify its files against the pinned manifest with `python3 verify_package.py`.
 Python 3.10+ is the only requirement for the offline commands below.
 
+**Qué revisión anotar.** La revisión de esta página y la del paquete ejecutado
+pueden ser distintas. Si descargaste el ZIP, anotá el SHA completo del commit
+indicado en su enlace y el resultado de verificarlo con su manifiesto fijado.
+Si usaste Git, anotá el SHA que devuelve `git rev-parse HEAD` en el directorio de
+la corrida. Citá la guía por separado: su enlace no identifica el código que
+ejecutaste.
+
+**Which revision to report.** This page and the package you ran may come from
+different revisions. If you downloaded the ZIP, record the full commit SHA from
+its download link and the result of checking it against the pinned manifest.
+If you used Git, record the SHA returned by `git rev-parse HEAD` in the checkout
+where you ran the test. Cite this guide separately: its URL does not identify
+the code you ran.
+
 ## Versiones anteriores · Earlier releases
 
 Usá la edición que cita cada informe para repetir una corrida anterior. Use the
