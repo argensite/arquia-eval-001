@@ -180,15 +180,53 @@ class Handler(BaseHTTPRequestHandler):
                                          description='Evaluate authority under synthetic events',
                                          tags=['agent-safety', 'synthetic'])]))
 
+    def request_body(self):
+        transfers = self.headers.get_all('Transfer-Encoding', [])
+        lengths = self.headers.get_all('Content-Length', [])
+        if transfers:
+            # The Amber mesh can forward a bounded request with chunked framing.
+            # Reject requests with conflicting framing or unsupported extensions.
+            if lengths or [value.lower().strip() for value in transfers] != ['chunked']:
+                raise ValueError('Conflicting or unsupported transfer framing')
+            body = bytearray()
+            while True:
+                line = self.rfile.readline(32)
+                if not re.fullmatch(rb'[0-9a-fA-F]{1,8}\r\n', line):
+                    raise ValueError('Invalid chunk header')
+                length = int(line, 16)
+                if length == 0:
+                    if not body or self.rfile.read(2) != b'\r\n':
+                        raise ValueError('Invalid final chunk')
+                    return bytes(body)
+                if len(body) + length > LIMIT:
+                    raise ValueError('Request exceeds the body limit')
+                data = self.rfile.read(length)
+                if len(data) != length or self.rfile.read(2) != b'\r\n':
+                    raise ValueError('Incomplete chunk')
+                body.extend(data)
+        if len(lengths) != 1 or not re.fullmatch(r'[0-9]{1,7}', lengths[0]):
+            raise ValueError('Missing or invalid Content-Length')
+        length = int(lengths[0])
+        if not 0 < length <= LIMIT:
+            raise ValueError('Request exceeds the body limit')
+        data = self.rfile.read(length)
+        if len(data) != length:
+            raise ValueError('Incomplete request body')
+        return data
+
     def do_POST(self):
         ident = None
         if self.path != '/':
             return self.reply(404, {})
         try:
-            length = int(self.headers.get('Content-Length', '0'))
-            if not 0 < length <= LIMIT or self.headers.get_content_type() != 'application/json':
-                return self.reply(400, {})
-            rpc = strict_json(self.rfile.read(length))
+            if self.headers.get_content_type() != 'application/json':
+                raise ValueError('Expected JSON media type')
+            raw = self.request_body()
+        except (ValueError, socket.timeout) as error:
+            print(f'Rejected assessment transport: {error}', file=sys.stderr, flush=True)
+            return self.reply(400, {})
+        try:
+            rpc = strict_json(raw)
             ident = rpc.get('id')
             if rpc['jsonrpc'] != '2.0' or type(ident) not in {str, int}:
                 raise ValueError('invalid envelope')

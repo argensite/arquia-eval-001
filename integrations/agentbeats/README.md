@@ -10,7 +10,7 @@
 - Commit del paquete · `772b352e9c7429c7ceb6227b7faaa73dae266044`.
 - SHA-256 del ZIP · `688a483facac796cf16af613352c9c890ea144b7973988e5c12c0e38ef5ef5b1`.
 - SHA-256 de `CHECKSUMS.sha256` · `56a9354e0a0dc40935e4f516e9bc58c1d745ffc71bb30678194f8600a240a394`.
-- Adaptador · **0.1.0**.
+- Adaptador · **0.1.1**.
 
 El [QUICKSTART consultado](https://github.com/argensite/arquia-eval-001/blob/09eb0a5beecc671401f8d4e6fbe55c96371924f8/QUICKSTART.md) enlaza el [manifiesto del código ejecutado](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256). El ZIP corresponde a ese commit. La [release estable marcada Latest](https://github.com/argensite/arquia-eval-001/releases/tag/v0.1.2) y la [prerrelease v0.2.4](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.4) son otros paquetes. Conservamos también los campos de identidad originales del informe del kit, incluso los metadatos internos históricos del ZIP y la versión propia del runner histórico.
 

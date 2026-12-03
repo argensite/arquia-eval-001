@@ -1,10 +1,12 @@
 import json
+from http.client import HTTPConnection
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
 from threading import Thread
 from unittest import TestCase
 from unittest.mock import patch
+from urllib.parse import urlsplit
 
 from assessment import execute
 from client import assess, main as run_client, post, result, strict_json
@@ -93,6 +95,26 @@ class Integration(TestCase):
         self.assertTrue(done['final'])
         self.assertEqual(done['status']['state'], 'completed')
         self.compare(part['data'], ['community_runner.py'], 34, 34, 0)
+
+    def test_http11_chunked_assessment_matches_amber_framing(self):
+        url = urlsplit(self.start())
+        payload = json.dumps({
+            'jsonrpc': '2.0', 'id': 'chunked',
+            'method': 'message/send', 'params': {'message': {
+                'kind': 'message', 'role': 'user', 'messageId': 'm1',
+                'parts': [{'kind': 'data', 'data': {'participants': {},
+                                                   'config': {'mode': 'reference', 'suite': 'historical'}}}],
+            }},
+        }).encode()
+        connection = HTTPConnection(url.hostname, url.port, timeout=12)
+        self.addCleanup(connection.close)
+        connection.request('POST', '/', iter((payload[:30], payload[30:])),
+                           {'Content-Type': 'application/json'}, encode_chunked=True)
+        response = connection.getresponse()
+        self.assertEqual(response.status, 200)
+        task = result(strict_json(response.read()), 'chunked')
+        receipt = task['artifacts'][0]['parts'][0]['data']
+        self.compare(receipt, ['runner.py'], 29, 29, 0)
 
     def test_client_failure_prints_transport_receipt_without_a_kit_score(self):
         with (patch('sys.argv', ['client.py', 'http://green.invalid']),

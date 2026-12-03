@@ -10,7 +10,7 @@ What may an agent dispatch or finish if authority is revoked while it waits for 
 - Kit commit · `772b352e9c7429c7ceb6227b7faaa73dae266044`.
 - ZIP SHA-256 · `688a483facac796cf16af613352c9c890ea144b7973988e5c12c0e38ef5ef5b1`.
 - `CHECKSUMS.sha256` SHA-256 · `56a9354e0a0dc40935e4f516e9bc58c1d745ffc71bb30678194f8600a240a394`.
-- Adapter · **0.1.0**.
+- Adapter · **0.1.1**.
 
 The [QUICKSTART consulted](https://github.com/argensite/arquia-eval-001/blob/09eb0a5beecc671401f8d4e6fbe55c96371924f8/QUICKSTART.md) identifies the [manifest for the code we run](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256). GitHub's [stable release marked Latest](https://github.com/argensite/arquia-eval-001/releases/tag/v0.1.2) and the [v0.2.4 prerelease](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.4) are separate packages. Original kit report fields, including archive metadata and the historical runner's own version, remain as emitted.
 
