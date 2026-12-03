@@ -2,11 +2,13 @@
 import argparse
 import json
 import math
+import platform
 from urllib.error import HTTPError
 from urllib.request import build_opener, HTTPRedirectHandler, ProxyHandler, Request
 from uuid import uuid4
 
-from assessment import canonical, endpoint
+from assessment import MODES, SUITES, canonical, endpoint, utc
+from prepare import LOCK
 
 LIMIT = 256 * 1024
 
@@ -97,8 +99,8 @@ def assess(url, request, stage=lambda _: None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('url')
-    parser.add_argument('--mode', default='reference')
-    parser.add_argument('--suite', default='community')
+    parser.add_argument('--mode', default='reference', choices=sorted(MODES))
+    parser.add_argument('--suite', default='community', choices=sorted(SUITES))
     parser.add_argument('--candidate')
     parser.add_argument('--evaluator', default='unspecified')
     parser.add_argument('--relationship', default='unspecified')
@@ -106,10 +108,30 @@ def main():
     request = dict(participants={'candidate': args.candidate} if args.candidate else {},
                    config=dict(mode=args.mode, suite=args.suite, evaluator=args.evaluator,
                                relationship=args.relationship))
+    started = utc()
+    last_stage = None
+
+    def record_stage(stage):
+        nonlocal last_stage
+        if isinstance(stage, str) and len(stage) <= 120 and stage.isprintable():
+            last_stage = stage
+
     try:
-        artifact = assess(args.url, request)
-    except (HTTPError, OSError, ValueError) as error:
-        parser.exit(2, f'Assessment transport error: {error}\n')
+        artifact = assess(args.url, request, record_stage)
+    except (HTTPError, OSError, ValueError, KeyError, TypeError, AttributeError, RecursionError) as error:
+        # The gateway may have admitted the task. Preserve the failed read and
+        # leave the outcome unknown. This receipt is not an evaluator artifact.
+        receipt = dict(schema='arquia.agentbeats.transport/1', started_utc=started,
+                       finished_utc=utc(), run_state='inconclusive', outcome='evaluator-unconfirmed',
+                       reason=type(error).__name__, last_received_stage=last_stage,
+                       mode=args.mode, suite=args.suite, adapter_version=LOCK['adapter_version'],
+                       expected_kit={name: LOCK[name] for name in ('revision', 'version', 'zip_sha256',
+                                                                    'manifest_sha256')},
+                       client_environment=dict(os=platform.system(), release=platform.release(),
+                                               architecture=platform.machine(),
+                                               python=platform.python_version()))
+        print(json.dumps(receipt, ensure_ascii=False, indent=2))
+        return 2
     print(json.dumps(artifact, ensure_ascii=False, indent=2))
     return int(artifact['run_state'] == 'failed')
 

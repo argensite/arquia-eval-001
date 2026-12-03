@@ -1,11 +1,13 @@
 import json
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 from threading import Thread
 from unittest import TestCase
 from unittest.mock import patch
 
 from assessment import execute
-from client import assess, post, result, strict_json
+from client import assess, main as run_client, post, result, strict_json
 from prepare import LOCK
 from server import AgentServer, install_kit_path
 
@@ -58,6 +60,51 @@ class Integration(TestCase):
         reference = self.run_mode(green, 'reference-a2a', 'community', purple)
         self.assertEqual(reference['origin'], 'internal')
         self.compare(reference, ['community_runner.py'], 34, 34, 0)
+
+    def test_amber_request_uses_configured_proxy_and_yields_one_json_artifact(self):
+        purple = self.start(purple=True)
+        proxy = 'http://amber-proxy.invalid/candidate'
+        green = self.start(candidate_url=proxy, gateway=True)
+        from client import candidate_step
+
+        def forward(url, data):
+            self.assertEqual(url, proxy)
+            return candidate_step(purple, data)
+
+        # The gateway v0.3 advertises its loopback proxy address in the JSON
+        # request. Amber binds a separate reachable route in the green agent.
+        payload = {'kind': 'text', 'text': json.dumps(dict(
+            participants={'candidate': 'http://127.0.0.1:8080/candidate'},
+            config=dict(mode='reference-a2a', suite='community', shard_index=0, num_shards=1)))}
+        with patch('server.candidate_step', side_effect=forward) as outbound:
+            ident, response = post(green, payload, stream=True, timeout=15)
+            with response:
+                updates = [result(strict_json(line[6:]), ident) for line in response
+                           if line.startswith(b'data: ')]
+        self.assertGreater(outbound.call_count, 34)
+        pending, *_, evidence, done = updates
+        self.assertEqual(pending['status']['state'], 'submitted')
+        self.assertEqual(evidence['kind'], 'artifact-update')
+        self.assertEqual(evidence['artifact']['name'], 'assessment.json')
+        part, = evidence['artifact']['parts']
+        self.assertEqual(part['kind'], 'data')
+        self.assertEqual(part['data']['task_id'], pending['id'])
+        self.assertEqual(done['taskId'], pending['id'])
+        self.assertTrue(done['final'])
+        self.assertEqual(done['status']['state'], 'completed')
+        self.compare(part['data'], ['community_runner.py'], 34, 34, 0)
+
+    def test_client_failure_prints_transport_receipt_without_a_kit_score(self):
+        with (patch('sys.argv', ['client.py', 'http://green.invalid']),
+              patch('client.assess', side_effect=TimeoutError) as transport,
+              redirect_stdout(StringIO()) as stdout):
+            self.assertEqual(run_client(), 2)
+        transport.assert_called_once()
+        receipt = json.loads(stdout.getvalue())
+        self.assertEqual(receipt['schema'], 'arquia.agentbeats.transport/1')
+        self.assertEqual(receipt['expected_kit']['revision'], LOCK['revision'])
+        self.assertEqual(receipt['outcome'], 'evaluator-unconfirmed')
+        self.assertNotIn('kit_report', receipt)
 
     def test_temporal_reference_uses_temporal_runner_and_keeps_its_output(self):
         green = self.start()
