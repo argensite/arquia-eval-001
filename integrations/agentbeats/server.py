@@ -162,8 +162,16 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(raw)
 
-    def rpc_error(self, ident, code, label):
-        self.reply(200, {'jsonrpc': '2.0', 'id': ident, 'error': {'code': code, 'message': label}})
+    def rpc_error(self, ident, code, label, *, streaming=False):
+        error = {'jsonrpc': '2.0', 'id': ident, 'error': {'code': code, 'message': label}}
+        if streaming:
+            self.send_response(200)
+            self.send_header('Content-Type', 'text/event-stream')
+            self.send_header('Cache-Control', 'no-cache')
+            self.end_headers()
+            self.wfile.write(b'data: ' + canonical(error) + b'\n\n')
+            return
+        self.reply(200, error)
 
     def do_GET(self):
         if self.path not in {'/.well-known/agent-card.json', '/.well-known/agent.json'}:
@@ -225,6 +233,8 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, socket.timeout) as error:
             print(f'Rejected assessment transport: {error}', file=sys.stderr, flush=True)
             return self.reply(400, {})
+        phase = 'JSON envelope'
+        method = None
         try:
             rpc = strict_json(raw)
             ident = rpc.get('id')
@@ -239,6 +249,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply(200, dict(jsonrpc='2.0', id=ident, result=task))
             if method not in {'message/send', 'message/stream'} or (self.server.purple and method != 'message/send'):
                 return self.rpc_error(ident, -32601, 'Method not supported')
+            phase = 'A2A message'
             incoming = rpc['params']['message']
             parts = incoming['parts']
             if (incoming['kind'] != 'message' or incoming['role'] != 'user' or len(parts) != 1
@@ -252,9 +263,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply(200, dict(jsonrpc='2.0', id=ident,
                                  result=message(dict(kind='data', data=reply), role='agent')))
             request = strict_json(part['text']) if part['kind'] == 'text' else part['data']
+            phase = 'assessment parameters'
             config = assessment_config(request, self.server.candidate_url, self.server.gateway)
-        except (ValueError, KeyError, TypeError, AttributeError, RecursionError, socket.timeout):
-            return self.rpc_error(ident if type(ident) in {str, int} else None, -32602, 'Invalid assessment request')
+        except (ValueError, KeyError, TypeError, AttributeError, RecursionError, socket.timeout) as error:
+            issue = str(error) if phase == 'assessment parameters' and type(error) is ValueError else type(error).__name__
+            print(f'Rejected assessment request ({phase}): {issue}', file=sys.stderr, flush=True)
+            return self.rpc_error(ident if type(ident) in {str, int} else None, -32602,
+                                  'Invalid assessment request', streaming=method == 'message/stream')
         try:
             self.assess(ident, config, method == 'message/stream')
         except (BrokenPipeError, ConnectionResetError, TimeoutError):

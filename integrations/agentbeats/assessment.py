@@ -45,8 +45,17 @@ def assessment_config(request, participant, gateway=False):
            or not value.isprintable() for value in (declared, relationship)):
         raise ValueError('invalid declared evaluator or relationship')
     if mode in {'reference-a2a', 'external'}:
-        reported = {'candidate': 'http://127.0.0.1:8080/candidate' if gateway else participant}
-        if suite != 'community' or not participant or request['participants'] != reported:
+        reported = request['participants']
+        if not isinstance(reported, dict) or set(reported) != {'candidate'}:
+            raise ValueError('expected exactly the candidate role')
+        if suite != 'community' or not participant:
+            raise ValueError('candidate route unavailable for this suite')
+        # Amber can remap the gateway endpoint. Its request describes the
+        # role, while the operator-configured slot remains the only dial target.
+        if gateway:
+            if urlsplit(endpoint(reported['candidate'])).path != '/candidate':
+                raise ValueError('unexpected candidate role path')
+        elif reported['candidate'] != participant:
             raise ValueError('expected the candidate endpoint configured by the scenario')
     elif request['participants'] != {}:
         raise ValueError('offline mode expects no participants')

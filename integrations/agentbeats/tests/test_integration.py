@@ -76,7 +76,7 @@ class Integration(TestCase):
         # The gateway v0.3 advertises its loopback proxy address in the JSON
         # request. Amber binds a separate reachable route in the green agent.
         payload = {'kind': 'text', 'text': json.dumps(dict(
-            participants={'candidate': 'http://127.0.0.1:8080/candidate'},
+            participants={'candidate': 'http://127.0.0.1:20010/candidate'},
             config=dict(mode='reference-a2a', suite='community', shard_index=0, num_shards=1)))}
         with patch('server.candidate_step', side_effect=forward) as outbound:
             ident, response = post(green, payload, stream=True, timeout=15)
