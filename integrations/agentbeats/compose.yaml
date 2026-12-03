@@ -1,0 +1,24 @@
+services:
+  green:
+    image: arquia-eval-agentbeats:local
+    command: ["--host", "0.0.0.0", "--card-url", "http://green:9009"]
+    environment:
+      CANDIDATE_A2A_URL: http://candidate:9009
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    pids_limit: 64
+    networks: [assessment]
+  candidate:
+    image: arquia-eval-agentbeats:local
+    command: ["--host", "0.0.0.0", "--card-url", "http://candidate:9009", "--purple"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    pids_limit: 64
+    networks: [assessment]
+networks:
+  assessment:
+    internal: true
