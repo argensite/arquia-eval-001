@@ -1,0 +1,12 @@
+{
+  manifest_version: "0.1.0",
+  program: {
+    image: "ghcr.io/argensite/arquia-eval-agentbeats:pending-approval",
+    entrypoint: "python /app/server.py --host 0.0.0.0 --port 9009",
+    env: { PROXY_URL: "${slots.proxy.url}" },
+    network: { endpoints: [{ name: "endpoint", port: 9009 }] },
+  },
+  slots: { proxy: { kind: "a2a" } },
+  provides: { a2a: { kind: "a2a", endpoint: "endpoint" } },
+  exports: { a2a: "a2a" },
+}

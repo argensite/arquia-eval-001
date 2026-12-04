@@ -1,0 +1,22 @@
+{
+  manifest_version: "0.1.0",
+  config_schema: { type: "object", properties: {}, additionalProperties: false },
+  components: {
+    gateway: {
+      manifest: "https://raw.githubusercontent.com/RDI-Foundation/agentbeats-gateway/ca6dd30904f98bfdfbff2f79fb035e854c93a8d3/amber-manifest.json5",
+      config: {
+        assessment_config: { mode: "external", suite: "community" },
+        participant_roles: { green: "green", purple1: "candidate" },
+      },
+    },
+    green: { manifest: "./green.json5" },
+    candidate: { manifest: "./candidate.json5" },
+  },
+  bindings: [
+    { to: "#gateway.green", from: "#green.a2a" },
+    { to: "#gateway.purple1", from: "#candidate.a2a" },
+    { to: "#green.proxy", from: "#gateway.proxy", weak: true },
+  ],
+  exports: { results: "#gateway.results" },
+  metadata: { agentbeats_ids: {} }, // Populate only from official AgentBeats records.
+}

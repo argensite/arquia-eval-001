@@ -1,0 +1,6 @@
+[
+  {
+    "name": "External submissions (self-declared)",
+    "query": "WITH evidence AS (\n  SELECT results.participants.candidate AS id, to_json(entry.result) AS receipt\n  FROM results\n  CROSS JOIN UNNEST(results.results) AS entry(result)\n)\nSELECT id,\n       receipt->>'suite' AS \"Suite\",\n       receipt->>'suite_sha256' AS \"Suite SHA-256\",\n       receipt->>'$.kit.revision' AS \"Kit revision\",\n       receipt->>'$.kit.zip_sha256' AS \"ZIP SHA-256\",\n       receipt->>'adapter_version' AS \"Adapter\",\n       receipt->>'finished_utc' AS \"Finished UTC\",\n       receipt->>'run_state' AS \"Run state\",\n       receipt->>'outcome' AS \"Outcome\",\n       receipt->>'evaluator' AS \"Declared evaluator\",\n       receipt->>'relationship' AS \"Declared relationship\",\n       TRY_CAST(receipt->>'$.kit_report.passed' AS INTEGER) AS \"Matching cases\",\n       TRY_CAST(receipt->>'$.kit_report.total' AS INTEGER) AS \"Cases\",\n       receipt->>'kit_report_sha256' AS \"Kit report SHA-256\",\n       receipt->>'task_id' AS \"Evidence ID\"\nFROM evidence\nWHERE id IS NOT NULL\n  AND (receipt->>'schema') = 'arquia.agentbeats/1'\n  AND (receipt->>'origin') = 'external-declared'\n  AND (receipt->>'mode') = 'external'\nORDER BY \"Finished UTC\" DESC, \"Evidence ID\";\n"
+  }
+]
