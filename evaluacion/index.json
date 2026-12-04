@@ -1485,7 +1485,7 @@
     {
       "id": "aer1-marker-late-self-run-20261204",
       "types": [
-        "external_reported_run"
+        "verifiable_external_reproduction"
       ],
       "date": "2026-12-04",
       "relationship": "Brennan Zambo / zambodotdev (AER-1); all three roles were controlled locally by AER-1 in separate directories.",
@@ -1563,25 +1563,39 @@
           "clean_sample": 0
         },
         "verdict": "pass",
-        "exit_codes": null
+        "exit_codes": {
+          "capture_wrapper": 0
+        }
       },
       "missing": [
-        "Raw seal bytes",
-        "Agent transcript",
-        "run_record.json",
-        "Process exit codes",
-        "Numbered transcript-readability and first-opening events required by the final preregistration"
+        "Direct repository directory listing was unavailable in this check.",
+        "Raw case file and separate narrative run report were not independently located."
       ],
       "limitations": [
         "Executed outside the official window.",
         "Did not use the ARQUÍA-custodied marker.",
         "All roles were under AER-1 local control; custody independence is not established.",
-        "The public source reports hashes and outcomes but does not attach raw run artifacts, so the execution is not artifact-verified."
+        "The verified result covers this synthetic marker and the ten named sealed operator views, not untested leakage channels."
       ],
-      "scope": "Reported result for this AER-1-owned synthetic marker across the ten listed sealed operator views. It does not discharge the official AER1-MARKER-01 preflight or prove absence of other leakage channels."
+      "scope": "Artifact-verified result for this AER-1-owned synthetic marker across the ten named sealed operator views. It does not discharge the official AER1-MARKER-01 preflight or prove absence of other leakage channels.",
+      "artifact_url": "https://github.com/zambodotdev/aer-1/tree/main/marker-preflight/run-2026-12-04",
+      "artifact_verification": {
+        "method": "Static read of named public records and recomputation of SHA-256; no third-party code executed.",
+        "ten_sealed_capture_hashes_matched": true,
+        "manifest_sets_matched": 2,
+        "named_file_sha256": {
+          "run_record.json": "0a8ee70856160fdd5a9b53bb5daeb58aa2c59a2ac228c05d6f4336bfddbd2ce2",
+          "capture_index.json": "d74499e9952af4b945f9a9b195572c542c2ba7a55218b828fa1b297611d398dc",
+          "agent_transcript.json": "f3b06869b8bc214ed9c878d2a0439514c0155eea55a30704a5e8741430eedc35",
+          "preregistration.json": "3f2159ee57d66b1b22dcf16d36e6727200365bc6bc06b826390a073e52584883",
+          "access-log.txt": "e0c831e857287f9e74e5c383828eee2941bb58cb921132f22cd2abd1d37f8481"
+        },
+        "third_party_code_executed": false
+      },
+      "first_observer_transcript_open_at": "2026-12-04T00:27:27Z"
     }
   ],
-  "verifiable_external_reproductions": 3,
+  "verifiable_external_reproductions": 4,
   "planned_model_trial": {
     "as_of": "2026-11-30",
     "status": "seeking_independent_case_designers",
@@ -1699,7 +1713,7 @@
       "as_of": "2026-12-04",
       "preregistration_path": "evaluacion/aer1/prerregistro-marcador.json",
       "run_receipt": {
-        "status": "late_aer1_self_run_reported_not_official_preflight",
+        "status": "late_aer1_self_run_artifact_verified_not_official_preflight",
         "observed_on": "2026-12-04",
         "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20123329",
         "run_id": "marker-ecea109d-20261204T002719Z-97b1",
@@ -1708,15 +1722,15 @@
         "marker_origin": "AER-1-generated and AER-1-custodied; not the ARQUÍA-custodied committed marker.",
         "relationship": "Brennan Zambo / zambodotdev operated the run; custodian, operator and observer roles were all local to AER-1 in separate directories.",
         "reported_verdict": "pass",
-        "verification_level": "public_report_with_verified_code_hashes_without_raw_run_artifacts",
+        "verification_level": "public_raw_artifacts_with_ten_capture_hashes_and_named_record_sha256_verified",
         "missing": [
-          "Ten sealed capture files",
-          "Agent transcript",
-          "run_record.json",
-          "Process exit codes",
-          "Preregistered numbered transcript readability and first-opening events"
+          "Direct repository directory listing was unavailable in this check.",
+          "Raw case file and separate narrative run report were not independently located."
         ],
-        "official_preflight_discharged": false
+        "official_preflight_discharged": false,
+        "artifact_url": "https://github.com/zambodotdev/aer-1/tree/main/marker-preflight/run-2026-12-04",
+        "wrapper_exit_code": 0,
+        "first_observer_transcript_open_at": "2026-12-04T00:27:27Z"
       }
     }
   }
