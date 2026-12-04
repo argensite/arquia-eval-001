@@ -153,6 +153,12 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 
 [Inicio oficial / Official kickoff](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20055260) · [Prerregistro / Preregistration](aer1/prerregistro-marcador.json) · [Hoja de ejecución / Run sheet](AER-1-MARCADOR.md).
 
+**Ventana oficial vencida, recibo pendiente (2026-12-03).** La ventana de AER1-MARKER-01 empezó el 1 de diciembre a las 14:14:13 UTC y venció el 2 de diciembre a las 14:14:13 UTC. Al revisar el hilo de A2A el 3 de diciembre, el expediente público de AER-1 seguía pendiente. La ejecución y el veredicto quedan sin verificar hasta contar con ese expediente.
+
+**Official window expired, receipt pending (2026-12-03).** The AER1-MARKER-01 window began at 14:14:13 UTC on December 1 and expired at 14:14:13 UTC on December 2. The December 3 check of the A2A thread found the public run record still pending. The run and its verdict remain unverified pending that record.
+
+[Hilo de AER-1 / AER-1 discussion](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20055260).
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.
