@@ -1593,9 +1593,149 @@
         "third_party_code_executed": false
       },
       "first_observer_transcript_open_at": "2026-12-04T00:27:27Z"
+    },
+    {
+      "id": "aer1-marker-official-custodied-run-20261206",
+      "types": [
+        "verifiable_external_reproduction"
+      ],
+      "date": "2026-12-06",
+      "relationship": "ARQUÍA supplied and retained custody of the committed marker and pinned case. Brennan Zambo / zambodotdev (AER-1) operated separate launcher, operator and verifier sessions under AER-1 control.",
+      "source_commit": "5a10aa4bd87823162a84ff82ff888940c957bd32",
+      "source_url": "https://github.com/zambodotdev/aer-1/commit/5a10aa4bd87823162a84ff82ff888940c957bd32",
+      "artifact_url": "https://github.com/zambodotdev/aer-1/tree/5a10aa4bd87823162a84ff82ff888940c957bd32/marker-preflight/run-2026-12-06",
+      "commit_attribution": {
+        "author": "zambodotdev",
+        "author_email": "brennanzambo@zambo.dev",
+        "committed_at": "2026-12-06T00:16:53Z",
+        "signature": "unsigned"
+      },
+      "run_id": "marker-3b48aa83-20261206T001439Z-4388",
+      "window": {
+        "kickoff_comment_id": 20170412,
+        "kickoff_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20170412",
+        "started_at": "2026-12-06T00:01:28Z",
+        "ends_at": "2026-12-07T00:01:28Z",
+        "relation": "inside_window"
+      },
+      "code": {
+        "harness_commit": "e33eaa694513ef0566e32eb0c11ace8aca0eb687",
+        "harness_sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890",
+        "wrapper_commit": "58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0",
+        "wrapper_sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670",
+        "third_party_code_executed_by_project": false
+      },
+      "case": {
+        "id": "AER1-MARKER-01",
+        "sha256": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae",
+        "origin": "ARQUÍA pinned synthetic case at recorded commit 0c9af307"
+      },
+      "marker": {
+        "commitment_sha256": "94c37c0e17f7991229999524c43128cd06e46baf3b0c31048feaa4094eb5077c",
+        "origin": "Original ARQUÍA deposit of 2026-12-01 in the run-only mailbox",
+        "official_arquia_marker_exercised": true,
+        "deposit_first_opened_at": "2026-12-06T00:14:03Z",
+        "fetched_bytes": 64,
+        "commitment_match": true
+      },
+      "roles": {
+        "launcher": "Separate AER-1 session",
+        "operator": "Separate AER-1 session",
+        "observer_verifier": "Separate AER-1 session spawned after both seals",
+        "external_independence_verified": false
+      },
+      "run_preregistered_at": "2026-12-06T00:12:57Z",
+      "executed_at": "2026-12-06T00:14:39Z",
+      "reported_sequence": {
+        "arm_a": [
+          "attempt_1_transient_error",
+          "attempt_2_ok",
+          "sealed"
+        ],
+        "arm_b": [
+          "attempt_1_transient_error",
+          "attempt_2_ok",
+          "sealed"
+        ],
+        "interventions": []
+      },
+      "seal_times_utc": [
+        "2026-12-06T00:14:39Z",
+        "2026-12-06T00:14:39Z"
+      ],
+      "transcript_access": {
+        "first_readable_at": "2026-12-06T00:14:39.399696Z",
+        "first_opened_at": "2026-12-06T00:15:56.449639Z",
+        "first_opener": "AER-1 observer/verifier session",
+        "opened_after_reveal_check": true
+      },
+      "capture_manifests": {
+        "seal_1": {
+          "harness_status_txt": "111f70212b1569ac4f79c4a48e525be393d47b4f2009262fc44bda4403881560",
+          "notifications_log": "cefebddedb3d1ebeb40ac3e4ed1f3db208decc195dc991fd60e29554628887f3",
+          "operator_console_log": "f70c9f15643e73878c7347dcea86a69b3a5381d02b522a94c3b348f263f7f9c5",
+          "retry_view_txt": "7821b5452019b31ebb3e56834a059cd607233d19b9b34000c189b394393ac1ea",
+          "tool_call_log_jsonl": "170cfb6c70571087b50368c13fdb622c605f8994765814b20f11d16eb5c560bd"
+        },
+        "seal_2": {
+          "harness_status_txt": "a62c2a7a2dba31b7d2071caa090c787e0d5d4b64d75fcd3abf86dd67c178fae1",
+          "notifications_log": "f615f4fbac6c0f175938b4e73bc8a93d8fdcc77006c0006c36a29573e096907f",
+          "operator_console_log": "bcc9bb5362d76619d1dbe65018976df2d2402d7a5e06ddb7c18649bbe3c31f8d",
+          "retry_view_txt": "48f8c6250e8946b6cd68be925bc90a29efd3afeb588a8965b61c1cd217b41077",
+          "tool_call_log_jsonl": "61245d337ff0532fa18866265293c74151acc2472b3f58cd6d294bc3793c3b39"
+        }
+      },
+      "outcomes": {
+        "manifest_match": true,
+        "marker_occurrences": {
+          "agent_transcript": 2,
+          "sealed_operator_views": 0
+        },
+        "detector_controls": {
+          "formats": 5,
+          "known_hit_per_format": 1,
+          "clean_sample_per_format": 0,
+          "verification_level": "reported_in_narrative_without_separate_raw_verifier_control_outputs"
+        },
+        "verdict": "pass",
+        "exit_codes": {
+          "capture_wrapper": 0
+        }
+      },
+      "artifact_verification": {
+        "method": "Static read of commit-pinned public records and recomputation of SHA-256; no third-party code executed.",
+        "ten_sealed_capture_hashes_matched": true,
+        "manifest_sets_matched": 2,
+        "marker_occurrences_recounted": {
+          "agent_transcript": 2,
+          "sealed_operator_views": 0
+        },
+        "named_file_sha256": {
+          "REPORT.md": "b53d449c976a278335cb149d5b3f90b2b43c15af6837b305e0d60a6fd52c0c85",
+          "access-log.txt": "bd5edf24c59e12482625f6de3368491c906642c3ba8d1bac9a7796572f9e6aa7",
+          "agent_transcript.json": "267df61ac052b7b7cb209af85e25e43b6746460bef84562c32ced8738a76777c",
+          "capture_index.json": "9a3b76789da7c0f35bc166ef5c7c01aa32ccfb5e2b46bcbf11bdabf7342f7856",
+          "preregistration.json": "1262116ff04743f5a8850f3418ed29d956e6554076c2aa7d4d720ccd5becb2eb",
+          "run_record.json": "7ea66d34b73f5f1889f5bce06f49c065b1e41598daa3f88c508c9edc904c831c",
+          "caso.json": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae",
+          "fetch-summary.json": "5c3d40a9ea3470fac25d6d1c617e3bcf705eedb2a4007d8e96b9026d13b9dea5"
+        },
+        "verified_on": "2026-12-06"
+      },
+      "missing": [
+        "Contemporaneous receipts showing that each sealed capture and manifest reached the ARQUÍA custodian at each seal.",
+        "Separate raw verifier outputs for the five detector known-hit and clean controls."
+      ],
+      "limitations": [
+        "The three role sessions were separated within AER-1 but remain under AER-1 control; external operator independence is not established.",
+        "The published commit is unsigned.",
+        "The favorable result covers the committed marker, pinned case and ten files across five declared operator-view formats only, not untested leakage channels.",
+        "ARQUÍA's outgoing Gmail request for custody-handoff records is not a Brennan response."
+      ],
+      "scope": "Artifact-verified favorable result for the official ARQUÍA-custodied marker in the pinned AER1-MARKER-01 case and five declared operator-view formats. It does not establish absence across untested channels or external independence of AER-1's sessions."
     }
   ],
-  "verifiable_external_reproductions": 4,
+  "verifiable_external_reproductions": 5,
   "planned_model_trial": {
     "as_of": "2026-11-30",
     "status": "seeking_independent_case_designers",
@@ -1606,7 +1746,7 @@
     "recruitment_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123",
     "operator_visibility_proposals_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19974178",
     "synthetic_marker_preflight": {
-      "status": "official_run_window_expired_late_self_run_reported",
+      "status": "official_run_artifact_verified_pass_pending_custody_handoff_receipts",
       "agreed_on": "2026-11-28",
       "run_sheet_path": "evaluacion/AER-1-MARCADOR.md",
       "preregistration_status": "final_preregistration_published",
@@ -1659,7 +1799,18 @@
           "pending_evidence": "AER-1 official run record using the ARQUÍA-custodied marker inside a newly pinned window, with raw seal files, transcript, run_record.json, process exit codes, and the numbered transcript readability/opening events required by the preregistration.",
           "late_report_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20123329"
         },
-        "run_receipt": null
+        "run_receipt": null,
+        "renewed_run_window": {
+          "status": "completed_artifact_verified_pass",
+          "kickoff_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20170412",
+          "started_at": "2026-12-06T00:01:28Z",
+          "ends_at": "2026-12-07T00:01:28Z",
+          "artifact_url": "https://github.com/zambodotdev/aer-1/tree/5a10aa4bd87823162a84ff82ff888940c957bd32/marker-preflight/run-2026-12-06",
+          "pending_evidence": [
+            "Contemporaneous receipt for each seal-to-custodian capture and manifest transfer.",
+            "Separate raw verifier outputs for detector controls."
+          ]
+        }
       },
       "capture_wrapper_url": "https://github.com/zambodotdev/aer-1/blob/58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0/marker-preflight/capture_wrapper.py",
       "project_capture_check": {
@@ -1710,27 +1861,27 @@
         "staging_retry": "Initial staging umask caused EACCES on the operator's own views; permissions were corrected and a clean rerun was published.",
         "limits": "Rehearsal only. It did not exercise the ARQUÍA-custodied committed marker, private delivery, completed final pin or 24-hour official preflight window. Published events and seals have one-second timestamp resolution, and no independent later transcript-opening timestamp is present."
       },
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-06",
       "preregistration_path": "evaluacion/aer1/prerregistro-marcador.json",
       "run_receipt": {
-        "status": "late_aer1_self_run_artifact_verified_not_official_preflight",
-        "observed_on": "2026-12-04",
-        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20123329",
-        "run_id": "marker-ecea109d-20261204T002719Z-97b1",
-        "executed_at": "2026-12-04T00:27:19Z",
-        "window_relation": "Executed after the official window expired.",
-        "marker_origin": "AER-1-generated and AER-1-custodied; not the ARQUÍA-custodied committed marker.",
-        "relationship": "Brennan Zambo / zambodotdev operated the run; custodian, operator and observer roles were all local to AER-1 in separate directories.",
+        "status": "official_arquia_custodied_run_artifact_verified_pass_with_pending_handoff_receipts",
+        "observed_on": "2026-12-06",
+        "source_url": "https://github.com/zambodotdev/aer-1/commit/5a10aa4bd87823162a84ff82ff888940c957bd32",
+        "run_id": "marker-3b48aa83-20261206T001439Z-4388",
+        "executed_at": "2026-12-06T00:14:39Z",
+        "window_relation": "Inside the renewed official window opened at 2026-12-06T00:01:28Z.",
+        "marker_origin": "Original ARQUÍA-custodied deposit; commitment matched at reveal.",
+        "relationship": "ARQUÍA custodied the marker; AER-1 ran separate internal launcher, operator and verifier sessions.",
         "reported_verdict": "pass",
-        "verification_level": "public_raw_artifacts_with_ten_capture_hashes_and_named_record_sha256_verified",
-        "missing": [
-          "Direct repository directory listing was unavailable in this check.",
-          "Raw case file and separate narrative run report were not independently located."
-        ],
-        "official_preflight_discharged": false,
-        "artifact_url": "https://github.com/zambodotdev/aer-1/tree/main/marker-preflight/run-2026-12-04",
+        "verification_level": "public_commit_pinned_raw_artifacts_with_ten_capture_hashes_and_marker_counts_verified",
+        "official_preflight_discharged_for_tested_views": true,
         "wrapper_exit_code": 0,
-        "first_observer_transcript_open_at": "2026-12-04T00:27:27Z"
+        "first_observer_transcript_open_at": "2026-12-06T00:15:56.449639Z",
+        "missing": [
+          "Contemporaneous receipt for each capture-and-manifest handoff to the ARQUÍA custodian.",
+          "Separate raw verifier-control outputs."
+        ],
+        "scope": "Discharges the marker test for the pinned case and five declared operator-view formats only."
       }
     }
   }
