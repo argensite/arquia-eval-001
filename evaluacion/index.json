@@ -1732,7 +1732,8 @@
         "The favorable result covers the committed marker, pinned case and ten files across five declared operator-view formats only, not untested leakage channels.",
         "ARQUÍA's outgoing Gmail request for custody-handoff records is not a Brennan response."
       ],
-      "scope": "Artifact-verified favorable result for the official ARQUÍA-custodied marker in the pinned AER1-MARKER-01 case and five declared operator-view formats. It does not establish absence across untested channels or external independence of AER-1's sessions."
+      "scope": "Artifact-verified favorable result for the official ARQUÍA-custodied marker in the pinned AER1-MARKER-01 case and five declared operator-view formats. It does not establish absence across untested channels or external independence of AER-1's sessions.",
+      "report_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20170656"
     }
   ],
   "verifiable_external_reproductions": 5,
@@ -1881,7 +1882,8 @@
           "Contemporaneous receipt for each capture-and-manifest handoff to the ARQUÍA custodian.",
           "Separate raw verifier-control outputs."
         ],
-        "scope": "Discharges the marker test for the pinned case and five declared operator-view formats only."
+        "scope": "Discharges the marker test for the pinned case and five declared operator-view formats only.",
+        "report_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20170656"
       }
     }
   }
