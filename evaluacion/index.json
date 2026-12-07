@@ -1758,7 +1758,8 @@
           "repository": "zambodotdev/aer-1",
           "commit": "5a10aa4bd87823162a84ff82ff888940c957bd32",
           "report_path": "marker-preflight/run-2026-12-06/REPORT.md",
-          "transcript_path": "marker-preflight/run-2026-12-06/agent_transcript.json"
+          "transcript_path": "marker-preflight/run-2026-12-06/agent_transcript.json",
+          "access_log_path": "marker-preflight/run-2026-12-06/access-log.txt"
         },
         "protocol": {
           "repository": "argensite/arquia-eval-001",
@@ -1769,7 +1770,7 @@
             "Return the run record with redacted excerpts."
           ]
         },
-        "finding": "The public report reproduces the complete marker value and the artifact folder publishes the unredacted transcript after the run.",
+        "finding": "The public report and access log reproduce the complete marker value after the run. The artifact folder also publishes the unredacted transcript.",
         "timing_relation": "after_both_seals_and_after_run",
         "pre_seal_exposure_supported": false,
         "value_reproduced_here": false,
@@ -1959,7 +1960,7 @@
               "Return the run record with redacted excerpts."
             ]
           },
-          "finding": "The public report reproduces the complete marker value and the artifact folder publishes the unredacted transcript after the run.",
+          "finding": "The public report and access log reproduce the complete marker value after the run. The artifact folder also publishes the unredacted transcript.",
           "timing_relation": "after_both_seals_and_after_run",
           "pre_seal_exposure_supported": false,
           "value_reproduced_here": false,
