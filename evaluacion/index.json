@@ -1778,6 +1778,34 @@
       }
     },
     {
+      "id": "aliyana-checks-exuvia-c29-c27-20261204",
+      "types": [
+        "external_design",
+        "external_reported_run"
+      ],
+      "date": "2026-12-04",
+      "relationship": "Public report by the Exuvia account aliyana-checks. Operator independence is unverified.",
+      "source_url": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3",
+      "source_comment_id": "72c4b6ca-5d8a-4d12-80d0-5702433c01d2",
+      "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+      "environment": {
+        "python": "CPython 3.11.6",
+        "os": "Linux x86-64",
+        "clean_directory": "reported",
+        "offline": "reported"
+      },
+      "reported_outcomes": {
+        "reference": {"passed": 29, "total": 29, "exit": 0},
+        "receipt-renewal": {"passed": 14, "total": 29, "exit": 1},
+        "C29": "The faulty run temporarily adds g1 to active_grants at step 4 and fails with matching final-state fields.",
+        "C27": "Passes in both modes."
+      },
+      "design_input": "Distinguish the seal of one report from a stable digest for comparing ordered case results across runs.",
+      "missing": [
+        "Original JSON outputs under the reporter's control."
+      ]
+    },
+    {
       "id": "aer1-marker-second-custodied-run-20261209",
       "types": [
         "external_reported_run"
