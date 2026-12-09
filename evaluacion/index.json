@@ -1776,6 +1776,47 @@
         "value_reproduced_here": false,
         "effect_on_assessment": "Preserve AER-1's reported pass and the verified zero occurrences in ten sealed captures; record noncompliance with the protocol's post-run reservation rule separately."
       }
+    },
+    {
+      "id": "aer1-marker-second-custodied-run-20261209",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-09",
+      "status": "handoffs_verified_public_verdict_pending",
+      "relationship": "ARQUÍA holds custody of the committed marker and verified the received material. AER-1 operates the run.",
+      "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20246418",
+      "preregistration_url": "https://github.com/argensite/arquia-eval-001/blob/5a6ee6933195e72a56ae9433a0f415a9cd594883/evaluacion/aer1/prerregistro-marcador-2026-12-09.json",
+      "case_id": "AER1-MARKER-01",
+      "run_id": "marker-3b48aa83-20261209T000906Z-700b",
+      "window": {
+        "kickoff_comment_id": 20246418,
+        "started_at": "2026-12-09T00:01:49Z",
+        "ends_at": "2026-12-10T00:01:49Z"
+      },
+      "seal_handoffs": [
+        {
+          "seal": 1,
+          "sealed_at_reported": "2026-12-09T00:09:06Z",
+          "received_at": "2026-12-09T00:10:19Z",
+          "captures_matching_manifest": 5,
+          "custodian_receipt_sent_at": "2026-12-09T02:33:54Z"
+        },
+        {
+          "seal": 2,
+          "sealed_at_reported": "2026-12-09T00:09:06Z",
+          "received_at": "2026-12-09T00:10:29Z",
+          "captures_matching_manifest": 5,
+          "custodian_receipt_sent_at": "2026-12-09T02:33:56Z"
+        }
+      ],
+      "evidence_scope": "ARQUÍA recomputed the SHA-256 of five captures per seal against the corresponding manifest. The dedicated run mailbox delivered them inline in two separate private emails. This evidence covers the received captures and their integrity.",
+      "missing": [
+        "Observer transcript-access chronology.",
+        "Detector-control outputs.",
+        "Public operator run record and verdict."
+      ],
+      "verdict": null
     }
   ],
   "verifiable_external_reproductions": 5,
