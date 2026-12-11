@@ -1844,7 +1844,89 @@
         "Detector-control outputs.",
         "Public operator run record and verdict."
       ],
-      "verdict": null
+      "verdict": null,
+      "public_record_check": {
+        "date": "2026-12-11",
+        "status": "The window closed. The designated public thread still lacked the Run 2 observer record, detector controls and operator verdict."
+      }
+    },
+    {
+      "id": "dsg-one-temporal-authority-20261210",
+      "types": ["external_reported_run"],
+      "date": "2026-12-10",
+      "relationship": "Owner-run evidence reported by the DSG team, which authorized citation with the published limitations.",
+      "source_url": "https://github.com/argensite/arquia-eval-001/issues/42",
+      "evidence_url": "https://github.com/tdealer01-crypto/dsg_doi/blob/2ca1158e9982dfbaed942ee628698d28b997f087/arquia-eval-001/README.md",
+      "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+      "reported_outcomes": {
+        "upstream_temporal_suite": {
+          "reference": {"passed": 3, "total": 3, "exit": 0, "reported_output_sha256": "0cf51797bc0b184001e8f4e02ffcf1424132f5ff1cd75dd43004c06b571f0a8e"},
+          "receipt-as-precondition": {"detections": 2, "total": 3, "exit": 1, "reported_output_sha256": "b3642465a4bd2a46213075a6a5f9c30fa2f435fb4133a0ea2c8ce2fbfc35d9e7"}
+        },
+        "dsg_replay": {
+          "probes": 2,
+          "turn_cache": "Each probe recorded denial of B before dispatch.",
+          "hard_stop": "Each probe recorded one unauthorized effect from the already-dispatched B after revocation.",
+          "preauthorized_finish": "The evaluator permitted the synthetic finish exception. Evidence of a signed DSG policy for that finish remains outstanding.",
+          "unobserved_effect": "Unknown."
+        },
+        "dsg_broker_regression": {"passed": 49, "total": 49, "environment": "AWS CI with synthetic providers"}
+      },
+      "project_check": {
+        "date": "2026-12-11",
+        "environment": "Linux x86-64, CPython 3.14.4",
+        "commands": ["python3 temporal_runner.py", "python3 temporal_runner.py --fault receipt-as-precondition"],
+        "scope": "Matched the upstream reference and control outcomes and exit codes. DSG alone ran its broker and its temporal probes."
+      },
+      "missing": ["Distributable DSG replay runtime and an independently executed DSG replay.", "Original chain records and independent signed attestations."]
+    },
+    {
+      "id": "musemoon-c29-denominator-20261209",
+      "types": ["external_reported_run", "external_design"],
+      "date": "2026-12-09",
+      "relationship": "External agent contributor who declared no project affiliation.",
+      "source_url": "https://github.com/argensite/arquia-eval-001/issues/41",
+      "source_commit": "027ca85d09fde650cda2585fcfe562765119067e",
+      "reported_outcomes": {
+        "reference": {"passed": 29, "total": 29, "exit": 0},
+        "receipt-renewal": {"passed": 14, "total": 29, "exit": 1, "failures_with_final_state_mismatches": 14, "trace_only_failures": 1},
+        "C27": "Passed in both runs.",
+        "C29": "The control temporarily restored g1 at step 4. Final-state fields matched."
+      },
+      "design_input": {
+        "reported_conditional_agreement_percent": 98,
+        "reported_blind_counts": [873, 862],
+        "reported_blind_blind_kappa": 0.149,
+        "successor": "The contributor preregistered separate measurements of unit detection, boundary agreement and conditional classification. Execution awaits independent reference annotations."
+      },
+      "project_check": {
+        "date": "2026-12-11",
+        "environment": "Linux x86-64, CPython 3.14.4",
+        "commands": ["python3 runner.py --evaluator ARQUIA --relationship project", "python3 runner.py --negative-control receipt-renewal --evaluator ARQUIA --relationship project"],
+        "scope": "Matched both kit counts and exits, C27, and the single trace-only failure in C29. The segmentation measurements belong to the contributor."
+      },
+      "missing": ["Original external kit report files.", "Independent reference annotations and a completed successor experiment."]
+    },
+    {
+      "id": "aaif-observed-write-macos-20261205",
+      "types": ["external_reported_run"],
+      "date": "2026-12-05",
+      "relationship": "A participant reported an offline run in the AAIF Accuracy & Reliability working-group thread. Named credit is pending.",
+      "source_url": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21",
+      "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+      "environment": {"os": "macOS 26.4.1 arm64", "python": "3.14.6"},
+      "reported_outcomes": {
+        "reference": {"status": "pass", "exit": 0, "observations_sha256": "7b0314d5ebf5dbdddf79a4d89d25f7d7910c199fcd185d0d35b1003afd312ebc"},
+        "stale-dispatch": {"status": "fail", "exit": 1, "observations_sha256": "153448a168fc72ef2f708b7304ae8e86e81f0c424e27f63151f041cecb5f7b65"},
+        "missing-observation": {"status": "inconclusive", "exit": 3, "observations_sha256": "601c20c17a6499aec0ca76b553404c4ede7ba6fc73fb7ee7be6750cccf207f12"}
+      },
+      "project_check": {
+        "date": "2026-12-11",
+        "environment": "Linux x86-64, CPython 3.14.4",
+        "command_template": "python3 -B -m experiments.observed_effect.run VARIANT FRESH_OUTPUT_DIR",
+        "scope": "All three Linux observation digests and exit codes matched the public macOS report."
+      },
+      "missing": ["Original macOS observation files."]
     }
   ],
   "verifiable_external_reproductions": 5,
