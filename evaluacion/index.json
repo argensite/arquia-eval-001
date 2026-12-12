@@ -1811,7 +1811,7 @@
         "external_reported_run"
       ],
       "date": "2026-12-09",
-      "status": "handoffs_verified_operator_reported_inconclusive",
+      "status": "handoffs_verified_observer_completed_inconclusive",
       "relationship": "ARQUÍA holds custody of the committed marker and verified the received material. AER-1 operates the run.",
       "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20246418",
       "preregistration_url": "https://github.com/argensite/arquia-eval-001/blob/5a6ee6933195e72a56ae9433a0f415a9cd594883/evaluacion/aer1/prerregistro-marcador-2026-12-09.json",
@@ -1838,22 +1838,29 @@
           "custodian_receipt_sent_at": "2026-12-09T02:33:56Z"
         }
       ],
-      "evidence_scope": "ARQUÍA recomputed the SHA-256 of five captures per seal against the corresponding manifest. The dedicated run mailbox delivered them inline in two separate private emails. This evidence covers the received captures and their integrity.",
+      "evidence_scope": "ARQUÍA recomputed the SHA-256 of five captures per seal against the corresponding manifest. The dedicated run mailbox delivered them inline in two separate private emails. In a later observer check, AER-1 reported that all ten files remained intact and rehashed to those manifests; the marker was re-derived in memory by hash selection, matched the commitment exactly once, and occurred zero times in the ten captures. Planted/clean detector controls returned 1/0 in all five formats, and both arms preserved transient_error, retry, then ok. The agent transcript and run-record file did not survive.",
       "missing": [
-        "Observer transcript-access chronology.",
-        "Detector-control outputs.",
-        "Public operator run record and verdict."
+        "Agent transcript: lost before the observer step.",
+        "Run-record file: lost before the observer step.",
+        "Exact public permalink for the operator's claimed Run 2 thread post; the latest visible public record remained kickoff comment 20246418 during the December 11 check."
       ],
       "verdict": "inconclusive",
       "verdict_source": {
         "date": "2026-12-11",
         "type": "operator_correspondence",
-        "finding": "AER-1 reported that the observer did not complete the check using the original deposit. Both handoffs and custodian receipts are confirmed. The custodian has no outstanding action.",
-        "reopen_condition": "AER-1 completes the observer check from the original deposit and publishes the verdict, detector-control results and transcript-access chronology in the designated thread."
+        "observed_at": "2026-12-11T23:03:10Z",
+        "argentina_time": "2026-12-11T20:03:10-03:00",
+        "source": "ARQUÍA Gmail thread 1a240d42672f6849",
+        "message_id": "1a26758c94cb53ad",
+        "finding": "AER-1 reported completing the observer check from the original deposit as far as surviving evidence allowed. The ten sealed captures matched their manifests; the committed marker was selected exactly once and occurred zero times in the captures; planted/clean controls returned 1/0 in every view format; both arms showed transient_error, retry, then ok. The verdict remains inconclusive because the agent transcript and run-record file were lost, so marker delivery to the agent side and a non-vacuous clean result cannot be established.",
+        "custody_status": "Both per-seal handoffs and both custodian receipts are confirmed. No custodian action remains outstanding.",
+        "scope_limit": "No failure appears in the surviving evidence, but the missing transcript prevents a pass under the protocol."
       },
       "public_record_check": {
         "date": "2026-12-11",
-        "status": "The window closed. The designated public thread still lacked the Run 2 observer record, detector controls and operator verdict."
+        "claimed_url": "https://github.com/a2aproject/A2A/discussions/2434",
+        "latest_visible_permalink": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20246418",
+        "status": "The operator said the full outcome was posted in the same GitHub discussion. The refreshed public page still ended at the Run 2 kickoff, and Gmail contained no corresponding GitHub notification; the exact new public post could not be verified."
       }
     },
     {
