@@ -50,10 +50,12 @@ for pid in children:os.waitpid(pid,0)
 ''')
         with self.assertRaises(ValueError):candidate.respond({'op':'timeout'},VIEW)
         boundary=candidate.transcript[-1]['resource_boundary']
+        # Keep the real counter values in CI even when an assertion fails.
+        print(json.dumps({'probe':'bounded-aggregate-memory','receipt':boundary},sort_keys=True),flush=True)
+        self.assertTrue(boundary['payload_released'])
         self.assertTrue(boundary['cleanup_verified'])
         self.assertGreater(boundary['observed_counters']['memory.events']['oom_kill'],0)
         self.assertNotEqual(candidate.transcript[-1]['exit_code'],0)
-        print(json.dumps({'probe':'bounded-aggregate-memory','receipt':boundary},sort_keys=True))
 
     def test_detached_descendants_are_removed_after_timeout(self):
         candidate=self.candidate('''pid=os.fork()

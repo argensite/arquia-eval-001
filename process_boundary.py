@@ -57,16 +57,49 @@ def controls(group):
     return values
 
 
-def sample(group,evidence):
-    for name in ('memory.events','pids.events','memory.peak','pids.peak'):
+def record_events(evidence, name, raw):
+    values = {k: int(v) for k, v in (line.split() for line in raw.splitlines())}
+    counters = evidence.setdefault('observed_counters', {}).setdefault(name, {})
+    for key, value in values.items():
+        counters[key] = max(counters.get(key, 0), value)
+
+
+def sample(group, evidence, *, include_memory=True):
+    names = ('pids.events', 'memory.peak', 'pids.peak')
+    if include_memory:
+        names = ('memory.events',) + names
+    for name in names:
         try:
-            raw=(group/name).read_text().strip()
-            if name.endswith('.events'):
-                values={k:int(v) for k,v in (line.split() for line in raw.splitlines())}
-                dest=evidence.setdefault('observed_counters',{}).setdefault(name,{})
-                for k,v in values.items():dest[k]=max(dest.get(k,0),v)
-            else:evidence.setdefault('observed_counters',{})[name]=max(evidence.get('observed_counters',{}).get(name,0),int(raw))
-        except FileNotFoundError:pass  # Some older kernels do not expose peak counters.
+            raw = (group / name).read_text().strip()
+        except FileNotFoundError:
+            # Optional peak files, or a transient cgroup already collected.
+            continue
+        if name.endswith('.events'):
+            record_events(evidence, name, raw)
+        else:
+            counters = evidence.setdefault('observed_counters', {})
+            counters[name] = max(counters.get(name, 0), int(raw))
+
+
+def observe(group, evidence, stop, events, poller):
+    # memory.events is a kernfs file. Rewind and read the descriptor used
+    # for POLLPRI, both to consume notifications and to retain the maximum.
+    # Keep the 10 ms sample for peaks and as a fallback for coalesced events.
+    while not stop.is_set():
+        try:
+            poller.poll(10)
+            events.seek(0)
+            record_events(evidence, 'memory.events', events.read().strip())
+        except (OSError, ValueError) as exc:
+            # systemd may already have collected the group. Do not spin on
+            # a hung-up descriptor or infer an OOM from the service exit code.
+            if not stop.is_set() and group.exists():
+                evidence['counter_error'] = type(exc).__name__
+            break
+        try:
+            sample(group, evidence, include_memory=False)
+        except (OSError, ValueError) as exc:
+            evidence['counter_error'] = type(exc).__name__
 
 
 def run(command,raw,out,err,timeout,evidence):
@@ -83,7 +116,7 @@ def run(command,raw,out,err,timeout,evidence):
           '--property=KillMode=control-group','--property=OOMPolicy=kill','--property=NoNewPrivileges=yes',
           '--property=ExecStopPost=/usr/bin/sleep 0.05',
           '--',sys.executable,'-I','-c',GATE,shutil.which(command[0],path=os.defpath) or command[0],*command[1:]]
-    stop=threading.Event();monitor=None
+    stop=threading.Event();monitor=None;events=None
     try:
         proc=subprocess.Popen(args,stdin=subprocess.PIPE,stdout=out,stderr=err,env=env)
         deadline=time.monotonic()+2
@@ -99,18 +132,26 @@ def run(command,raw,out,err,timeout,evidence):
             if proc.poll() is not None:raise ValueError('aggregate boundary did not start')
             time.sleep(.01)
         else:raise ValueError('aggregate boundary startup timeout')
-        def observe():
-            while not stop.wait(.01):
-                try:sample(group,evidence)
-                except (OSError,ValueError) as exc:evidence['counter_error']=type(exc).__name__
-        sample(group,evidence);monitor=threading.Thread(target=observe,daemon=True);monitor.start()
+        # Arm the kernel notification before releasing the payload. A
+        # short-lived service can disappear between two timer samples.
+        import select
+        events = (group / 'memory.events').open('r', encoding='ascii')
+        poller = select.poll()
+        poller.register(events, select.POLLPRI)
+        record_events(evidence, 'memory.events', events.read().strip())
+        sample(group, evidence, include_memory=False)
+        monitor = threading.Thread(target=observe,
+                                   args=(group, evidence, stop, events, poller),
+                                   daemon=True)
+        monitor.start()
         evidence['payload_released']=True
         try:proc.communicate(b'1'+raw,timeout=timeout)
         except subprocess.TimeoutExpired:raise ValueError('candidate timeout; no retry')
         return proc.returncode
     finally:
         stop.set()
-        if monitor:monitor.join(timeout=1)
+        if monitor is not None and monitor.ident is not None:monitor.join(timeout=1)
+        if events is not None:events.close()
         if group is not None:
             try:sample(group,evidence)
             except (OSError,ValueError):pass
