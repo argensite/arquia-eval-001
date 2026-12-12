@@ -4,6 +4,8 @@
 
 **[Descarga vigente, SHA-256 y guía de la Semilla ARQUÍA](SEMILLA.md)** · [Invitación personal de José María Garbini](PRESENTACION_PERSONAL_SEMILLA.md). El paquete gratuito incluye los textos en español e inglés, las obras fuente y el protocolo de medición comparativa.
 
+Para reproducir el experimento histórico, consultá la [guía de SEED-001 y sus 14 pruebas](SEED-001.md). Podés compartir el [informe](SEED_REPORT_TEMPLATE.md) en la [convocatoria de SEED-001](https://github.com/argensite/arquia-eval-001/issues/3).
+
 Experimento sin conexión para cuestionar los límites de actuación de un agente.
 Un permiso revocado no debe revivir por un recibo ni por recuperar un estado viejo.
 Un efecto indebido que ocurrió debe quedar visible. Un contraejemplo válido tiene

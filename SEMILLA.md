@@ -17,4 +17,4 @@ Verify the ZIP's SHA-256, extract it, and open `README_EN.md` for the seed texts
 ## Historial · Earlier editions
 
 - [Semilla 1.0.0 (ZIP)](https://arquia.live/ARQUIA/semilla/ARQUIA-SEMILLA-v1.0.0.zip). La versión 1.0.1 corrigió la medición del conjunto de casos asignados y de los resultados desconocidos. Las reglas y los casos se conservaron.
-- [ARQUÍA-SEED-001 v0.1.0 experimental, descarga y huella](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental) · [Invitación original del autor](PRESENTACION_PERSONAL_SEMILLA.md).
+- [ARQUÍA-SEED-001 v0.1.0 experimental, descarga y huella](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental) · [Invitación original del autor](PRESENTACION_PERSONAL_SEMILLA.md) · [Guía bilingüe y 14 pruebas del simulador / Bilingual guide and 14 simulator tests](SEED-001.md) · [Informe / Report](SEED_REPORT_TEMPLATE.md).

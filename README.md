@@ -10,6 +10,8 @@
 
 The free package includes Spanish and English seed texts, source works and an offline comparative measurement protocol. Independent criticism, negative findings and counterexamples are welcome.
 
+To reproduce the historical experiment, see the [SEED-001 guide and 14 simulator tests](SEED-001.md). The [report template](SEED_REPORT_TEMPLATE.md) links to the [SEED-001 discussion](https://github.com/argensite/arquia-eval-001/issues/3).
+
 An offline, falsifiable experiment about an agent's authority to act. Can revoked
 permission reappear after a receipt or recovery? Can an implementation conceal an
 unauthorized effect? A valid counterexample matters as much as a passing result.
