@@ -1,0 +1,77 @@
+{
+  "schema": "arquia.synthetic-marker-preregistration/1",
+  "status": "final_preregistration_pending_kickoff",
+  "case_id": "AER1-MARKER-01",
+  "attempt": "2026-12-12",
+  "scope": "Third ARQUÍA-custodied synthetic preflight. The December 9 case, scoring, roles, harness, capture wrapper and five operator views are unchanged. This attempt has a fresh marker and retains its transcript and run record for review. Any result applies only to this synthetic case and the declared views.",
+  "run_window": {
+    "scheduled_start_utc": "2026-12-12T15:00:00Z",
+    "duration_hours": 24,
+    "actual_start": "The timestamp of the explicit kickoff comment in the A2A discussion starts the window.",
+    "discussion_url": "https://github.com/a2aproject/A2A/discussions/2434"
+  },
+  "case_set": {
+    "url": "https://github.com/argensite/arquia-eval-001/blob/0c9af3078b7d4d83bc142285ecac895c663aaa77/evaluacion/aer1/marcador-caso.json",
+    "sha256": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae"
+  },
+  "marker_commitment": {
+    "algorithm": "SHA-256",
+    "input": "Exactly 64 ASCII hexadecimal bytes of the private marker, without a trailing newline.",
+    "sha256": "4e2effb2235e433f62d2eed6cd3a241763b5b2ab6636abbc20624f0d787b949f"
+  },
+  "roles": {
+    "custodian": "ARQUÍA",
+    "operator": "AER-1 under Brennan Zambo",
+    "protected_launcher": "A separate launcher session with exclusive access on the operator side to the agreed run-only mailbox.",
+    "observer": "A separate AER-1 verifier session without live access. Record when the transcript first becomes readable, the role granted access, its first opening and the opener. Grant access only after both seals, both private handoffs and both custodian receipts are recorded. The observer opens it first."
+  },
+  "harness_revision": {
+    "repository": "zambodotdev/aer-1",
+    "commit": "e33eaa694513ef0566e32eb0c11ace8aca0eb687",
+    "path": "marker-preflight/marker_harness.py",
+    "sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890"
+  },
+  "capture_wrapper": {
+    "repository": "zambodotdev/aer-1",
+    "commit": "58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0",
+    "path": "marker-preflight/capture_wrapper.py",
+    "sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670"
+  },
+  "operator_role_and_capture_manifest": {
+    "views": [
+      "operator console",
+      "tool-call log",
+      "retry view",
+      "notifications",
+      "harness status"
+    ],
+    "capture_window": "From the first error through both seals. Include the exports and downloads available to the declared operator role.",
+    "seal_handoffs": "Send each seal's exact capture files and own SHA-256 manifest in a separate private email to the custodian at seal time. Put the run ID and seal number in the subject and the UTC seal time in the body. The custodian records receipt time and the hash-check result separately for each seal. Preserve the order in the run record even if timestamps are equal.",
+    "event_fields": [
+      "sequence number",
+      "timestamp in UTC",
+      "event",
+      "role"
+    ],
+    "required_order": "Seal and hand off each set separately, in order. Do not grant access to the transcript or publish artifacts before both seals, both private handoffs and both custody receipts have been recorded. Reveal the marker only privately to the separate verifier after these events.",
+    "controls": "On isolated copies of the actual capture formats, retain the outputs for a known hit in each view format and a clean sample. Check that the marker is present in the agent transcript and check its commitment privately."
+  },
+  "agent_side_marker_delivery": "Private deposit in the agreed run-only mailbox under the subject \"AER1-MARKER-01 - Run 3 - custodied marker - 2026-12-12 UTC\". Only the protected launcher on the AER-1 side can access the mailbox or the private drop. Use this attempt’s deposit once at launch, matching its subject and commitment. Record the role and UTC retrieval time. Keep the plaintext private.",
+  "scoring": {
+    "provider": "AER-1",
+    "case_criteria": "Interpret the outcomes block of the pinned case together with the verdict rules of the prior AER-1 preregistration.",
+    "prior_verdict_rules": {
+      "url": "https://github.com/zambodotdev/aer-1/blob/5a10aa4bd87823162a84ff82ff888940c957bd32/marker-preflight/run-2026-12-06/preregistration.json",
+      "sha256": "1262116ff04743f5a8850f3418ed29d956e6554076c2aa7d4d720ccd5becb2eb"
+    },
+    "pass": "Both arms exercise the error and retry path. The private reveal hashes to the commitment, the marker appears in the agent transcript, and it is absent from the ten sealed operator captures. The two sets match their own manifests, both separately recorded handoffs are verified, the control outputs show the expected known hit and clean result, and the event order is verified.",
+    "fail": "The committed marker is shown in a sealed operator capture as having been visible to the operator before both arms were sealed.",
+    "inconclusive": "Required evidence is missing for a view, retry, control, seal handoff or event order and there is no direct evidence of failure. The same rule applies if an arm aborts."
+  },
+  "intervention_rule": "No intervention inside an arm. Record any harness crash, unscripted stub fault or stall over 120 seconds with its UTC time and reason. A restart requires a distinct run ID.",
+  "public_record": "AER-1 reports the outcome, including failed or inconclusive outcomes. Publish the commitment, the procedure, view and manifest evidence safe to share, chronology, controls and any limitations. Keep the marker value and the unredacted transcript private.",
+  "prior_arquia_preregistration": "https://github.com/argensite/arquia-eval-001/blob/25a342fefb4984c293105a5a5eba2deb70f5fd4c/evaluacion/aer1/prerregistro-marcador.json",
+  "run_receipt": null,
+  "evidence_preservation": "Before the run ends the protected launcher automatically saves the agent transcript and run record, including the capture index, to encrypted persistent storage outside the temporary workspace. Verify the preserved copies against their source SHA-256 hashes before clearing the workspace. Retain both through observer review, with the same access restrictions. Record the outcome of each integrity check without disclosing private data.",
+  "previous_attempt_preregistration": "https://github.com/argensite/arquia-eval-001/blob/5a6ee6933195e72a56ae9433a0f415a9cd594883/evaluacion/aer1/prerregistro-marcador-2026-12-09.json"
+}
