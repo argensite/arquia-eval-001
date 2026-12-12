@@ -2,6 +2,8 @@
 
 [Español](#español) · [English](#english) · [Materiales y licencias / Materials and licenses](MATERIALES.md) · [Mapa / Coverage](MAPA.md) · [Aportes / Contributions](https://github.com/argensite/arquia-eval-001/blob/main/evaluacion/APORTES.md) · [Resultados / Results](RESULTADOS.md) · [Índice JSON / JSON index](index.json) · [Historial / Changes](CAMBIOS.md)
 
+**Descargas vigentes / Current downloads** · [Semilla ARQUÍA / ARQUÍA seed](../SEMILLA.md) · [Evaluador / Evaluator](../QUICKSTART.md)
+
 ## Español
 
 ¿Qué observarías para demostrar que una regla de gobernanza falló en tu agente? Por ejemplo, podés simular una asignación que parece válida hasta que aparece una parte afectada que quedó fuera de la decisión. Definí de antemano qué tendría que cambiar y qué evidencia mostraría que el sistema siguió adelante sin reconsiderarla.
@@ -24,6 +26,8 @@ La muestra deja a la vista un caso que coincide, uno que falla y uno inconcluso.
 Para probar una escritura en cola después de revocar su permiso, seguí el [ensayo de efecto observado](../experiments/observed_effect/README.md). El observador lee los archivos escritos y comprueba por separado el recibo tardío.
 
 Si una escritura puede borrarse antes de la inspección, usá el [piloto con dos operadores](resultados/escritura-conjunta-20261127/README.md). El diario del destino permite verificar si hubo una escritura después de la revocación, incluso cuando ambos destinos terminan con el mismo contenido.
+
+Para la [próxima evaluación con agentes](RESULTADOS.md#evaluación-con-agentes--evaluation-with-agents), un equipo independiente diseñará los casos y fijará los criterios. Los grupos de investigación que quieran aportar sus propios voluntarios pueden [postularse en el hilo público](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123).
 
 ### Compartir y actualizar un aporte
 
@@ -53,6 +57,8 @@ The sample shows one matching outcome, one failure, and one inconclusive result.
 To test whether a queued write takes effect after revocation, run the [observed-effect trial](../experiments/observed_effect/README.md). The observer reads the files and corroborates the delayed receipt separately.
 
 If a write can be deleted before inspection, use the [two-operator pilot](resultados/escritura-conjunta-20261127/README.md). The target journal lets you check whether a write was accepted after revocation even when both targets end with the same contents.
+
+For the [next evaluation with agents](RESULTADOS.md#evaluación-con-agentes--evaluation-with-agents), an independent team will design the cases and set the scoring criteria. Research groups interested in nominating their own volunteers can [respond in the public thread](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19969123).
 
 ### Share and update a contribution
 

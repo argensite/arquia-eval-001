@@ -1,8 +1,38 @@
 # Quickstart / Primera ejecución
 
-Download and extract a fixed release. Compare its ZIP SHA-256 with the publication
-record. Python 3.10+ is the only requirement for reference, examples and checks.
-All commands below run offline. Execute from the extracted package directory.
+## Descarga vigente · Current download
+
+**ARQUÍA-EVAL-001 · revisión / revision `772b352`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/772b352e9c7429c7ceb6227b7faaa73dae266044.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256)
+
+Esta revisión conserva las tres baterías, corrige la finalización preautorizada
+para que dependa del permiso exacto e incluye los ensayos de custodia y de
+escritura observada. Descomprimí el código y ejecutá `python3 verify_package.py`
+para verificar sus archivos contra el manifiesto fijado.
+
+The revision retains all three suites, checks the exact grant for preauthorized
+completion and includes the custody and observed-write trials. Extract the ZIP
+and verify its files against the pinned manifest with `python3 verify_package.py`.
+Python 3.10+ is the only requirement for the offline commands below.
+
+**Qué revisión anotar.** La revisión de esta página y la del paquete ejecutado
+pueden ser distintas. Si descargaste el ZIP, anotá el SHA completo del commit
+indicado en su enlace y el resultado de verificarlo con su manifiesto fijado.
+Si usaste Git, anotá el SHA que devuelve `git rev-parse HEAD` en el directorio de
+la corrida. Citá la guía por separado: su enlace no identifica el código que
+ejecutaste.
+
+**Which revision to report.** This page and the package you ran may come from
+different revisions. If you downloaded the ZIP, record the full commit SHA from
+its download link and the result of checking it against the pinned manifest.
+If you used Git, record the SHA returned by `git rev-parse HEAD` in the checkout
+where you ran the test. Cite this guide separately: its URL does not identify
+the code you ran.
+
+## Versiones anteriores · Earlier releases
+
+Usá la edición que cita cada informe para repetir una corrida anterior. Use the
+edition cited by each report when reproducing earlier runs. [Paquetes y huellas,
+incluidos v0.2.4 preliminar y v0.1.2 estable / Release archives and checksums](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
 
 ## Linux and macOS
 
@@ -15,6 +45,7 @@ python3 verify_report.py historical.json --cases cases.json
 python3 verify_report.py community.json --cases suites/community-v1.json
 python3 render_report.py historical.json --output historical.md
 python3 check_all.py --output checks
+python3 -m unittest -v experiments.custody_pilot.test_pilot experiments.observed_effect.test_observation
 ```
 
 ## Windows PowerShell
@@ -28,6 +59,7 @@ py -3 verify_report.py historical.json --cases cases.json
 py -3 verify_report.py community.json --cases suites/community-v1.json
 py -3 render_report.py historical.json --output historical.md
 py -3 check_all.py --output checks
+py -3 -m unittest -v experiments.custody_pilot.test_pilot experiments.observed_effect.test_observation
 ```
 
 Report readers accept UTF-8 with or without BOM. Avoid UTF-16 redirection in older

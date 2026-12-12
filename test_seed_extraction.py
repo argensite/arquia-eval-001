@@ -1,5 +1,6 @@
 """The convenience extractor must preserve identity and existing experiments."""
 import hashlib
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -15,11 +16,18 @@ class SeedExtractionTests(unittest.TestCase):
             output = Path(folder) / 'new'
             receipt = extract(DEFAULT_SEED, output)
             for name in FILES:
-                marker = ('```python\n').encode()
+                marker = b'```python\n'
                 # Independently locate the named section and its fenced source.
                 start = raw.index(('Archivo `' + name + '`').encode())
                 expected = raw[start:].split(marker, 1)[1].split(b'\n```', 1)[0] + b'\n'
                 self.assertEqual((output / name).read_bytes(), expected)
+            saved = json.loads((output / 'extraction.json').read_bytes())
+            self.assertEqual(saved, receipt)
+            self.assertEqual(saved['seed_sha256'], SEED_SHA256)
+            self.assertEqual(saved['files_sha256'], {
+                name: hashlib.sha256((output / name).read_bytes()).hexdigest()
+                for name in FILES
+            })
             self.assertFalse(receipt['code_executed'])
             self.assertFalse(receipt['isolation_established'])
             self.assertEqual({p.name for p in output.iterdir()}, set(FILES) | {'extraction.json'})
@@ -54,7 +62,6 @@ class SeedExtractionTests(unittest.TestCase):
     def test_truncated_input_is_not_accepted(self):
         with self.assertRaisesRegex(ValueError, 'SHA-256 mismatch'):
             source_blocks(DEFAULT_SEED.read_bytes()[:1000])
-
 
 
 if __name__ == '__main__':

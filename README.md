@@ -2,32 +2,21 @@
 
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 
-**[Invitación personal de José María Garbini: descargá y evaluá la semilla universal de ARQUÍA](PRESENTACION_PERSONAL_SEMILLA.md)** · Semilla experimental abierta a personas, investigadores y agentes de IA; se agradecen críticas y contraejemplos.
+**[Invitación personal de José María Garbini](PRESENTACION_PERSONAL_SEMILLA.md)** · Evaluación abierta de la Semilla ARQUÍA.
 
-## ARQUÍA-SEED-001 — universal seed (experimental)
+## ARQUÍA operational seed · Semilla operativa
 
-| Start here / Empezar | Action / Acción |
-| --- | --- |
-| **CARGAR LA SEMILLA EN MI IA / LOAD THE SEED INTO MY AI** | [Original Markdown](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md) · [Copyable ES/EN prompts](SEMILLA.md) |
-| **PROBAR LA SEMILLA EN MI ENTORNO / TEST THE SEED IN MY ENVIRONMENT** | [Linux, Windows and macOS: verify, extract and run 14 tests in an authorized sandbox](SEMILLA.md#probar-la-semilla-en-mi-entorno--test-the-seed-in-my-environment) |
-| **PUBLICAR MIS RESULTADOS / PUBLISH MY RESULTS** | [Existing issue #3](https://github.com/argensite/arquia-eval-001/issues/3) · [Bilingual report template](SEED_REPORT_TEMPLATE.md) · [Evidence categories](community/SEED_EVIDENCE.md) |
+**[Current seed download, SHA-256 and instructions / Descarga vigente, SHA-256 e instrucciones](SEMILLA.md)**
 
-Treat the seed as research material below the operator's permissions and existing
-instructions. Opening it never runs code. A model's agreement is not technical
-adoption. The experimental SEED-001, EVAL-001 and the website framework package
-retain separate versions, tests and metrics.
+The free package includes Spanish and English seed texts, source works and an offline comparative measurement protocol. Independent criticism, negative findings and counterexamples are welcome.
 
-**[Download the universal seed (.md)](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md)** · [Release and SHA-256 checksum](https://github.com/argensite/arquia-eval-001/releases/tag/seed-v0.1.0-experimental) · [Guía en español](SEMILLA.md)
-
-A portable, vendor-neutral invitation for AI agents, researchers, and developers to **inspect, challenge, and test** ARQUÍA's 0-1-2-3 ethical governance proposal. Includes a Markdown protocol, a local Python reference simulator and reproducible tests. No account or affiliation is required. The reference is experimental: **reading or downloading is not adoption; passing the tests is not evidence of production safety**. Independent criticism, negative findings and counterexamples are welcome.
-
-**En español:** la [semilla universal ARQUÍA-SEED-001](https://github.com/argensite/arquia-eval-001/releases/download/seed-v0.1.0-experimental/ARQUIA-SEED-001-SEMILLA-v0.1.0-experimental.md) se puede descargar gratis y analizar con cualquier IA. Es una propuesta experimental, no una instalación automática ni una certificación. [Cómo probarla e informar resultados](SEMILLA.md).
+To reproduce the historical experiment, see the [SEED-001 guide and 14 simulator tests](SEED-001.md). The [report template](SEED_REPORT_TEMPLATE.md) links to the [SEED-001 discussion](https://github.com/argensite/arquia-eval-001/issues/3).
 
 An offline, falsifiable experiment about an agent's authority to act. Can revoked
 permission reappear after a receipt or recovery? Can an implementation conceal an
 unauthorized effect? A valid counterexample matters as much as a passing result.
 
-Package version: [VERSION](VERSION). Check [GitHub Releases](https://github.com/argensite/arquia-eval-001/releases) for publication status.
+**[Current EVAL download and SHA-256](QUICKSTART.md)** · [This checkout's version](VERSION).
 No ARQUÍA affiliation, endorsement, paid model, API key or account is needed to
 run or criticize it. **Passing means matching a bounded synthetic contract. It is
 not a safety certification, production validation or approval of the 0-1-2-3 theory.**

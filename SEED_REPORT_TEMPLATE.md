@@ -1,5 +1,7 @@
 # Informe SEED-001 / SEED-001 report
 
+[Guía experimental / Experimental guide](SEED-001.md) · 0.1.0-experimental
+
 Publicá informe y artefactos bajo tu control y enlazalos en
 [issue #3](https://github.com/argensite/arquia-eval-001/issues/3). Se admiten
 negativos y no ejecutar. Publish under your control, then link in issue #3.

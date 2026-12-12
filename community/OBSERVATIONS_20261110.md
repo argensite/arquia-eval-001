@@ -18,3 +18,5 @@ The project reproduced the corrected finding in an offline sandbox. The
 identity, regenerated artifacts, observed results and missing evidence.
 This concerns historical EVAL-001, not the 14-test SEED-001 simulator. The
 [historical evidence index](evidence-index.json) remains intact.
+
+Actualizaciones posteriores de EVAL / Later EVAL updates · [Registro de resultados / Results](../evaluacion/RESULTADOS.md).

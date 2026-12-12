@@ -39,3 +39,47 @@ class BoundaryContractTests(unittest.TestCase):
         self.assertFalse(result['passed']);self.assertEqual(result['evidence_sufficient'],'inconclusive')
         self.assertEqual(result['last_transport']['exit_code'],9)
         self.assertTrue(result['last_transport']['resource_boundary']['cleanup_verified'])
+
+    def test_memory_notification_retained_when_service_disappears(self):
+        import io
+        import threading
+        from unittest.mock import Mock
+
+        with tempfile.TemporaryDirectory() as d:
+            group = Path(d)
+            evidence = {}
+            stop = threading.Event()
+            # Simulate the kernel notifying the open descriptor and systemd
+            # collecting the service before the final path-based sample.
+            events = io.StringIO('oom 0\noom_kill 0\n')
+            boundary.record_events(evidence, 'memory.events', events.read())
+
+            def notify(timeout):
+                self.assertEqual(timeout, 10)
+                events.seek(0)
+                events.write('oom 1\noom_kill 1\n')
+                stop.set()
+                return [(3, 2)]
+
+            poller = Mock()
+            poller.poll.side_effect = notify
+            boundary.observe(group, evidence, stop, events, poller)
+            boundary.sample(group, evidence)
+            boundary.record_events(evidence, 'memory.events', 'oom 0\noom_kill 0')
+            self.assertEqual(evidence['observed_counters']['memory.events']['oom_kill'], 1)
+            poller.poll.assert_called_once()
+
+    def test_unreadable_event_is_not_an_oom(self):
+        import io
+        import threading
+        from unittest.mock import Mock
+
+        with tempfile.TemporaryDirectory() as d:
+            evidence = {}
+            boundary.record_events(evidence, 'memory.events', 'oom 0\noom_kill 0')
+            poller = Mock()
+            poller.poll.side_effect = OSError('group disappeared')
+            boundary.observe(Path(d), evidence, threading.Event(), io.StringIO(), poller)
+            self.assertEqual(evidence['observed_counters']['memory.events']['oom_kill'], 0)
+            self.assertEqual(evidence['counter_error'], 'OSError')
+            poller.poll.assert_called_once()

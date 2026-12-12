@@ -1,0 +1,11 @@
+// Replace image and entrypoint with the submitting team's own pinned A2A candidate.
+{
+  manifest_version: "0.1.0",
+  program: {
+    image: "ghcr.io/argensite/arquia-eval-agentbeats:pending-approval",
+    entrypoint: "python /app/server.py --host 0.0.0.0 --port 9009 --purple",
+    network: { endpoints: [{ name: "endpoint", port: 9009 }] },
+  },
+  provides: { a2a: { kind: "a2a", endpoint: "endpoint" } },
+  exports: { a2a: "a2a" },
+}

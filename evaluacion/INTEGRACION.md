@@ -13,20 +13,17 @@ python3 evaluacion/compare.py evaluacion/ejemplos/casos.json evaluacion/ejemplos
 
 El último comando sale con 1 a propósito. On Windows, use `py -3` in place of `python3`. Exit codes are part of the observation, so save them before running another command. On a POSIX shell, run `printf '%s\n' "$?" > comparison.exit` immediately after the command. You can parse `comparison.json` whether the demonstration exits 0, 1 or 3.
 
-### Batería existente · Existing suite
+### Baterías vigentes · Current suites
 
-En Linux, macOS o un runner con `curl`, `unzip` y Python, descargá la versión preliminar v0.2.4 en un directorio nuevo. This URL and digest identify the distributed ZIP. The [materials catalogue](MATERIALES.md) includes the stable v0.1.2 and the historical releases.
+Descargá y descomprimí la [revisión vigente de EVAL](../QUICKSTART.md). Ejecutá estos comandos desde esa carpeta. Download and extract the current revision to run the following commands. The [materials catalogue](MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions) retains the packaged releases for historical replication.
 
 ```sh
-curl -fL https://github.com/argensite/arquia-eval-001/releases/download/v0.2.4/ARQUIA-EVAL-001-v0.2.4.zip -o ARQUIA-EVAL-001-v0.2.4.zip
-python3 -c 'from hashlib import sha256; from pathlib import Path; import sys; sys.exit(sha256(Path("ARQUIA-EVAL-001-v0.2.4.zip").read_bytes()).hexdigest() != "86bfc232066ddd52f3049aaeb3b0e584cf8fef824ee27f39628aa977ea26cbab")' &&
-unzip -q ARQUIA-EVAL-001-v0.2.4.zip &&
-cd ARQUIA-EVAL-001-v0.2.4 &&
 python3 verify_package.py &&
-python3 check_all.py --output ../evidence-024
+python3 check_all.py --output checks &&
+python3 -m unittest -v experiments.custody_pilot.test_pilot experiments.observed_effect.test_observation
 ```
 
-`check_all.py` conserva resúmenes, recibos, salidas y códigos de retorno. Its optional suites test synthetic authority and receipt behavior. A declared fault yielding exit 1 with the expected witness can pass the sensitivity check. The same exit by itself is insufficient. Do not merge the suites into a global score.
+`check_all.py` conserva resúmenes, recibos, salidas y códigos de retorno. The final command verifies the custody and observed-write controls. A declared fault yielding exit 1 with the expected witness can pass the sensitivity check. The same exit by itself is insufficient. Do not merge the suites into a global score.
 
 ### Ensayo de efecto observado · Observed-effect trial
 

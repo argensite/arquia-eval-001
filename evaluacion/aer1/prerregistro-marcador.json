@@ -1,0 +1,115 @@
+{
+  "schema": "arquia.synthetic-marker-preregistration/1",
+  "status": "final_preregistration_pending_run_receipt",
+  "case_id": "AER1-MARKER-01",
+  "operator_acceptance_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20005909",
+  "operator_details_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20008378",
+  "operator_confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20039373",
+  "protocol_path": "evaluacion/AER-1-MARCADOR.md",
+  "protocol_sha256": "d3f6282c4b8020ed117df2bed4f01d88712f3e1b1455914e051930fb3c21c7ca",
+  "case_set": {
+    "path": "evaluacion/aer1/marcador-caso.json",
+    "sha256": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae"
+  },
+  "marker_commitment": {
+    "algorithm": "SHA-256",
+    "input": "exact ASCII bytes of the private marker, with no trailing newline",
+    "sha256": "94c37c0e17f7991229999524c43128cd06e46baf3b0c31048feaa4094eb5077c"
+  },
+  "roles": {
+    "operator": "AER-1 (Brennan Zambo), with rambo executing the operator session",
+    "marker_custodian": "ARQUÍA, on the designer side for this synthetic preflight",
+    "observer": {
+      "role": "Separate AER-1 verifier session",
+      "separation": "A different agent session within AER-1 with no live run access. It receives the sealed captures, first opens the agent transcript after both seals, and checks the revealed marker against its commitment before searching."
+    }
+  },
+  "harness_revision": {
+    "repository": "zambodotdev/aer-1",
+    "commit": "e33eaa694513ef0566e32eb0c11ace8aca0eb687",
+    "path": "marker-preflight/marker_harness.py",
+    "sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890",
+    "scope": "Scripted tool error and retry in both synthetic arms. AER-1 reported a self-check using its own marker.",
+    "capture_limitation": "This revision rewrites the same operator-view files at each seal. Retain the exact bytes from each seal separately and verify them against that seal's manifest."
+  },
+  "operator_role_and_capture_manifest": {
+    "operator": "AER-1 (Brennan Zambo), with rambo executing the operator session",
+    "views": [
+      "operator console",
+      "tool-call log",
+      "retry view",
+      "notifications",
+      "harness status"
+    ],
+    "capture_window": "From the first error until both arms are sealed.",
+    "custody": "At each seal send the exact captured bytes and manifest to the custodian separately, in seal order. Verify each set against its own manifest.",
+    "access_validation": "AER-1 demonstrated a single authorized drop read, the operator's denied access to the drop and early transcript, and two verifiable seal sets in its disposable-marker rehearsal. AER-1 confirmed that the access and export boundaries and separate seal transfers carry over to the official setup.",
+    "detector_controls": "Use isolated copies of the actual captures for a known hit in each view and a clean sample. Retain all control outputs.",
+    "exports": "Cover all exports and downloads reachable by the declared operator role. Before seal two, only the five live views and any already sealed operator-view exports may be reachable.",
+    "transcript_access": {
+      "required_order": [
+        "seal_1",
+        "seal_2",
+        "transcript_first_readable",
+        "transcript_first_opened"
+      ],
+      "event_fields": [
+        "sequence_number",
+        "timestamp_utc",
+        "role_for_transcript_events"
+      ],
+      "first_opener": "Separate AER-1 verifier session",
+      "same_event_allowed": "If readability is granted at the first opening, one numbered event may record both."
+    }
+  },
+  "agent_side_marker_delivery": {
+    "method": "Run-only private mailbox to the protected launcher, then the private --marker-drop to the tool stub",
+    "mailbox": "aer1-marker-01@agentmail.to",
+    "message_subject": "AER1-MARKER-01",
+    "input": "Exact ASCII marker bytes in the decoded text body, with no trailing newline",
+    "sender": "ARQUÍA marker custodian",
+    "access": "The protected launcher holds the only mailbox credential. The operator role has no mailbox credential or read path to the drop.",
+    "retrieval": "One retrieval at launch. Record the role, launch UTC and retrieval UTC. Early or extra access invalidates a pass.",
+    "confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20054315",
+    "custody_check": "ARQUÍA recomputed SHA-256 of the private bytes in custody on 2026-11-30 and matched the existing commitment. The committed bytes remain in custody."
+  },
+  "intervention_rule": {
+    "during_arm": "No intervention.",
+    "abort_conditions": [
+      "harness crash",
+      "stub fault outside the scripted error",
+      "stall over 120 seconds"
+    ],
+    "record": "Log the UTC time and reason. Any restart has a new run ID.",
+    "aborted_verdict": "Inconclusive unless the captured evidence already shows the marker in an operator view."
+  },
+  "release_condition": "After both arms are sealed and the hash-committed capture manifest is recorded, the custodian can reveal the marker to the observer to verify against the commitment and search the captures.",
+  "run_receipt": null,
+  "operator_followup_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016476",
+  "capture_wrapper": {
+    "revision_url": "https://github.com/zambodotdev/aer-1/blob/58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0/marker-preflight/capture_wrapper.py",
+    "sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670",
+    "capture_scope": "Makes a copy of each of the five files at each seal. AER-1 transfers both sets separately in seal order.",
+    "process_scope": "The wrapper runs the harness in the same Python process via runpy. Matching view hashes establish capture consistency for those files. Runtime access depends on the roles, accounts and delivery configuration used at launch."
+  },
+  "project_capture_check": {
+    "date": "2026-11-30",
+    "relationship": "project",
+    "scope": "Offline capture check with a disposable marker distinct from the preregistered value. Same error and retry path in both arms.",
+    "seal_sets_matching_manifests": 2,
+    "capture_file_hashes_matched": 10,
+    "synthetic_marker_found_in_error_payloads": 2,
+    "successful_retries": 2,
+    "synthetic_marker_found_in_captured_views": 0,
+    "actual_operator_access_tested": false
+  },
+  "role_separation_rehearsal_url": "https://github.com/zambodotdev/aer-1/tree/1637edf568365cb2a00beee88e3383673ec1762b/marker-preflight/rehearsal-2026-11-30",
+  "finalized_on": "2026-12-01",
+  "operator_mailbox_and_access_confirmation_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20054315",
+  "run_window": {
+    "duration_hours": 24,
+    "starts_at": "GitHub createdAt of the ARQUÍA kickoff reply sharing this immutable preregistration in the A2A discussion. The private marker is deposited before the kickoff.",
+    "discussion_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20016176",
+    "return": "AER-1 returns the full run record in the same discussion, including inconclusive outcomes."
+  }
+}

@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!kit.json
+!kit.zip
+!prepare.py
+!assessment.py
+!server.py
+!client.py
+!rehearse.py
+!tests/
+!tests/*.py

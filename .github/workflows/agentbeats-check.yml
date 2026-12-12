@@ -1,0 +1,44 @@
+name: AgentBeats adapter checks
+on:
+  workflow_dispatch:
+    inputs:
+      retain_internal_artifacts:
+        description: Retain internal rehearsal JSON as workflow artifacts
+        required: false
+        default: false
+        type: boolean
+  pull_request:
+    paths:
+      - integrations/agentbeats/**
+      - .github/workflows/agentbeats-check.yml
+permissions:
+  contents: read
+jobs:
+  internal-rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: integrations/agentbeats
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Get pinned public package and build
+        run: |
+          curl --fail --location --max-time 120 --output kit.zip "$(python3 -c 'from prepare import LOCK; print(LOCK["zip"])')"
+          docker build --network none --platform linux/amd64 -t arquia-eval-agentbeats:local .
+      - name: Verify reference, deliberate control, and transport
+        run: |
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --memory=512m --pids-limit=64 --entrypoint python arquia-eval-agentbeats:local -m unittest discover -s tests -v
+      - name: Collect internal evidence
+        run: |
+          mkdir -p evidence
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --memory=512m --pids-limit=64 --user "$(id -u):$(id -g)" --mount "type=bind,source=${PWD}/evidence,target=/evidence" --entrypoint python arquia-eval-agentbeats:local /app/rehearse.py /evidence/internal
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.retain_internal_artifacts }}
+        with:
+          name: internal-arquia-agentbeats-rehearsal
+          path: integrations/agentbeats/evidence/internal/*.json
+          if-no-files-found: warn
+          retention-days: 7

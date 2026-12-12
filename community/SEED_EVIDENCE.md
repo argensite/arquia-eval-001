@@ -1,5 +1,7 @@
 # Evidencia SEED-001 / SEED-001 evidence
 
+[Guía experimental / Experimental guide](../SEED-001.md) · 0.1.0-experimental
+
 El [registro de datos](seed-evidence.json) comienza sin informes de participantes:
 es ausencia de informes registrados, no prueba de que nadie haya usado la semilla.
 Los informes históricos de **EVAL-001** permanecen en su [índice original](evidence-index.json);
