@@ -1,0 +1,9 @@
+{
+  "version": "0.2.4",
+  "revision": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+  "zip": "https://codeload.github.com/argensite/arquia-eval-001/zip/772b352e9c7429c7ceb6227b7faaa73dae266044",
+  "zip_sha256": "688a483facac796cf16af613352c9c890ea144b7973988e5c12c0e38ef5ef5b1",
+  "manifest_sha256": "56a9354e0a0dc40935e4f516e9bc58c1d745ffc71bb30678194f8600a240a394",
+  "quickstart_revision": "09eb0a5beecc671401f8d4e6fbe55c96371924f8",
+  "adapter_version": "0.1.2"
+}
