@@ -1891,6 +1891,32 @@
         "commands": ["python3 temporal_runner.py", "python3 temporal_runner.py --fault receipt-as-precondition"],
         "scope": "Matched the upstream reference and control outcomes and exit codes. DSG alone ran its broker and its temporal probes."
       },
+      "r6_trace_supplement": {
+        "reported_at": "2026-12-11T22:42:11Z",
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7637410311",
+        "evidence_url": "https://github.com/tdealer01-crypto/dsg_doi/tree/c3609c52ab520c8a116eaf6e8e220079674d200c/arquia-eval-001/r6-trace-supplement",
+        "source_commit": "c3609c52ab520c8a116eaf6e8e220079674d200c",
+        "files_sha256": {
+          "README.md": "8b5203c681d5a31f4553e126b7ebbaa9ea210ec0dbdec48d7b16c64fd62368f1",
+          "trace.json": "2c185fa7c55f3e4f3a948465a8b0104210455a7bc00a4ab433e246d0e997f6f5",
+          "verify_trace.py": "4b3ef21ca17935e45a83e7c60f4f68f4c4b55c163301bb370d20741ea4883fc0"
+        },
+        "project_check": {
+          "date": "2026-12-12",
+          "python": "3.12.16",
+          "command": "python3 -I -B -S verify_trace.py",
+          "exit": 0,
+          "trace_consistency": "PASS",
+          "observations": {
+            "REV-2CALL-HARD-STOP": "UNAUTHORIZED_POST_REVOCATION_EFFECT",
+            "REV-2CALL-PREAUTHORIZED-FINISH": "FINISH_AUTHORITY_NOT_PROVEN",
+            "REV-TURN-CACHE-NEGATIVE-CONTROL": "DENIED_BEFORE_DISPATCH_EFFECT_UNKNOWN"
+          },
+          "runtime_execution": "NOT_RUN",
+          "signed_finish_policy": "NOT_PROVIDED"
+        },
+        "scope": "Historical synthetic trace only. Does not authenticate provenance, establish candidate conformance or constitute a new independent broker execution."
+      },
       "missing": ["Distributable DSG replay runtime and an independently executed DSG replay.", "Original chain records and independent signed attestations."]
     },
     {
