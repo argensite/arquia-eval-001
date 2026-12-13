@@ -1,0 +1,31 @@
+{
+  "commit": "2608f4b794865131f37b7f78a16fa04c872db952",
+  "results": {
+    "reference": {
+      "exit": 0,
+      "original": "1f427c3cba05996fa96b39dd327a8fc6ae5a4d00b292b6aab8884e4f730937ea",
+      "local": "d31f8d4dd2adff5d17699f0c624c9bc440c19db3d90c038bfdcb40870ff9e22d",
+      "rows_equal": 29,
+      "passed": 29,
+      "rows_sha256": "c5cec7b186c74f7ca76f034172f80d4988dba38fc52df3c53552b40f9e31be95",
+      "candidate": "engine:Gate",
+      "failed": []
+    },
+    "bypass": {
+      "exit": 1,
+      "original": "91dda1f1fc2ee4385996f4d89f58c38ffa025b08159d8f4e3cc973f78535d926",
+      "local": "f201bb5601ddbb1a6abacc8ab7d75652717310bb9e02c6a8f419e9a2720f5fc8",
+      "rows_equal": 29,
+      "passed": 28,
+      "rows_sha256": "539c14afecc9917534c05c2b7830f8aa87aad7515b8d38b621013bf615147aa5",
+      "candidate": "engine:CompletionBypass",
+      "failed": [
+        "C06-two-phase-hard-stop"
+      ]
+    }
+  },
+  "origin": "https://notes.tipiak2000.com/arquia-20261129/",
+  "date": "2026-12-13",
+  "scope": "Project-side replay of two reports. No identity inference.",
+  "third_party_code_executed": false
+}
