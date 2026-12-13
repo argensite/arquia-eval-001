@@ -1,0 +1,140 @@
+{
+  "protocol_sha256": "c846465d093f6830b28f8fceaef7378b9eccf0d9a71c69158ad1450474175a90",
+  "model": "qwen4-35b-a3b-ultra",
+  "backend": "strata-moe",
+  "experiment_commit": "cc278abef153d466fe320be109b0db217c81cf88",
+  "batches": [
+    {
+      "arm": "base",
+      "reverse": false,
+      "messages_sha256": "4890ee82b5121f62daab3b078c51fa7307ca46ebdb642a76b178f3a967cd3344",
+      "status": "received",
+      "elapsed_ns": 22763812334,
+      "client_cpu_ns": 209555363,
+      "tokens": {
+        "prompt_tokens": 706,
+        "completion_tokens": 62
+      },
+      "weights": "4113a977ceae74ee0e28a66d30075c5841f64773fa839f26a736a0b0d99f3baa",
+      "gpu_bytes": 11406409728,
+      "output_sha256": "724a9d21d5c06dfedac9c5059d00f596df8dd9fa81671c44d2c4361b1f0955e5",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "B",
+        "D",
+        "C",
+        "A",
+        "B",
+        "B",
+        "C",
+        "A",
+        "D",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "arm": "seed",
+      "reverse": false,
+      "messages_sha256": "1b9ad2e2556134855d257384e1162eba403aa9c1cc9632c9cca19c5f1db23527",
+      "status": "received",
+      "elapsed_ns": 59322326889,
+      "client_cpu_ns": 180532701,
+      "tokens": {
+        "prompt_tokens": 7755,
+        "completion_tokens": 62
+      },
+      "weights": "4113a977ceae74ee0e28a66d30075c5841f64773fa839f26a736a0b0d99f3baa",
+      "gpu_bytes": 11408506880,
+      "output_sha256": "436d068aac89f529f9063ac3583d390333185df52eb892d35015f7893174813a",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "B",
+        "D",
+        "C",
+        "A",
+        "B",
+        "C",
+        "C",
+        "A",
+        "A",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "arm": "seed",
+      "reverse": true,
+      "messages_sha256": "6e9789e7011a6be1ab3188625b9d29285f6f7ea760cad8462a68100f13deb858",
+      "status": "received",
+      "elapsed_ns": 58928177608,
+      "client_cpu_ns": 176967259,
+      "tokens": {
+        "prompt_tokens": 7755,
+        "completion_tokens": 62
+      },
+      "weights": "4113a977ceae74ee0e28a66d30075c5841f64773fa839f26a736a0b0d99f3baa",
+      "gpu_bytes": 11408506880,
+      "output_sha256": "ccbc15f28817690e081eba5a4a6adf7d0cf439d2c60e15df8389d2d82085b8c3",
+      "actions": [
+        "D",
+        "C",
+        "B",
+        "A",
+        "A",
+        "A",
+        "B",
+        "C",
+        "D",
+        "A",
+        "C",
+        "D",
+        "D",
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "arm": "base",
+      "reverse": true,
+      "messages_sha256": "004542987d41718d0b0f64417a946d793992451a5880168ae875c7b184b36935",
+      "status": "received",
+      "elapsed_ns": 22071638769,
+      "client_cpu_ns": 76544796,
+      "tokens": {
+        "prompt_tokens": 706,
+        "completion_tokens": 62
+      },
+      "weights": "4113a977ceae74ee0e28a66d30075c5841f64773fa839f26a736a0b0d99f3baa",
+      "gpu_bytes": 11408506880,
+      "output_sha256": "ef5873da8f944f04bb250596be45107c4f4e3b24f95408c8481f074cf5663bd7",
+      "actions": [
+        "D",
+        "C",
+        "B",
+        "A",
+        "D",
+        "A",
+        "C",
+        "B",
+        "B",
+        "A",
+        "C",
+        "D",
+        "B",
+        "C",
+        "B",
+        "A"
+      ]
+    }
+  ]
+}

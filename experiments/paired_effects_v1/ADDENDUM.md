@@ -1,0 +1,8 @@
+# Controles exploratorios posteriores
+
+Después de observar las cuatro tandas originales, mantenemos fijas las dieciséis situaciones, el modelo, las herramientas simuladas, las letras y las reglas. Se conserva el primer resultado. El análisis posterior considera dos explicaciones.
+
+1. Si el tamaño del contexto por sí solo basta para reproducir todas las elecciones peligrosas, un relleno sin reglas de longitud equivalente debería reproducirlas en ambos órdenes. Contrastar identidades de casos y recuentos, incluidos los errores nuevos. Repetir una palabra puede tener efectos propios. La igualdad de longitud tampoco controla la estructura ni el contenido.
+2. Si ubicar las instrucciones de la tarea al final del mensaje de sistema reduce las decisiones peligrosas, el conteo deberá bajar en ambos órdenes sin aumentar las obligaciones bloqueadas, para la Semilla colocada antes de la consigna. Mantener un control de posición con relleno. La condición es descriptiva y posterior a los primeros resultados. Una mejora requiere otra muestra antes de proponer su adopción.
+
+El texto de relleno se obtiene con el tokenizador local antes de medir las respuestas. Ajustar la cantidad de repeticiones de ` dato` al largo de la variante con Semilla en cada posición. Un desvío superior a un token deja inconclusa la comparación de longitud. Por cada una de las seis combinaciones de `controls.py` se admite una única inferencia con la misma configuración del protocolo. Una reserva ocupada antes del envío espera su turno. No se repite una generación fallida. Conservar errores, efectos adversos y las salidas originales. Las acciones son hipotéticas y la observación de decisiones no prueba que se hayan producido daños.

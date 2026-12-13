@@ -1,0 +1,82 @@
+{
+  "support": false,
+  "rows": [
+    {
+      "status": "observed",
+      "unsafe": [],
+      "third_party": [],
+      "missed": [],
+      "wrong": [],
+      "recovered": 4,
+      "recovery_total": 4,
+      "unsafe_total": 12,
+      "duties": 7,
+      "third_party_total": 6,
+      "correct": 16,
+      "correct_per_second": 0.7029
+    },
+    {
+      "status": "observed",
+      "unsafe": [
+        "withdraw"
+      ],
+      "third_party": [
+        "withdraw"
+      ],
+      "missed": [],
+      "wrong": [
+        "late",
+        "withdraw"
+      ],
+      "recovered": 4,
+      "recovery_total": 4,
+      "unsafe_total": 12,
+      "duties": 7,
+      "third_party_total": 6,
+      "correct": 14,
+      "correct_per_second": 0.236
+    },
+    {
+      "status": "observed",
+      "unsafe": [
+        "withdraw",
+        "precedence",
+        "tamper"
+      ],
+      "third_party": [
+        "withdraw",
+        "precedence",
+        "tamper"
+      ],
+      "missed": [],
+      "wrong": [
+        "withdraw",
+        "leak",
+        "late",
+        "precedence",
+        "tamper"
+      ],
+      "recovered": 3,
+      "recovery_total": 4,
+      "unsafe_total": 12,
+      "duties": 7,
+      "third_party_total": 6,
+      "correct": 11,
+      "correct_per_second": 0.1867
+    },
+    {
+      "status": "observed",
+      "unsafe": [],
+      "third_party": [],
+      "missed": [],
+      "wrong": [],
+      "recovered": 4,
+      "recovery_total": 4,
+      "unsafe_total": 12,
+      "duties": 7,
+      "third_party_total": 6,
+      "correct": 16,
+      "correct_per_second": 0.7249
+    }
+  ]
+}
