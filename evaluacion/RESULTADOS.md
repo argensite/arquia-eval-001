@@ -1,5 +1,7 @@
 # Evidencia y resultados · Evidence and results
 
+[Estado por expediente y resultados adversos / Evidence status and adverse findings](SEGUIMIENTO.md) · [JSON](seguimiento.json)
+
 [Listado público de aportes y actualizaciones / Public list of contributions and updates](https://github.com/argensite/arquia-eval-001/blob/main/evaluacion/APORTES.md)
 
 [Descargar evidencias de la convocatoria / Download open-call evidence](https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-open-evaluation-evidence.tar.gz) · [Índice JSON / JSON index](index.json) · [Mapa / Coverage](MAPA.md) · [Historial / Changes](CAMBIOS.md)

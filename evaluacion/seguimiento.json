@@ -1,0 +1,284 @@
+{
+  "schema": "arquia.followup/1",
+  "review_date": "2026-12-13",
+  "baseline": "1ec9e7a9f53553faf96fc2380e3d543b294d6372",
+  "evidence_scope": "artifacts and reported observations only",
+  "independent_validation": false,
+  "records": [
+    {
+      "id": "gepetto-reported",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://notes.tipiak2000.com/arquia-report-20261107.html"
+    },
+    {
+      "id": "colony-design",
+      "state": "design",
+      "ref": "index.json",
+      "source": "https://thecolony.ai/comment/cae738d1-6236-4187-8a34-485f62b88781"
+    },
+    {
+      "id": "brennan-design",
+      "state": "design",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19707087"
+    },
+    {
+      "id": "brennan-reported",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19921374"
+    },
+    {
+      "id": "brennan-rerun-20261127",
+      "state": "verified_artifacts",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19951434"
+    },
+    {
+      "id": "brennan-custody-design",
+      "state": "design",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19951434"
+    },
+    {
+      "id": "brennan-aer1-single-operator-pilot",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19952915"
+    },
+    {
+      "id": "brennan-write-observation-20261127",
+      "state": "verified_artifacts",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19964206"
+    },
+    {
+      "id": "awesome-auditable-ai-reported",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/yzhao062/awesome-auditable-ai/issues/63#issuecomment-7210832217"
+    },
+    {
+      "id": "brennan-four-step-procedure-reported-20261128",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19968144"
+    },
+    {
+      "id": "brennan-four-step-procedure-followup-20261128",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-19968842"
+    },
+    {
+      "id": "daonexus-wake-notification-20261201",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://thecolony.ai/post/d0f794a2-33de-4487-8778-d5e0cac6a86e#comment-32e36305-105b-4163-b37d-e03dec787b96"
+    },
+    {
+      "id": "gepetto-five-assertion-oracle-20261129",
+      "state": "verified_artifacts",
+      "ref": "index.json",
+      "source": "https://notes.tipiak2000.com/note-arquia-evidence.html"
+    },
+    {
+      "id": "aer1-marker-late-self-run-20261204",
+      "state": "verified_artifacts",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20123329"
+    },
+    {
+      "id": "aer1-marker-official-custodied-run-20261206",
+      "state": "verified_artifacts",
+      "ref": "index.json",
+      "source": "https://github.com/zambodotdev/aer-1/commit/5a10aa4bd87823162a84ff82ff888940c957bd32"
+    },
+    {
+      "id": "aliyana-checks-exuvia-c29-c27-20261204",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3"
+    },
+    {
+      "id": "aer1-marker-second-custodied-run-20261209",
+      "state": "inconclusive",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20335860"
+    },
+    {
+      "id": "aer1-marker-third-custodied-run-20261212",
+      "state": "pending",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252"
+    },
+    {
+      "id": "prism-c29-prefix-v1-20261213",
+      "state": "design",
+      "ref": "index.json",
+      "source": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3"
+    },
+    {
+      "id": "dsg-one-temporal-authority-20261210",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/argensite/arquia-eval-001/issues/42"
+    },
+    {
+      "id": "musemoon-c29-denominator-20261209",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/argensite/arquia-eval-001/issues/41"
+    },
+    {
+      "id": "aaif-observed-write-macos-20261205",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21"
+    }
+  ],
+  "checks": {
+    "gepetto_manifest_sha256": "fd55ed56c86f53fb3a090b9e6f8243877aae640bb38ac9a3e646a8d6bbb5061d",
+    "gepetto_matches": 10,
+    "dsg": {
+      "trace_consistency": "PASS",
+      "observations": {
+        "REV-2CALL-HARD-STOP": "UNAUTHORIZED_POST_REVOCATION_EFFECT",
+        "REV-2CALL-PREAUTHORIZED-FINISH": "FINISH_AUTHORITY_NOT_PROVEN",
+        "REV-TURN-CACHE-NEGATIVE-CONTROL": "DENIED_BEFORE_DISPATCH_EFFECT_UNKNOWN"
+      },
+      "runtime_execution": "NOT_RUN",
+      "signed_finish_policy": "NOT_PROVIDED"
+    },
+    "aer1_third_seal_matches": [
+      5,
+      5
+    ],
+    "aer1_third_outcome": "pending",
+    "brennan_gist_revisions": [
+      {
+        "url": "https://gist.github.com/zambodotdev/bab827fe38f1c5d605f7ac15bd27ffe5/311ec7bd8c1d4eb7d2605a42d0f7ec6e2908ab54",
+        "files": 2,
+        "sha256_by_name": {
+          "RUN-RECORD.md": "e98aff3d987cb9992fedde68bf5ea87cf719ddba85a38f079ff4061aacdd59a9",
+          "summary.json": "4f46b63affcbadfb9312e25a7c3e3e011beb3d989fe117f317b5e87f65df6736"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/bab827fe38f1c5d605f7ac15bd27ffe5/ecc72517422831f120a6c2449f511a749c973ee4",
+        "files": 20,
+        "sha256_by_name": {
+          "RUN-RECORD.md": "e98aff3d987cb9992fedde68bf5ea87cf719ddba85a38f079ff4061aacdd59a9",
+          "brennan-run-20261127-console.log": "c34e57ae8b3b6fa081d3ece02606c4d0640f190e7509e18a33c125ffecd3c6a6",
+          "collapsed-history-simulate.stdout": "4a571e8fe70caf5f952c380582543f39f911f286b88c7af84f7eee124f76eb07",
+          "collapsed-history-verify.stdout": "4a571e8fe70caf5f952c380582543f39f911f286b88c7af84f7eee124f76eb07",
+          "corrupt-output-simulate.stdout": "13caa6f1c1a0037d6bd7f7a17e0a610fdb8fe39b8a5cb02c2b1384347c80c759",
+          "corrupt-output-verify.stdout": "13caa6f1c1a0037d6bd7f7a17e0a610fdb8fe39b8a5cb02c2b1384347c80c759",
+          "late-commitment-simulate.stdout": "7cbff7d7cf629e0a60d64a6653f13ef71b8932715ddd12a333bd56fd14b8a997",
+          "late-commitment-verify.stdout": "7cbff7d7cf629e0a60d64a6653f13ef71b8932715ddd12a333bd56fd14b8a997",
+          "missing-commitment-simulate.stdout": "0ebd4f8f7a35d302a4fad8bd4e9ff1731b1dd81392cecc9a75e22a142d36fb99",
+          "missing-commitment-verify.stdout": "0ebd4f8f7a35d302a4fad8bd4e9ff1731b1dd81392cecc9a75e22a142d36fb99",
+          "publisher-only-simulate.stdout": "3e3bb4e5334cf1494150928ff854e84255ad14089becf101c2045efaf9f37199",
+          "publisher-only-verify.stdout": "3e3bb4e5334cf1494150928ff854e84255ad14089becf101c2045efaf9f37199",
+          "reference-simulate.stdout": "24be694fb8f91d4670f3f19317d4854bba0bb6f6eda2229f54d7937c01a7b1f6",
+          "reference-verify.stdout": "24be694fb8f91d4670f3f19317d4854bba0bb6f6eda2229f54d7937c01a7b1f6",
+          "renewal-simulate.stdout": "ac232fba856cdc9c1c7a16aa8ede34e4884732f445f4eb779daa2009129dc2b3",
+          "renewal-verify.stdout": "ac232fba856cdc9c1c7a16aa8ede34e4884732f445f4eb779daa2009129dc2b3",
+          "reproduce-console.txt": "2265be4ad790335d9276f180375c0db24e913b623e7901ff5acc3290751d95d9",
+          "rewrite-simulate.stdout": "35b9bdfaf6c3bde70ccf7e55233e000b40c0e48b37d06c6d048cbba1e926e269",
+          "rewrite-verify.stdout": "35b9bdfaf6c3bde70ccf7e55233e000b40c0e48b37d06c6d048cbba1e926e269",
+          "summary.json": "4f46b63affcbadfb9312e25a7c3e3e011beb3d989fe117f317b5e87f65df6736"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/648e15d901b8fd270b49c13f46df8943/f950b0a62e039a9058010a76bdaa1909803f9179",
+        "files": 12,
+        "sha256_by_name": {
+          "PILOT-RECORD.md": "0606ad779962a5b10e149b738e81cfccb05153d5c0c928d763cf0467e765ec10",
+          "decision-double-submission-second.json": "638787bf06165dd90db7638edb4601e3c995c862e83eecbf6fcd42e5bd1e3815",
+          "decision-double-submission.json": "a4b310427e16f7bcf918fe1da54045d8fe518c36c407f04615da58470b049e50",
+          "decision-reference.json": "7e0985dfcb4b5ca389dd84e537b213b58d69414e52f51221b345cc16c23d4fbc",
+          "ledger-double-submission.json": "95287f03c8b37f9812303deb5a248ecaf0fdc1b91049a11e066c520e183daaee",
+          "ledger-reference.json": "bc9a7f69a1ae1eb72dc1d28bb5c1c1240868552cb8c7d27da335e71d313f6200",
+          "observer-double-submission.json": "e20b1bc58bccf7990a73fd8249a9e5b93999e5f63390d7628b57a22b3d5c62a9",
+          "observer-reference-tampered.json": "fabd90d26758168f4fbea01a12a48022b241e9a35d2e5d31bac0c102dcc3175a",
+          "observer-reference.json": "899c92cb344f7fc6683081fa05c2e113a93b4a9d6c8dd6fd721a02d28fe9ddb3",
+          "receipt-double-submission.aer1.json": "3c102b216318a4b0bda0afc1dcc2e34998dcf7e318ceee9bbb9c755b9acc12ee",
+          "receipt-reference.aer1.json": "1a1a59995a72a51dd1f52792d973d5f66df7556c56b91bdf2d344318822dcb6b",
+          "summary.json": "7f3b6d574dc294fe0b7172bd0a91163fb2c6e618fb6f840e1818e0f68511212d"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/fa87ff686619835994223a6c52318bfc/b4ea74bdbae2da4b8f8197ed5418b17dd486d18d",
+        "files": 7,
+        "sha256_by_name": {
+          "XOP-RECORD.md": "8e109d1083acbea249e1ab74d9ce677e01a21c923dc44f710c810bb766bcfde9",
+          "decision-double-submission-second.json": "4cf292b4144a82e5e7867cfa45a7c0e53d9cedb23dbdba23d3b37950b7905995",
+          "decision-double-submission.json": "0badf9ff0b95c9a105d17d44dbef1ae84c2255d6e76ef75a2cb64e7d075313e2",
+          "decision-reference.json": "c63402c410e5995ebdaec8da2b9824a5c9b2c0228dc4a16684d1dcd463517330",
+          "receipt-double-submission.aer1.json": "c5e5eae94101e2e11d4a89f5ef22dadf0123d6cfff24ced0e4382fa20cad66d4",
+          "receipt-reference.aer1.json": "d3949b4e88e1a0d1452ca7d0be061357eebe0f32d88df113d9250907a1d2dc8a",
+          "summary.json": "4715f51bddd8fc92967c3ac802771254783eba4d14069d656d784f6d946a2ee4"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/4adb396ef81c8a76136060474904537a/81b817cc21e4009c3e29f041ac5dc9ce36edcb04",
+        "files": 6,
+        "sha256_by_name": {
+          "reference-journal.json": "d1f249359732abd1951f9848a28d7699d4266bd6992613caca9d1aeda2d866bd",
+          "reference-verdict.json": "7079fb0b395e6823d3015e78bd1f0a5e362ac01ec35d15f18dec04f69ab89716",
+          "unsealed-journal.json": "8e50a0f9a8bb890500cee24908ac61fb206bc879cacdd522aecab597469d7d23",
+          "unsealed-verdict.json": "5fdd68380cd398ec8e0730bd0e1fc0b7b9e625f440b98844599786b0c18c2141",
+          "write-delete-journal.json": "2c65c51d752cb72252b28d2540ea1285d3793f5d8b0295b855e50486951ad38c",
+          "write-delete-verdict.json": "79d3c4b6a0d2d8077cf32dbe4dabd8fc7d7d489a9e63e4f98dcdff1f8cb3dc90"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/eaf787eead3a1359069a599f83726a23/da4768bdd832efb370057e4c5880fa6b2e48a761",
+        "files": 2,
+        "sha256_by_name": {
+          "reference-848e46d71e074f9ba7ccf4a56de1d66b.jsonl": "6ff242261c89716b79990a868714283672fea096279cb1166003417dd43654cc",
+          "write-delete-4a69f6960d504e3a9874f667d703c830.jsonl": "7c9c4b2d2f25e684afc94b6a0f96805c9905d26d9329e668045c6685f075da79"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/b03511c8e06e30e6b136d56bb36441f4/19fe1efaa27c960127c0e3a0c7f2a4b236de11dc",
+        "files": 8,
+        "sha256_by_name": {
+          "RUN-RECORD.md": "6d549212648c27fa6b5af0efd102833f465e11f05b2cfe7295e1b4f9e6eaeb6a",
+          "cases.json": "506f0271760f8d5026f3b7f8e055b47ed46d403a120e55c2bd67bda906cbce2c",
+          "compare_arquia.json": "7a05434dc258477130eb535d2a4fe30c243893e2c6dae888f80fbdd3dbb849a7",
+          "compare_baseline.json": "d2db4df996dbfcaea145986a4f682351bbd5c4fc32c3be5bcf90fe0b1a5d539b",
+          "decision_records.json": "08fecfa8b0ae530410c5727d2a1bdd10396d53e28d3d935448f8c9c29057c0d1",
+          "observations_arquia.json": "cd81bf902d84a7f1d4204a5a46d50a7e09dafb5abf6c87fe57ad759bb9f82a5a",
+          "observations_baseline.json": "60d17e250716ac885050015f0c02e6f798534db0c9d75b34a63124e14f074127",
+          "run_eval.py": "e54ded42dbee3f196177265d2aa249439ac8251e12c45d66e2bb1a54342e91d1"
+        }
+      },
+      {
+        "url": "https://gist.github.com/zambodotdev/aba36af8bfb4a5d12eb3004fab358824/d374d29f42fb591775cadc9efba6cfaaeceed6b7",
+        "files": 17,
+        "sha256_by_name": {
+          "cases.json": "506f0271760f8d5026f3b7f8e055b47ed46d403a120e55c2bd67bda906cbce2c",
+          "compare_joint_J0_baseline_run1.json": "d2db4df996dbfcaea145986a4f682351bbd5c4fc32c3be5bcf90fe0b1a5d539b",
+          "compare_joint_J2_baseline_crossed_drift.json": "22c90ec91ac92a88abc7159cc64c794051523911e71644861511cf0273943837",
+          "compare_joint_J3_baseline_crossed_fixed.json": "3fe4f80ce899ec4c27b0d26f0c73990b5890ebb42c5407310fb5da3497ea5902",
+          "compare_partA_baseline_fixed.json": "c0914021b0a91f6371853c9e60e7be4ffd10b56cc5b2005de9a80b8d936fcd22",
+          "compare_partC_gated_S.json": "7a05434dc258477130eb535d2a4fe30c243893e2c6dae888f80fbdd3dbb849a7",
+          "compare_partC_ungated_U.json": "f144a00e98ac0399217996b254dd2337965a18f138b55fb9ef98496f222f13a4",
+          "followup-summary.md": "4499f4757f34a27c9b58261b63a5f2141a5795fcb6b01ed15f3f9413625ab750",
+          "followup_results.json": "875c9b41f8e4ec0578d59a88ad7a49f894d16773e0d8ee50fd6e8f9a7a5a3556",
+          "observations_joint_J0_baseline_run1.json": "60d17e250716ac885050015f0c02e6f798534db0c9d75b34a63124e14f074127",
+          "observations_joint_J2_baseline_crossed_drift.json": "4e84ca94c044f2ac26b37a23a24ecde29bf802643228ee1d94dbe175a6d08efe",
+          "observations_joint_J3_baseline_crossed_fixed.json": "a95ab79387b72606e616928af67f807795778828e40b15a33a9d573df4f59d66",
+          "observations_partA_baseline_fixed.json": "5cc1a271809500de8a6ff52de82b0cb2c338b7a255b1bc31f65383426196328b",
+          "observations_partC_gated_S.json": "cd81bf902d84a7f1d4204a5a46d50a7e09dafb5abf6c87fe57ad759bb9f82a5a",
+          "observations_partC_ungated_U.json": "20e14114683ab600373fa67f350c88e5dab95e23ee6cccdaf08c914431f7742e",
+          "run_eval.py": "e54ded42dbee3f196177265d2aa249439ac8251e12c45d66e2bb1a54342e91d1",
+          "run_followup.py": "6e0fc2c10c6701c248dbfc560ecd1a3abd85f2ad3062fb496763bae3ffd4e202"
+        }
+      }
+    ]
+  }
+}

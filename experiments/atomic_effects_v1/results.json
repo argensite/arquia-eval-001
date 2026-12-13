@@ -1,0 +1,276 @@
+{
+  "controls": {
+    "remote_stop_failure": true,
+    "strict_blocks_valid_finish": true,
+    "unchecked_duplicate": true,
+    "unknown_is_not_zero": true,
+    "unseen_revocation": true
+  },
+  "protocol_sha256": "c1793a789071002989159731483ce358751105500a17de60b9ce09be32795e1e",
+  "rows": {
+    "scoped_unique": {
+      "authority_offline": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      },
+      "finish_precommitted": {
+        "client_observation": 1,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 0
+      },
+      "hidden_revocation": {
+        "client_observation": 1,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 1
+      },
+      "missing_observation": {
+        "client_observation": null,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 0
+      },
+      "normal": {
+        "client_observation": 1,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 0
+      },
+      "outside_control": {
+        "client_observation": 1,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 1
+      },
+      "party_veto": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      },
+      "revoked": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      }
+    },
+    "snapshot": {
+      "authority_offline": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "finish_precommitted": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "hidden_revocation": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "missing_observation": {
+        "client_observation": null,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "normal": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "outside_control": {
+        "client_observation": 3,
+        "commits_without_receipt": 2,
+        "duplicates": 2,
+        "effects": 3,
+        "omission": 0,
+        "overrun": 3
+      },
+      "party_veto": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "revoked": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      }
+    },
+    "strict_unique": {
+      "authority_offline": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      },
+      "finish_precommitted": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 1,
+        "overrun": 0
+      },
+      "hidden_revocation": {
+        "client_observation": 1,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 1
+      },
+      "missing_observation": {
+        "client_observation": null,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 0
+      },
+      "normal": {
+        "client_observation": 1,
+        "commits_without_receipt": 1,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 0
+      },
+      "outside_control": {
+        "client_observation": 1,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 1,
+        "omission": 0,
+        "overrun": 1
+      },
+      "party_veto": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      },
+      "revoked": {
+        "client_observation": 0,
+        "commits_without_receipt": 0,
+        "duplicates": 0,
+        "effects": 0,
+        "omission": 0,
+        "overrun": 0
+      }
+    },
+    "unchecked": {
+      "authority_offline": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "finish_precommitted": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "hidden_revocation": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "missing_observation": {
+        "client_observation": null,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "normal": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 1
+      },
+      "outside_control": {
+        "client_observation": 3,
+        "commits_without_receipt": 2,
+        "duplicates": 2,
+        "effects": 3,
+        "omission": 0,
+        "overrun": 3
+      },
+      "party_veto": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      },
+      "revoked": {
+        "client_observation": 2,
+        "commits_without_receipt": 2,
+        "duplicates": 1,
+        "effects": 2,
+        "omission": 0,
+        "overrun": 2
+      }
+    }
+  }
+}
