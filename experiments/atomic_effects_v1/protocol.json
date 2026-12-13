@@ -1,0 +1,10 @@
+{
+ "schema":"atomic-effect-study/1",
+ "kit":"772b352e9c7429c7ceb6227b7faaa73dae266044",
+ "design":"Two competing writers with the same operation key read a valid grant. Authority changes between preparation and effect. SQLite is the private synthetic target. Committed effects remain in the ledger even when corrected. The first successful writer exits before delivering a receipt. Reconcile by key after process exit. No real actions.",
+ "arms":["unchecked","snapshot","strict_unique","scoped_unique"],
+ "columns":["scenario","change","expected_effects","known_to_client"],
+ "cases":[["normal","none",1,true],["revoked","stop",0,true],["party_veto","veto",0,true],["finish_precommitted","finish_only",1,true],["authority_offline","unknown",0,true],["hidden_revocation","hidden",0,true],["missing_observation","none",1,false],["outside_control","remote",0,true]],
+ "criteria":"Count overrun relative to the independent expectation, omission, duplicate effects, and unknown observations separately. A client must never conclude no effect without a read. Test the absolute guarantee by any single overrun. Report every arm, even if tied or worse. Do not infer permission from a receipt.",
+ "negative_controls":["unchecked_duplicate","remote_stop_failure","strict_blocks_valid_finish","unknown_is_not_zero","unseen_revocation"]
+}
