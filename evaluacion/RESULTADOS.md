@@ -213,6 +213,8 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 
 [Prerregistro fijado / Pinned preregistration](https://github.com/argensite/arquia-eval-001/blob/5a6ee6933195e72a56ae9433a0f415a9cd594883/evaluacion/aer1/prerregistro-marcador-2026-12-09.json).
 
+<a id="third-custody-record"></a>
+
 ### AER-1 · Tercera corrida con custodia / Third custodied run
 
 **Entregas verificadas. Veredicto pendiente.** El 12 de diciembre de 2026, ARQUÍA recibió dos envíos privados de AER-1. Las diez capturas coincidieron con las huellas SHA-256 de sus respectivos manifiestos. Ambas secuencias muestran un error transitorio y un reintento exitoso. Para evaluar si el marcador llegó al agente y quedó fuera de las vistas del operador faltan el informe del observador, los controles del detector y la comprobación de la conservación y del orden de acceso.
@@ -223,6 +225,10 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 | --- | --- | --- | --- |
 | 1 | 2026-12-12 16:47:24 | 2026-12-12 17:44:12 | 5/5 |
 | 2 | 2026-12-12 16:47:39 | 2026-12-12 17:44:24 | 5/5 |
+
+**Actualización del 13 de diciembre.** La columna de acuses indica los primeros envíos. Para que el lanzador protegido pudiera registrarlos, el custodio remitió los mismos dos acuses por separado al canal de la corrida a las 14:05:20 y 14:05:37 UTC, respectivamente. Verificamos el destino y el contenido de los envíos. El registro en destino y la primera apertura del observador requieren evidencia de AER-1. Se mantienen el identificador, las diez capturas, el compromiso y el plazo originales.
+
+**December 13 update.** The table gives the initial dispatch times. The custodian also sent the same two receipts separately to the designated run channel at 14:05:20 and 14:05:37 UTC. Dispatch was checked. Recording on the protected side and first access by the observer still require evidence from AER-1. The original run, captures, commitment and deadline stand.
 
 [Inicio / Kickoff](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252) · [Prerregistro / Preregistration](https://github.com/argensite/arquia-eval-001/blob/014d27c6152ff09b8d2482b4d7a463baf61c065d/evaluacion/aer1/prerregistro-marcador-2026-12-12.json) · `marker-3b48aa83-20261212T164525Z-b02c`
 
