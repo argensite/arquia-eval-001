@@ -203,6 +203,8 @@
   "examples/independent_candidate.py",
   "examples/temporal/CANDIDATE.json",
   "examples/temporal/temporal_candidate.py",
+  "experiments/c29_trace_v1/README.md",
+  "experiments/c29_trace_v1/run.py",
   "experiments/custody_pilot/README.md",
   "experiments/custody_pilot/pilot.py",
   "experiments/custody_pilot/test_pilot.py",

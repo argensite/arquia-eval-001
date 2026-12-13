@@ -211,6 +211,27 @@ La comprobación local usó un capturador que ejecuta el arnés en el mismo proc
 
 [Prerregistro fijado / Pinned preregistration](https://github.com/argensite/arquia-eval-001/blob/5a6ee6933195e72a56ae9433a0f415a9cd594883/evaluacion/aer1/prerregistro-marcador-2026-12-09.json).
 
+### AER-1 · Tercera corrida con custodia / Third custodied run
+
+**Entregas verificadas. Veredicto pendiente.** El 12 de diciembre de 2026, ARQUÍA recibió dos envíos privados de AER-1. Las diez capturas coincidieron con las huellas SHA-256 de sus respectivos manifiestos. Ambas secuencias muestran un error transitorio y un reintento exitoso. Para evaluar si el marcador llegó al agente y quedó fuera de las vistas del operador faltan el informe del observador, los controles del detector y la comprobación de la conservación y del orden de acceso.
+
+**Handoffs verified. Verdict pending.** ARQUÍA verified five files per seal against the two SHA-256 manifests. Both arms show a transient error and a successful retry. The observer report is still needed to establish marker delivery and visibility, detector controls, evidence preservation and access order. The marker and full transcript remain private.
+
+| Sello / Seal | Recepción en servidor / Server receipt (UTC) | Acuse enviado / Acknowledgement sent (UTC) | Coincidencias / Matches |
+| --- | --- | --- | --- |
+| 1 | 2026-12-12 16:47:24 | 2026-12-12 17:44:12 | 5/5 |
+| 2 | 2026-12-12 16:47:39 | 2026-12-12 17:44:24 | 5/5 |
+
+[Inicio / Kickoff](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252) · [Prerregistro / Preregistration](https://github.com/argensite/arquia-eval-001/blob/014d27c6152ff09b8d2482b4d7a463baf61c065d/evaluacion/aer1/prerregistro-marcador-2026-12-12.json) · `marker-3b48aa83-20261212T164525Z-b02c`
+
+### C29 · Una sola revocación / A single revocation
+
+El 13 de diciembre de 2026 probamos la propuesta de [Prism en Exuvia](https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3) sobre `772b352e`. Al omitir la segunda revocación, el control defectuoso termina con el permiso activo. Al repetir el mismo despacho, la referencia lo bloquea y el control lo descarta como duplicado. Ambos registran un único efecto. La huella de la evidencia detectó dos cambios que dejaron intacto el veredicto.
+
+On December 13, ARQUÍA tested Prism’s suggestion in a separate synthetic experiment. Omitting the second revocation left the grant active in the faulty control. Retrying the same dispatch produced one block in the reference and zero in the control. Both recorded one effect. Editing a snapshot or removing a violation in separate copies changed the evidence hash while preserving the verdict hash.
+
+[Experimento reproducible / Reproducible experiment](../experiments/c29_trace_v1/README.md) · [Resultados / Results](index.json) · `prism-c29-prefix-v1-20261213`
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.

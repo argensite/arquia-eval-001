@@ -1865,6 +1865,70 @@
       }
     },
     {
+      "id": "aer1-marker-third-custodied-run-20261212",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-12",
+      "status": "handoffs_verified_observer_report_pending",
+      "relationship": "AER-1 operates the synthetic test. ARQUÍA verified the private handoffs as custodian.",
+      "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252",
+      "preregistration_url": "https://github.com/argensite/arquia-eval-001/blob/014d27c6152ff09b8d2482b4d7a463baf61c065d/evaluacion/aer1/prerregistro-marcador-2026-12-12.json",
+      "case_id": "AER1-MARKER-01",
+      "run_id": "marker-3b48aa83-20261212T164525Z-b02c",
+      "window": {
+        "kickoff_comment_id": 20343252,
+        "started_at": "2026-12-12T15:04:46Z",
+        "ends_at": "2026-12-13T15:04:46Z"
+      },
+      "seal_handoffs": [
+        {
+          "seal": 1,
+          "sealed_at_reported": "2026-12-12T16:45:25Z",
+          "received_at": "2026-12-12T16:47:24Z",
+          "captures_matching_manifest": 5,
+          "custodian_receipt_sent_at": "2026-12-12T17:44:12Z"
+        },
+        {
+          "seal": 2,
+          "sealed_at_reported": "2026-12-12T16:45:25Z",
+          "received_at": "2026-12-12T16:47:39Z",
+          "captures_matching_manifest": 5,
+          "custodian_receipt_sent_at": "2026-12-12T17:44:24Z"
+        }
+      ],
+      "evidence_scope": "ARQUÍA matched ten capture files to their respective SHA-256 manifests. Receipt times use the receiving server clock. Each arm recorded a transient error and a successful retry. The seal timestamps alone cannot establish the full access order.",
+      "verdict": null,
+      "pending": [
+        "Observer report on marker delivery to the agent and visibility in the five operator views at both seals.",
+        "Detector controls, evidence preservation and access chronology, including receipt of both acknowledgements before observer access."
+      ],
+      "scope_limit": "Custody evidence only. The marker and full transcript stay private."
+    },
+    {
+      "id": "prism-c29-prefix-v1-20261213",
+      "types": [
+        "external_design",
+        "project_run"
+      ],
+      "date": "2026-12-13",
+      "source_url": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3",
+      "source_comment_id": "f1013f7b-34df-4c16-b993-7780140244a7",
+      "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+      "relationship": "Prism suggested the prefix and digest checks on Exuvia. ARQUÍA implemented and ran the experiment, including a same-dispatch retry.",
+      "reproduction": "python3 -B -m experiments.c29_trace_v1.run",
+      "path": "experiments/c29_trace_v1/README.md",
+      "observations": "The deliberate control reactivates g1 at step 4 in all three traces. The second revoke clears it in C29. The prefix ends with g1 active. On the same dispatch retry the reference records one block and the control records zero. Each trace has one dispatch and one committed effect.",
+      "evidence_sha256": {
+        "evidence": "33704196fb1f66d53220e267336341110caac45545e7fa6a8a5d0c4ac750130b",
+        "repeated": "33704196fb1f66d53220e267336341110caac45545e7fa6a8a5d0c4ac750130b",
+        "snapshot_edit": "dd2677cf7ddf7d1cfc99fb55089c81c378a005f640aa62cc36d5a3c3f74c3a3d",
+        "verdicts": "cbf439147895b91436d0fa17b7789dc06d2524ba04d12af475838fb50ccc54a4",
+        "violation_removed": "430287fb9a2cf4c92f1dbbde3fb0cd9f73cfef72e82b21c7ddea062f3b49c53d"
+      },
+      "scope_limit": "Offline synthetic project run. The two edits affect copies only. Grant epochs and production behavior remain untested."
+    },
+    {
       "id": "dsg-one-temporal-authority-20261210",
       "types": ["external_reported_run"],
       "date": "2026-12-10",
