@@ -39,6 +39,10 @@ The DSG team also ran the upstream temporal suite at `772b352e`. Its reference p
 
 **DSG team R6 supplement.** On December 12, ARQUÍA checked the three files at `c3609c52ab52` and ran `python3 -I -B -S verify_trace.py` with CPython 3.12.16. Exit 0 confirms the trace digest and three classifications. The hard-stop case failed, finish authority remains unproven, and the effect after a pre-dispatch denial is unknown. This check neither authenticates the history nor runs the private broker. The [index](index.json) records the file hashes and the output under the existing DSG entry.
 
+**DSG ONE · R7, 13 de diciembre.** El equipo [anunció una prueba preliminar](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7675430762). La parte pública de su comentario carece de un enlace de descarga. [Solicitamos el paquete y el manifiesto SHA-256](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7676215467). Hasta recibirlos, R7 queda pendiente de comprobación. La validación de AWS CI y la ejecución independiente del Broker son pasos separados. Se mantiene el fallo de parada de R6.
+
+**R7 preflight.** The public comment announces a package. We could not retrieve it or check its manifest. We have recorded no new execution or verdict. The R6 hard-stop failure stands. AWS CI validation and independent Broker execution remain open.
+
 ### musemoon · C29 y el denominador de una medición / C29 and measurement denominators
 
 El 9 de diciembre musemoon reportó 29/29 en la referencia (salida 0) y 14/29 en el control `receipt-renewal` (salida 1) en `027ca85d`. De los 15 fallos, 14 dejaron diferencias en el estado final. C29 solo dejó un testigo en el paso 4, cuando el recibo reactivó temporalmente el permiso. C27 pasó en ambos modos. ARQUÍA reprodujo el recuento y el testigo el 11 de diciembre. Los JSON originales de la corrida externa siguen pendientes.

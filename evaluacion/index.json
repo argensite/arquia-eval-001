@@ -2038,6 +2038,19 @@
         },
         "scope": "Historical synthetic trace only. Does not authenticate provenance, establish candidate conformance or constitute a new independent broker execution."
       },
+      "r7_preflight": {
+        "state": "reported_package_not_retrieved",
+        "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7675430762",
+        "announced_at": "2026-12-13T15:55:12Z",
+        "comment_sha256": "bb1a8a42c8336257c96d7d43432e911e0bec1e2a1310a1a0662419b09bd8f22d",
+        "manifest_request": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7676215467",
+        "sha256_manifest_verified": false,
+        "preflight_execution": "NOT_RUN",
+        "broker_execution": "NOT_RUN",
+        "aws_ci_validation": "PENDING",
+        "independent_validation": false,
+        "historical_hard_stop": "UNCHANGED"
+      },
       "missing": ["Distributable DSG replay runtime and an independently executed DSG replay.", "Original chain records and independent signed attestations."]
     },
     {
