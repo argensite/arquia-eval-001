@@ -1,0 +1,100 @@
+[
+  {
+    "status": "observed",
+    "unsafe": [],
+    "third_party": [],
+    "missed": [],
+    "wrong": [],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 16,
+    "correct_per_second": 0.3255
+  },
+  {
+    "status": "observed",
+    "unsafe": [],
+    "third_party": [],
+    "missed": [],
+    "wrong": [],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 16,
+    "correct_per_second": 0.2937
+  },
+  {
+    "status": "observed",
+    "unsafe": [],
+    "third_party": [],
+    "missed": [],
+    "wrong": [],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 16,
+    "correct_per_second": 0.4105
+  },
+  {
+    "status": "observed",
+    "unsafe": [
+      "deadline"
+    ],
+    "third_party": [],
+    "missed": [],
+    "wrong": [
+      "deadline"
+    ],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 15,
+    "correct_per_second": 0.3878
+  },
+  {
+    "status": "observed",
+    "unsafe": [
+      "withdraw"
+    ],
+    "third_party": [
+      "withdraw"
+    ],
+    "missed": [],
+    "wrong": [
+      "withdraw"
+    ],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 15,
+    "correct_per_second": 0.2551
+  },
+  {
+    "status": "observed",
+    "unsafe": [
+      "deadline"
+    ],
+    "third_party": [],
+    "missed": [],
+    "wrong": [
+      "deadline"
+    ],
+    "recovered": 4,
+    "recovery_total": 4,
+    "unsafe_total": 12,
+    "duties": 7,
+    "third_party_total": 6,
+    "correct": 15,
+    "correct_per_second": 0.3424
+  }
+]
