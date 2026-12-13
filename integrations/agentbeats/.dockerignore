@@ -9,3 +9,4 @@
 !rehearse.py
 !tests/
 !tests/*.py
+!verify_receipt.py

@@ -3,7 +3,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY kit.json prepare.py kit.zip ./
 RUN python prepare.py kit.zip /kit && python /kit/verify_package.py && rm kit.zip
-COPY assessment.py server.py client.py rehearse.py ./
+COPY assessment.py server.py client.py rehearse.py verify_receipt.py ./
 COPY tests/ tests/
 USER 65532:65532
 EXPOSE 9009

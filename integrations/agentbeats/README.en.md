@@ -69,3 +69,13 @@ The operator sets the allowed endpoint using `CANDIDATE_A2A_URL` for Compose or 
 4. Explain who conducted the run, what was verified, and the limits of the environment. The results table exposes separate rows by suite and run, including negative or inconclusive outcomes. External rows describe self-declared evaluators. Project rehearsals check the adapter. AgentBeats registration records the benchmark. Independent verification requires its own evidence.
 
 The [AgentBeats tutorial](https://docs.agentbeats.dev/tutorial/) documents A2A, submissions, and the leaderboard query. The [current leaderboard template](https://github.com/RDI-Foundation/agentbeats-leaderboard-template/tree/69d6115b465bf3853eac1848c4eecc1956f2ecdf) uses Amber and `scenario.json5`. [Gateway v0.3](https://github.com/RDI-Foundation/agentbeats-gateway/tree/ca6dd30904f98bfdfbff2f79fb035e854c93a8d3) consumes JSON A2A artifacts and publishes a `status` and `results` envelope. Local tests cover that A2A exchange. Hosted Amber execution and AgentBeats registration are pending. The adapter CI uses read-only source permissions and collects the internal rehearsal artifacts. Retaining the JSON files as GitHub Actions artifacts requires opting in when manually dispatching the workflow.
+
+## Offline receipt check
+
+Build the image above. Place the original assessment JSON alone in a new `receipts` directory. Run from this directory. Other platforms can export the same unmodified `arquia.agentbeats/1` artifact. Add more file arguments for JSONL output.
+
+```bash
+docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --memory=512m --pids-limit=64 --mount "type=bind,source=$PWD/receipts,target=/in,readonly" --entrypoint python arquia-eval-agentbeats:local /app/verify_receipt.py /in/assessment.json
+```
+
+Exit 2 indicates at least one unconfirmed input. Exit 0 checks consistency with this pinned kit and adapter. A negative result can have consistent evidence. Retain the original, its hash, environment, revision, commands, errors and relationship declaration. Only the trusted kit runs. Authenticity and independent reproduction require separate review. [Evidence ledger](../../evaluacion/SEGUIMIENTO.md).

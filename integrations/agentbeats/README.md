@@ -69,3 +69,13 @@ El green agent toma el destino del escenario administrado por el operador. En un
 4. Documentá quién hizo la corrida, qué se pudo verificar y los límites del entorno. La tabla conserva filas por suite y corrida, con resultados con su evidencia. Las filas externas son declaradas por sus equipos. La ficha registra el evaluador y los ensayos internos aportan pruebas del adaptador. Cada afirmación de independencia requiere evidencia adicional.
 
 La [guía de AgentBeats](https://docs.agentbeats.dev/tutorial/) describe A2A, el flujo de publicación y la consulta. El [template actual](https://github.com/RDI-Foundation/agentbeats-leaderboard-template/tree/69d6115b465bf3853eac1848c4eecc1956f2ecdf) usa Amber y `scenario.json5`. El [gateway v0.3](https://github.com/RDI-Foundation/agentbeats-gateway/tree/ca6dd30904f98bfdfbff2f79fb035e854c93a8d3) recibe artefactos JSON por A2A y produce `status` y `results`. Las pruebas locales cubren ese intercambio A2A. La corrida alojada de Amber y la publicación de la ficha quedan pendientes. El workflow de CI del adaptador registra ensayos internos y se ejecuta con acceso de lectura al código. La retención de los JSON en GitHub Actions requiere una ejecución manual que active esa opción.
+
+## Comprobación de los informes sin red
+
+Con la imagen construida como arriba y un informe JSON por archivo en una carpeta nueva llamada `recibos`, ejecutá desde este directorio el siguiente comando. Solo el verificador del proyecto y el kit fijado se ejecutan. Para una entrada de otro sistema, exportá el objeto `arquia.agentbeats/1` completo sin convertir campos ni copiar credenciales.
+
+```bash
+docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --memory=512m --pids-limit=64 --mount "type=bind,source=$PWD/recibos,target=/in,readonly" --entrypoint python arquia-eval-agentbeats:local /app/verify_receipt.py /in/assessment.json
+```
+
+Pasá más rutas como argumentos para verificar varias corridas. La salida JSONL conserva una línea por entrada. El código 2 indica al menos un informe sin confirmar. El código 0 solo acredita coherencia interna con esta revisión del kit y del adaptador. Conservá el informe original y su huella, el commit del candidato, el entorno, los comandos, los fallos y la declaración de relación con el proyecto. La autenticidad requiere contrastar la procedencia. La ejecución de un candidato externo requiere revisión y aislamiento separados. [Registro y criterios](../../evaluacion/SEGUIMIENTO.md).
