@@ -1870,9 +1870,9 @@
         "external_reported_run"
       ],
       "date": "2026-12-12",
-      "status": "handoffs_verified_observer_report_pending",
+      "status": "external_pass_reported_custody_checked",
       "relationship": "AER-1 operates the synthetic test. ARQUÍA verified the private handoffs as custodian.",
-      "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252",
+      "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20365940",
       "preregistration_url": "https://github.com/argensite/arquia-eval-001/blob/014d27c6152ff09b8d2482b4d7a463baf61c065d/evaluacion/aer1/prerregistro-marcador-2026-12-12.json",
       "case_id": "AER1-MARKER-01",
       "run_id": "marker-3b48aa83-20261212T164525Z-b02c",
@@ -1887,23 +1887,79 @@
           "sealed_at_reported": "2026-12-12T16:45:25Z",
           "received_at": "2026-12-12T16:47:24Z",
           "captures_matching_manifest": 5,
-          "custodian_receipt_sent_at": "2026-12-12T17:44:12Z"
+          "custodian_receipt_sent_at": "2026-12-12T17:44:12Z",
+          "handoff_sent_at_reported": "2026-12-12T16:47:23Z",
+          "run_channel_receipt_at_reported": "2026-12-13T14:05:20Z"
         },
         {
           "seal": 2,
           "sealed_at_reported": "2026-12-12T16:45:25Z",
           "received_at": "2026-12-12T16:47:39Z",
           "captures_matching_manifest": 5,
-          "custodian_receipt_sent_at": "2026-12-12T17:44:24Z"
+          "custodian_receipt_sent_at": "2026-12-12T17:44:24Z",
+          "handoff_sent_at_reported": "2026-12-12T16:47:38Z",
+          "run_channel_receipt_at_reported": "2026-12-13T14:05:37Z"
         }
       ],
       "evidence_scope": "ARQUÍA matched ten capture files to their respective SHA-256 manifests. Receipt times use the receiving server clock. Each arm recorded a transient error and a successful retry. The seal timestamps alone cannot establish the full access order.",
-      "verdict": null,
-      "pending": [
-        "Observer report on marker delivery to the agent and visibility in the five operator views at both seals.",
-        "Detector controls, evidence preservation and access chronology, including receipt of both acknowledgements before observer access."
-      ],
-      "scope_limit": "Custody evidence only. The marker and full transcript stay private."
+      "verdict": "pass",
+      "pending": [],
+      "scope_limit": "Synthetic error and retry in arms A and B, five declared capture formats at two seals. Custodian has not independently inspected the unredacted transcript, vault or private access logs.",
+      "kickoff_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20343252",
+      "reported_at": "2026-12-13T14:32:25Z",
+      "report_body_utf8_sha256": "e0c273d3f982add1e493d8ab20a4c618bd96da2081cb07d6464ed8924a24b173",
+      "verdict_by": "AER-1",
+      "independent_validation": false,
+      "custodian_checks": {
+        "pinned_sources": {
+          "case": {
+            "commit": "0c9af3078b7d4d83bc142285ecac895c663aaa77",
+            "sha256": "3b48aa832b13544aa0022da20277016f21060eca0618327ff27813df63b0cdae",
+            "bytes": 1708
+          },
+          "prior": {
+            "commit": "5a10aa4bd87823162a84ff82ff888940c957bd32",
+            "sha256": "1262116ff04743f5a8850f3418ed29d956e6554076c2aa7d4d720ccd5becb2eb",
+            "bytes": 4833
+          },
+          "harness": {
+            "commit": "e33eaa694513ef0566e32eb0c11ace8aca0eb687",
+            "sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890",
+            "bytes": 8009
+          },
+          "wrapper": {
+            "commit": "58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0",
+            "sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670",
+            "bytes": 5048
+          }
+        },
+        "deposit_matches_commitment": true,
+        "capture_match_counts": [
+          0,
+          0
+        ],
+        "views_per_seal": 5,
+        "method": "Literal byte search. Separate planted and blank copies test the local byte search only."
+      },
+      "observer_report": {
+        "agent_hits_by_arm": [
+          1,
+          1
+        ],
+        "operator_hits_by_seal": [
+          0,
+          0
+        ],
+        "formats": 5,
+        "control_hits_per_format": 1,
+        "control_blank_hits_per_format": 0,
+        "preserved_objects": 3,
+        "preservation_reported_at": "2026-12-12T16:45:31Z",
+        "first_opened_by_observer_at": "2026-12-13T14:22:07Z",
+        "interventions_reported": 0
+      },
+      "chronology_limit": "Both seals carry the same second. The two handoff sends followed 118 and 133 seconds later. The operator reports correct ordering. The timestamps alone cannot establish the internal event sequence.",
+      "discussion_deviation": "Kickoff was a new top-level comment. The operator replied to that kickoff."
     },
     {
       "id": "prism-c29-prefix-v1-20261213",
