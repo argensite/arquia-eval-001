@@ -2116,7 +2116,54 @@
       "missing": [
         "Distributable DSG replay runtime and an independently executed DSG replay.",
         "Original chain records and independent signed attestations."
-      ]
+      ],
+      "r7_1_preflight": {
+        "state": "published_manifest_checked_project_self_test_reported",
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7678317910",
+        "evidence_url": "https://github.com/tdealer01-crypto/dsg_doi/tree/5dbf7e5dfca61ce9d2480b402a714cde51473694/arquia-eval-001/r7-1-preflight",
+        "source_commit": "5dbf7e5dfca61ce9d2480b402a714cde51473694",
+        "files_sha256": {
+          "README.md": "c7a0a0c4ff5e620bad490290e40fafea68574d40b6725a19d36ab9ea4cca1f8a",
+          "verify_r7.py": "54aa85c9f8d70dffe4219920e4c6251faec12460ee34c430166abb58cd73ec44",
+          "self-test.json": "79143543628223fdd8b0d1033f684e8d6bca7f6e74940445943da8c5a2fffffa"
+        },
+        "manifest_rechecked_on": "2026-12-14",
+        "manifest_matches": 3,
+        "reported_outcomes": {
+          "classifications": "11/11",
+          "negative_regressions": "5/5",
+          "operation_binding_control": "pass"
+        },
+        "project_check": {
+          "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7688574169",
+          "date": "2026-12-14",
+          "environment": "Python 3.13.5 / cryptography 46.0.4; separate restricted temporary container, ephemeral key, as reported by ARQUÍA",
+          "command": "python verify_r7.py --self-test",
+          "exit": 0,
+          "scope": "Synthetic checker reproduction reported by ARQUÍA; this register update rechecked file hashes without executing external code."
+        },
+        "findings": [
+          {
+            "id": "strict_integer_epoch",
+            "observation": "Correctly signed Boolean dispatch_epoch accepted as integer 1 by Python equality; signed field type must be checked separately from signature. Floating-point regression proposed."
+          },
+          {
+            "id": "concurrent_violations",
+            "observation": "Primary unauthorized-dispatch outcome can conceal simultaneous unauthorized or duplicate effects in aggregates; raw observation field is retained."
+          }
+        ],
+        "author_acknowledgement": {
+          "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7695985551",
+          "date": "2026-12-14",
+          "status": "both_findings_accepted_R7_2_planned_not_verified"
+        },
+        "broker_execution": "NOT_RUN",
+        "aws_ci_validation": "PENDING",
+        "production_finish_authority": "NOT_PROVIDED",
+        "independent_provider_observation": "PENDING",
+        "historical_hard_stop": "UNCHANGED",
+        "independent_validation": false
+      }
     },
     {
       "id": "musemoon-c29-denominator-20261209",
@@ -2173,8 +2220,8 @@
         "external_reported_run"
       ],
       "date": "2026-12-05",
-      "relationship": "A participant reported an offline run in the AAIF Accuracy & Reliability working-group thread. Named credit is pending.",
-      "source_url": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21",
+      "relationship": "Hanhan758 reported an offline run in the AAIF Accuracy & Reliability working-group thread; the participant authorized credit by account name. This is not institutional endorsement.",
+      "source_url": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7435325451",
       "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
       "environment": {
         "os": "macOS 26.4.1 arm64",
@@ -2205,7 +2252,13 @@
       },
       "missing": [
         "Original macOS observation files."
-      ]
+      ],
+      "credit_confirmation": {
+        "date": "2026-12-14",
+        "account": "Hanhan758",
+        "source_url": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7693030790",
+        "disclosure_scope": "Public report and posted hashes only; original macOS observation files not shared at this stage."
+      }
     }
   ],
   "verifiable_external_reproductions": 5,
