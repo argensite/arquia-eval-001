@@ -1,7 +1,7 @@
 {
   "schema": "arquia.followup/1",
-  "review_date": "2026-12-13",
-  "baseline": "1ec9e7a9f53553faf96fc2380e3d543b294d6372",
+  "review_date": "2026-12-14",
+  "baseline": "63961586bc30525159ef543cd9c5d71f0b22c038",
   "evidence_scope": "artifacts and reported observations only",
   "independent_validation": false,
   "records": [
@@ -135,7 +135,7 @@
       "id": "aaif-observed-write-macos-20261205",
       "state": "reported",
       "ref": "index.json",
-      "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21"
+      "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7435325451"
     }
   ],
   "checks": {
@@ -149,7 +149,20 @@
         "REV-TURN-CACHE-NEGATIVE-CONTROL": "DENIED_BEFORE_DISPATCH_EFFECT_UNKNOWN"
       },
       "runtime_execution": "NOT_RUN",
-      "signed_finish_policy": "NOT_PROVIDED"
+      "signed_finish_policy": "NOT_PROVIDED",
+      "r7_1": {
+        "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7678317910",
+        "source_commit": "5dbf7e5dfca61ce9d2480b402a714cde51473694",
+        "manifest_matches": 3,
+        "project_self_test": "PASS_REPORTED",
+        "project_check": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7688574169",
+        "author_acknowledgement": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7695985551",
+        "r7_2": "PLANNED_NOT_VERIFIED",
+        "broker_execution": "NOT_RUN",
+        "aws_ci_validation": "PENDING",
+        "production_finish_authority": "NOT_PROVIDED",
+        "independent_provider_observation": "PENDING"
+      }
     },
     "aer1_third_seal_matches": [
       5,
@@ -286,6 +299,18 @@
       "literal_marker_hits": 0,
       "report_body_utf8_sha256": "e0c273d3f982add1e493d8ab20a4c618bd96da2081cb07d6464ed8924a24b173",
       "agent_transcript_independently_accessed": false
+    },
+    "aer1_third_public_package": {
+      "source": "https://github.com/zambodotdev/arquia-run3-evidence/tree/14845173ccc26393f63a7839188e93b6b7d4b20c",
+      "commit": "14845173ccc26393f63a7839188e93b6b7d4b20c",
+      "manifest_matches": 10,
+      "state": "reviewed_public_commitments_private_evidence_limits",
+      "independent_validation": false
+    },
+    "aaif_credit": {
+      "account": "Hanhan758",
+      "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7693030790",
+      "original_observation_files": "NOT_SHARED"
     }
   }
 }
