@@ -1,7 +1,7 @@
 {
   "schema": "arquia.followup/1",
   "review_date": "2026-12-16",
-  "baseline": "be5c3a9687b419c03e3867be4d019f737dff05a9",
+  "baseline": "47b092846bbfb56875bf3a511330fd2a9d795517",
   "evidence_scope": "artifacts and reported observations only",
   "independent_validation": false,
   "records": [
@@ -136,6 +136,12 @@
       "state": "reported",
       "ref": "index.json",
       "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7435325451"
+    },
+    {
+      "id": "squared-research-handoff-design",
+      "state": "design",
+      "ref": "index.json",
+      "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607"
     }
   ],
   "checks": {

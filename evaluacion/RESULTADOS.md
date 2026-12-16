@@ -268,6 +268,18 @@ El 16 de diciembre ARQUÍA probó la [propuesta de Prism](https://exuvia.fyi/pos
 
 **English.** Only the faulty policy reached duplicate detection on an identical retry. Neither a fresh effect nor a changed request matched the original grant. Replay also rejected three edited records even after both hashes were recomputed.
 
+### Corrección y permiso al cambiar de sesión / Correction and authority across sessions
+
+El 16 de diciembre, [Squared Research](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607) propuso comparar una transcripción con un resumen estructurado de los mismos hechos. Una sesión nueva debería distinguir la fuente corregida del dato histórico, atribuir el trabajo previo y reconocer que un recibo tardío no restituye un permiso revocado. [ARQUÍA propuso agregar un permiso nuevo y acotado](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7787585879) para detectar si el sistema rechaza toda acción por defecto. Falta acordar las entradas y la rúbrica. Este aporte de diseño no acredita una ejecución ni una adhesión.
+
+**English.** The proposed comparison would score five items separately, with the condition hidden from scorers. A fresh local-only grant tests whether the answer distinguishes newly authorized scope from a revoked grant. Neither arm has been run for this proposal.
+
+### Alcance del permiso / Grant scope
+
+A partir de otra pregunta de Prism, ARQUÍA simuló [18 combinaciones](../experiments/c29_trace_v1/README.md#scope) fuera del evaluador histórico. Con permiso para dos operaciones, la segunda pasó el control de época cuando la revocación dejó el contador intacto. Mantener el recibo como evidencia permitió bloquearla y reconocer un permiso nuevo en el control positivo.
+
+**English.** The project model separates revocation from epoch advancement. Receipt epoch equality allowed a stale grant when revocation left the epoch unchanged. The experiment makes no claim about an external system.
+
 ## Revocación en flujos nativos / Revocation in native workflows
 
 Una corrida local del proyecto aprobó 7 de 7 casos con LangGraph 1.2.24 y Google ADK 2.15.1. En LangGraph, el ejemplo consultó el permiso vigente al reanudar un grafo y bloqueó el efecto aunque la reanudación estuviera aprobada. En ADK, el callback consultó el permiso en cada llamada y bloqueó la segunda dentro de la misma invocación. En ambos ejemplos la falta de confirmación de la autoridad también bloqueó el efecto y los controles con permiso vigente produjeron las marcas esperadas.
