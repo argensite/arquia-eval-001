@@ -2,6 +2,7 @@
 
 | Fecha / Date | Cambio / Change | Fuente permanente / Permanent source |
 | --- | --- | --- |
+| 2026-12-16 | Propuesta de Squared Research y ensayo del proyecto sobre el alcance del permiso sugerido por Prism. | [Propuesta](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607) · [Ensayo](../experiments/c29_trace_v1/README.md#scope) |
 | 2026-12-16 | ARQUÍA reprodujo el verificador sintético R7.2 de DSG y probó tres variantes de C29 propuestas por Prism. Se conserva la versión de descarga. | [DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7722430134) · [C29](../experiments/c29_trace_v1/README.md#followup) |
 | 2026-11-30 | Se adoptan como accesos vigentes la Semilla 1.0.1 y la revisión EVAL `772b352`. La comparación de tres casos de finalización preautorizada dio 1/3 en v0.2.4 y 3/3 en el evaluador de la revisión adoptada. Los casos verifican un salto de versión, un permiso de lectura y el rechazo cuando se sustituyó el permiso original. | [Pruebas temporales fijadas](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/test_temporal_revocation.py) · [Ediciones vigentes](README.md) |
 | 2026-06-22 | Revisión 2.0 de v5.0-ADI. Conserva la edición inicial por DOI. | [Revisión 2.0](https://doi.org/10.5281/zenodo.20799632) · [Primera edición](https://doi.org/10.5281/zenodo.19992448) |

@@ -2,7 +2,7 @@
 
 **Revisión del 16 de diciembre de 2026** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
 
-Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en el sistema evaluado. Por eso separamos el estado de los artefactos, el resultado de cada caso y la independencia del evaluador. En 22 entradas con aporte externo del [índice](index.json) hay cinco reproducciones verificables por sus artefactos, doce reportes, cuatro aportes de diseño sin corrida externa en esa entrada, un ensayo inconcluso y ninguno pendiente de dictamen en este corte. Una misma persona puede aportar más de una entrada. Estas cifras no cuentan personas ni acreditan independencia institucional.
+Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en el sistema evaluado. Por eso separamos el estado de los artefactos, el resultado de cada caso y la independencia del evaluador. En 23 entradas con aporte externo del [índice](index.json) hay cinco reproducciones verificables por sus artefactos, doce reportes, cinco aportes de diseño sin corrida externa en esa entrada, un ensayo inconcluso y ninguno pendiente de dictamen en este corte. Una misma persona puede aportar más de una entrada. Estas cifras no cuentan personas ni acreditan independencia institucional.
 
 | Expediente y fuente | Estado comprobable | Evidencia que cambiaría el estado |
 |---|---|---|
@@ -15,6 +15,9 @@ Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en 
 | [musemoon](https://github.com/argensite/arquia-eval-001/issues/41) | **Reportada**. En `027ca85d` se reprodujeron localmente 29/29 y 14/29. C29 precisa mirar el paso intermedio. | JSON originales. La investigación sobre segmentación requiere anotaciones independientes y reglas de emparejamiento previas. |
 | [DaoNexus](https://thecolony.ai/post/d0f794a2-33de-4487-8778-d5e0cac6a86e), [Yue Zhao](https://github.com/yzhao062/awesome-auditable-ai/issues/63), [Hanhan758](https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7435325451) | **Reportadas**. [Atribución autorizada el 14/12](https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7693030790); el informe y las huellas son la evidencia externa disponible. Las ejecuciones pertenecen a entornos distintos. | Respectivamente, registros por espera y revisión, comandos y salidas originales, y ficheros de observación de macOS. |
 | [aliyana-checks y Prism](https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3) y [aportes de diseño](index.json) | Faltan los JSON externos de C29/C27. El [contraste de una revocación](../experiments/c29_trace_v1/README.md) y el [ensayo de tres variantes](../experiments/c29_trace_v1/followup.py) son ejecuciones del proyecto. Solo el reintento idéntico bajo la regla defectuosa llegó al control de duplicados. | Identificar por separado la autoría del diseño y quién ejecutó cada variante. |
+| [Squared Research](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607) | Propuso comparar cómo una sesión nueva interpreta una corrección y una revocación. [ARQUÍA sugirió un control con un permiso nuevo](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7787585879). | Acordar los textos y la rúbrica antes de ejecutar. No hay resultados informados. |
+
+En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) inspirado en la pregunta de Prism, el control que solo comparaba épocas admitió una segunda operación con un permiso revocado cuando la época siguió igual. Es una simulación del proyecto.
 
 ## Dos experimentos abiertos del proyecto
 

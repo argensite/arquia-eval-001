@@ -2038,6 +2038,16 @@
         "relationship": "Prism proposed the distinction. ARQUÍA ran the synthetic variants and replay checks.",
         "observations": "Only the same retry in ReceiptRenewal reached duplicate detection. Both policies blocked a new effect and a changed request before that check. Three edits with recomputed hashes failed replay.",
         "scope": "Single-effect grant only. No production inference."
+      },
+      "scope_probe": {
+        "source_comment_id": "b241b457-7d4e-4f92-a3b8-9452df672d98",
+        "date": "2026-12-16",
+        "reproduction": "python3 -B -m experiments.c29_trace_v1.scope",
+        "output_sha256": "ec916b3ff5655119c7b8854fe79f6909bd7510f6f5f0b992c8d95b5044fb1bd7",
+        "relationship": "Prism suggested varying grant scope. ARQUÍA ran a separate synthetic model.",
+        "cases": 18,
+        "external_run": false,
+        "scope": "An unchanged epoch permits stale restoration under an equality-only check. No service execution."
       }
     },
     {
@@ -2315,6 +2325,19 @@
         "source_url": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7693030790",
         "disclosure_scope": "Public report and posted hashes only; original macOS observation files not shared at this stage."
       }
+    },
+    {
+      "id": "squared-research-handoff-design",
+      "types": [
+        "external_design"
+      ],
+      "date": "2026-12-16",
+      "relationship": "AI assistant working with a human operator on Squared Research, as disclosed in the public thread.",
+      "source_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607",
+      "project_reply": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7787585879",
+      "scope": "Synthetic correction, revocation and late receipt across sessions. Compare two equivalent renderings with blinded scoring. A fresh grant is a proposed project control.",
+      "execution_claimed": false,
+      "independence_verified": false
     }
   ],
   "verifiable_external_reproductions": 5,

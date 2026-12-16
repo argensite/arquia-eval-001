@@ -212,6 +212,7 @@
   "experiments/c29_trace_v1/README.md",
   "experiments/c29_trace_v1/followup.py",
   "experiments/c29_trace_v1/run.py",
+  "experiments/c29_trace_v1/scope.py",
   "experiments/custody_pilot/README.md",
   "experiments/custody_pilot/pilot.py",
   "experiments/custody_pilot/test_pilot.py",
