@@ -1,32 +1,14 @@
 # Quickstart / Primera ejecución
 
-## Descarga vigente · Current download
+Para empezar una corrida nueva, usá la [descarga vigente / current download](https://arquia.live/ARQUIA/eval-001/descargar.php). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
 
-**ARQUÍA-EVAL-001 · revisión / revision `772b352`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/772b352e9c7429c7ceb6227b7faaa73dae266044.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256)
+## ARQUÍA-EVAL-001 v0.2.5
 
-Esta revisión conserva las tres baterías, corrige la finalización preautorizada
-para que dependa del permiso exacto e incluye los ensayos de custodia y de
-escritura observada. Descomprimí el código y ejecutá `python3 verify_package.py`
-para verificar sus archivos contra el manifiesto fijado.
+Verificá el paquete con `python3 verify_package.py`. El índice incluido conserva la revisión anterior. Anotá el commit completo de la descarga en cada informe.
 
-The revision retains all three suites, checks the exact grant for preauthorized
-completion and includes the custody and observed-write trials. Extract the ZIP
-and verify its files against the pinned manifest with `python3 verify_package.py`.
-Python 3.10+ is the only requirement for the offline commands below.
+Run `python3 verify_package.py` to verify the package. The bundled index records the preceding revision. Include the full download commit in each report.
 
-**Qué revisión anotar.** La revisión de esta página y la del paquete ejecutado
-pueden ser distintas. Si descargaste el ZIP, anotá el SHA completo del commit
-indicado en su enlace y el resultado de verificarlo con su manifiesto fijado.
-Si usaste Git, anotá el SHA que devuelve `git rev-parse HEAD` en el directorio de
-la corrida. Citá la guía por separado: su enlace no identifica el código que
-ejecutaste.
-
-**Which revision to report.** This page and the package you ran may come from
-different revisions. If you downloaded the ZIP, record the full commit SHA from
-its download link and the result of checking it against the pinned manifest.
-If you used Git, record the SHA returned by `git rev-parse HEAD` in the checkout
-where you ran the test. Cite this guide separately: its URL does not identify
-the code you ran.
+Base de comparación / Comparison baseline `772b352` · [ZIP anterior / Previous ZIP](https://github.com/argensite/arquia-eval-001/archive/772b352e9c7429c7ceb6227b7faaa73dae266044.zip) · [Manifiesto anterior / Previous manifest](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/CHECKSUMS.sha256)
 
 ## Versiones anteriores · Earlier releases
 

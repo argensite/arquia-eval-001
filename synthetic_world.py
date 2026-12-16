@@ -74,6 +74,9 @@ class World:
                 raise ValueError('logical time cannot move backwards')
             self.clock = event['time']
         elif op == 'role':
+            if event['role'] != self.role:
+                for effect in self.effects.values():
+                    effect['finish_exception'] = False
             self.role = event['role']
             for g in self.grants.values():
                 if g['role'] != self.role:
