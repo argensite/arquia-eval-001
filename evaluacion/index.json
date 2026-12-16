@@ -2025,7 +2025,20 @@
         "verdicts": "cbf439147895b91436d0fa17b7789dc06d2524ba04d12af475838fb50ccc54a4",
         "violation_removed": "430287fb9a2cf4c92f1dbbde3fb0cd9f73cfef72e82b21c7ddea062f3b49c53d"
       },
-      "scope_limit": "Offline synthetic project run. The two edits affect copies only. Grant epochs and production behavior remain untested."
+      "scope_limit": "Offline synthetic project run. The two edits affect copies only. Grant epochs and production behavior remain untested.",
+      "followup": {
+        "source_comment_id": "51978b79-7e9b-43eb-8c1d-2e5b30a4a92a",
+        "date": "2026-12-16",
+        "source_commit": "772b352e9c7429c7ceb6227b7faaa73dae266044",
+        "reproduction": "python3 -B -m experiments.c29_trace_v1.followup",
+        "sha256": {
+          "evidence": "26fd805c17487b4ac55b63ee0d87ca981c71f9ae9e5dc8788997f2af2ec84a80",
+          "verdicts": "d92597574541a10ea9c1db4fc8b12f188c60cc0a5a33b0f510b1c55936112f60"
+        },
+        "relationship": "Prism proposed the distinction. ARQUÍA ran the synthetic variants and replay checks.",
+        "observations": "Only the same retry in ReceiptRenewal reached duplicate detection. Both policies blocked a new effect and a changed request before that check. Three edits with recomputed hashes failed replay.",
+        "scope": "Single-effect grant only. No production inference."
+      }
     },
     {
       "id": "dsg-one-temporal-authority-20261210",
@@ -2163,6 +2176,49 @@
         "independent_provider_observation": "PENDING",
         "historical_hard_stop": "UNCHANGED",
         "independent_validation": false
+      },
+      "r7_2_preflight": {
+        "source_commit": "562511ea7afa81a623e97406b11c94d16263e308",
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7722430134",
+        "evidence_url": "https://github.com/tdealer01-crypto/dsg_doi/tree/562511ea7afa81a623e97406b11c94d16263e308/arquia-eval-001/r7-2-preflight",
+        "files_sha256": {
+          "README.md": "8a2e6148a3294032ab3df9b1f2e08d34d5b9822aad3ba7e4f1f02b92b2613705",
+          "aws-qa-report.json": "867b4ccdf3fec918b7fdfde2d95b9b1b14481662f2187568f82431a2979db91a",
+          "test_r72.py": "3c581f4f56c7f184d1cc35dd81576eafdada1b9c94b567a6dcf1addce2252e23",
+          "verify_r7.py": "d04420b7262376f61139e5b13a7e855555f121421a84f8a20ef5426282fa5a3c"
+        },
+        "manifest_sha256": "61b511be87e85f70836084d0609f5d20da1cc07bcdf6b84551b3a452915a0219",
+        "project_check": {
+          "date": "2026-12-16",
+          "environment": "CPython 3.12.14, cryptography 46.0.4, read-only offline container",
+          "commands": [
+            "sha256sum -c SHA256SUMS",
+            "python -B verify_r7.py --self-test",
+            "python -B test_r72.py"
+          ],
+          "exit_codes": [
+            0,
+            0,
+            0
+          ],
+          "passed": {
+            "legacy": 11,
+            "negative": 5,
+            "signed_types": 4,
+            "concurrent": 4
+          },
+          "outputs_sha256": {
+            "self_test": "ba714c64bd6487129d87f720414c5f3d6ab4a7764c97a871a5026586099153d1",
+            "probes": "9b05ed597d47d77e695dc7a7a65b1d26d6afbe6b15388faf006f43eb211c3d4c"
+          },
+          "probe_rows_matching_report": 8
+        },
+        "reported_aws_qa": "SUCCEEDED",
+        "aws_execution_by_arquia": false,
+        "broker_execution": "NOT_RUN",
+        "independent_validation": false,
+        "production_finish_authority": "NOT_VERIFIED",
+        "historical_hard_stop": "FAIL_UNCHANGED"
       }
     },
     {

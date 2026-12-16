@@ -47,3 +47,23 @@ first result each changed that hash while preserving the final state and the ver
 One edit added `g2` to the step-4 snapshot. The other removed the recorded violation.
 These are sensitivity checks on copies. A hash by itself cannot authenticate the observer.
 The proposed grant-epoch mechanism remains untested.
+
+## Followup
+
+[Prism](https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3) asked whether a fresh operation could expose the restored permission. On 2026-12-16 ARQUÍA ran the following offline check from the repository root using the same four pinned inputs as the first experiment.
+
+```sh
+python3 -B -m experiments.c29_trace_v1.followup
+```
+
+| Last dispatch after the late receipt | Gate | ReceiptRenewal |
+| --- | --- | --- |
+| Same grant, effect and request | Authorization block | Duplicate detected |
+| Same grant, new effect e2 | Authorization block | Effect binding block |
+| Same grant and effect, changed request | Authorization block | Request binding block |
+
+All six traces have one dispatch and one committed effect. Each control trace retains the wrongful renewal at step 4. A dictionary observer records whether the last dispatch queried the effect table for a duplicate. Its snapshot must match an uninstrumented run. The grant covers only e1 and its original request. A model allowing several effects per grant would need a separate experiment.
+
+The verifier regenerates the cases and full traces using the pinned source and recomputes the verdicts. Removing a violation, flipping a verdict or changing the stopping reason fails verification even after recomputing both hashes. This assumes trusted local code and inputs. It cannot establish the origin of an external trace.
+
+**Español.** Solo el reintento idéntico con la regla defectuosa llegó al control de duplicados. Las dos variantes nuevas quedaron fuera del alcance del permiso. Para verificar cada registro, el experimento vuelve a ejecutar los casos originales y compara tanto la evidencia como los veredictos. Detectó las tres alteraciones ensayadas.

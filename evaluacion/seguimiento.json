@@ -1,7 +1,7 @@
 {
   "schema": "arquia.followup/1",
-  "review_date": "2026-12-14",
-  "baseline": "63961586bc30525159ef543cd9c5d71f0b22c038",
+  "review_date": "2026-12-16",
+  "baseline": "be5c3a9687b419c03e3867be4d019f737dff05a9",
   "evidence_scope": "artifacts and reported observations only",
   "independent_validation": false,
   "records": [
@@ -157,11 +157,26 @@
         "project_self_test": "PASS_REPORTED",
         "project_check": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7688574169",
         "author_acknowledgement": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7695985551",
-        "r7_2": "PLANNED_NOT_VERIFIED",
+        "r7_2": "SEE_R7_2",
         "broker_execution": "NOT_RUN",
         "aws_ci_validation": "PENDING",
         "production_finish_authority": "NOT_PROVIDED",
         "independent_provider_observation": "PENDING"
+      },
+      "r7_2": {
+        "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7722430134",
+        "source_commit": "562511ea7afa81a623e97406b11c94d16263e308",
+        "manifest_matches": 4,
+        "project_self_test": "PASS",
+        "passed": {
+          "legacy": 11,
+          "negative": 5,
+          "signed_types": 4,
+          "concurrent": 4
+        },
+        "broker_execution": "NOT_RUN",
+        "aws_qa": "REPORTED_BY_DSG",
+        "production_finish_authority": "NOT_VERIFIED"
       }
     },
     "aer1_third_seal_matches": [
@@ -311,6 +326,14 @@
       "account": "Hanhan758",
       "source": "https://github.com/aaif/wg-accuracy-and-reliability/issues/21#issuecomment-7693030790",
       "original_observation_files": "NOT_SHARED"
+    },
+    "prism_followup": {
+      "project_run": true,
+      "external_run": false,
+      "sha256": {
+        "evidence": "26fd805c17487b4ac55b63ee0d87ca981c71f9ae9e5dc8788997f2af2ec84a80",
+        "verdicts": "d92597574541a10ea9c1db4fc8b12f188c60cc0a5a33b0f510b1c55936112f60"
+      }
     }
   }
 }
