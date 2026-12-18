@@ -102,6 +102,24 @@ def observe(group, evidence, stop, events, poller):
             evidence['counter_error'] = type(exc).__name__
 
 
+def final_sample_command(destination, unit):
+    # systemd runs this trusted reader in the same unit after the payload
+    # exits and before collecting its cgroup. No shell, candidate arguments
+    # or candidate-writable streams. Hex keeps paths out of unit syntax.
+    script = (
+        "import sys; from pathlib import Path; "
+        "group = next(line[3:] for line in Path('/proc/self/cgroup').read_text().splitlines() "
+        "if line.startswith('0::')); "
+        "root = Path('/sys/fs/cgroup') / group.lstrip('/'); "
+        "root.name == sys.argv[1] and '..' not in root.parts or sys.exit(1); "
+        "data = (root / 'memory.events').read_bytes(); "
+        "stream = open(bytes.fromhex(sys.argv[2]), 'xb'); "
+        "stream.write(data); stream.close()"
+    )
+    return (f'--property=ExecStopPost=/usr/bin/python3 -I -S -c "{script}" '
+            f'{unit} {os.fsencode(destination).hex()}')
+
+
 def run(command,raw,out,err,timeout,evidence):
     env=environment();unit='arquia-eval-'+uuid.uuid4().hex+'.service';group=None;proc=None
     evidence.update(controller='systemd-user/cgroup-v2',unit=unit,payload_released=False,cleanup_verified=False)
@@ -110,11 +128,14 @@ def run(command,raw,out,err,timeout,evidence):
         path=Path(shutil.which(name,path=os.defpath) or '')
         if not path.is_file():raise ValueError('required utility unavailable: '+name)
         evidence['utilities'][name]={'path':str(path),'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+    # The adapter owns a fresh private scratch directory outside the
+    # candidate's mounts. Only the host reader can create this sidecar.
+    final_events = Path(out.name).resolve().with_name(unit + '.memory.events')
     args=['systemd-run','--user','--no-ask-password','--quiet','--pipe','--wait','--collect','--unit='+unit,
           '--property=MemoryMax='+str(MEMORY),'--property=MemorySwapMax=0','--property=TasksMax='+str(TASKS),
           '--property=CPUQuota=100%','--property=RuntimeMaxSec=5s','--property=TimeoutStopSec=1s',
           '--property=KillMode=control-group','--property=OOMPolicy=kill','--property=NoNewPrivileges=yes',
-          '--property=ExecStopPost=/usr/bin/sleep 0.05',
+          final_sample_command(final_events, unit),
           '--',sys.executable,'-I','-c',GATE,shutil.which(command[0],path=os.defpath) or command[0],*command[1:]]
     stop=threading.Event();monitor=None;events=None
     try:
@@ -174,3 +195,6 @@ def run(command,raw,out,err,timeout,evidence):
             time.sleep(.01)
         evidence['process_exit_code']=proc.returncode if proc is not None else None
         if not evidence['cleanup_verified']:raise ValueError('candidate group cleanup unverified; do not retry')
+        if final_events.is_file():
+            record_events(evidence, 'memory.events', final_events.read_text(encoding='ascii'))
+            evidence['final_memory_sample'] = True
