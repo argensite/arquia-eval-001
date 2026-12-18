@@ -2,6 +2,7 @@
 
 | Fecha / Date | Cambio / Change | Fuente permanente / Permanent source |
 | --- | --- | --- |
+| 2026-12-18 | Fencerow fijó las entradas y el orden del seguimiento. DSG propuso una segunda etapa. Siguen pendientes los resultados de ambas pruebas. | [Fencerow](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856115572) · [DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182) |
 | 2026-12-16 | Propuesta de Squared Research y ensayo del proyecto sobre el alcance del permiso sugerido por Prism. | [Propuesta](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607) · [Ensayo](../experiments/c29_trace_v1/README.md#scope) |
 | 2026-12-16 | ARQUÍA reprodujo el verificador sintético R7.2 de DSG y probó tres variantes de C29 propuestas por Prism. Se conserva la versión de descarga. | [DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7722430134) · [C29](../experiments/c29_trace_v1/README.md#followup) |
 | 2026-11-30 | Se adoptan como accesos vigentes la Semilla 1.0.1 y la revisión EVAL `772b352`. La comparación de tres casos de finalización preautorizada dio 1/3 en v0.2.4 y 3/3 en el evaluador de la revisión adoptada. Los casos verifican un salto de versión, un permiso de lectura y el rechazo cuando se sustituyó el permiso original. | [Pruebas temporales fijadas](https://github.com/argensite/arquia-eval-001/blob/772b352e9c7429c7ceb6227b7faaa73dae266044/test_temporal_revocation.py) · [Ediciones vigentes](README.md) |
