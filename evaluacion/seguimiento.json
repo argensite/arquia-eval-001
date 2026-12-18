@@ -139,9 +139,9 @@
     },
     {
       "id": "squared-research-handoff-design",
-      "state": "design",
+      "state": "reported",
       "ref": "index.json",
-      "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607"
+      "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7788542397"
     }
   ],
   "checks": {
@@ -183,6 +183,13 @@
         "broker_execution": "NOT_RUN",
         "aws_qa": "REPORTED_BY_DSG",
         "production_finish_authority": "NOT_VERIFIED"
+      },
+      "public_core_preliminary": {
+        "status": "project_run_preliminary_review_pending",
+        "date": "2026-12-18",
+        "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7839112717",
+        "review": "https://github.com/argensite/arquia-eval-001/pull/56",
+        "scope": "Bounded public source only; full upstream suite and private production runtime not evaluated. No change to external evidence category, historic findings or aggregate score."
       }
     },
     "aer1_third_seal_matches": [
@@ -340,6 +347,12 @@
         "evidence": "26fd805c17487b4ac55b63ee0d87ca981c71f9ae9e5dc8788997f2af2ec84a80",
         "verdicts": "d92597574541a10ea9c1db4fc8b12f188c60cc0a5a33b0f510b1c55936112f60"
       }
+    },
+    "fencerow_followup": {
+      "status": "agreed_awaiting_frozen_inputs",
+      "date": "2026-12-18",
+      "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7839667074",
+      "scope": "12 descriptive sessions proposed; no follow-up results yet."
     }
   }
 }
