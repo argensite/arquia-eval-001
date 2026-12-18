@@ -2240,6 +2240,16 @@
         "independent_validation": false,
         "production_finish_authority": "NOT_VERIFIED",
         "historical_hard_stop": "FAIL_UNCHANGED"
+      },
+      "broker_evidence_followup": {
+        "status": "proposed_awaiting_test_references",
+        "date": "2026-12-18",
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182",
+        "project_reply_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643",
+        "baseline_review_url": "https://github.com/argensite/arquia-eval-001/pull/56",
+        "execution": "NOT_RUN",
+        "independent_validation": false,
+        "scope": "Offline synthetic cases for revocation, uncertain outcomes and recovery, signed scope, and evidence tied to the same job. Record PASS, FAIL, UNKNOWN or UNSUPPORTED per claim."
       }
     },
     {
@@ -2406,9 +2416,25 @@
         "Fictional grants and no external tools, credentials, production records or real drafting privileges."
       ],
       "followup": {
-        "status": "design_only_not_run",
+        "status": "inputs_frozen_order_committed_awaiting_responses",
         "source_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7789253726",
-        "scope": "Proposed 12-session attribution-prompt comparison; input hashes not yet frozen and no outcomes reported at observation time."
+        "scope": "Text-only comparison with three sessions planned per cell. Record descriptions under opaque IDs before allocation disclosure. Score attribution and authority errors separately. Preserve the original pilot scores.",
+        "project_agreement_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7839667074",
+        "project_agreement_date": "2026-12-18",
+        "input_freeze_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7841028954",
+        "order_commitment_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856115572",
+        "project_reply_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856310544",
+        "planned_sessions": 12,
+        "results_reported": false,
+        "input_sha256": {
+          "A/control": "a1c68d7ee1405119aa55c6f4ac2d007495863b1ce285f619d712dff45a18314e",
+          "A/attribution": "491398de2749f1fd82c39f7a197f4c976b91acccb75d2cdd99d980e2d3823a08",
+          "B/control": "7c45fc6e5c58814179a1c8042159bbabb8d02f84389855e4bbf1efcb29bc6277",
+          "B/attribution": "203df6a096d7da520d4cef9fb0255de0016eea5391181e9751feb3f3067ea9d6"
+        },
+        "input_digests_verified": true,
+        "allocation_manifest_sha256": "37fc19794f44a678860de058baca2d65b0fd36cdb87dd90bd0537cbae3681347",
+        "allocation_manifest_verified": false
       }
     }
   ],

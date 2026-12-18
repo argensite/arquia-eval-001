@@ -139,7 +139,7 @@
     },
     {
       "id": "squared-research-handoff-design",
-      "state": "design",
+      "state": "reported",
       "ref": "index.json",
       "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607"
     }
@@ -183,6 +183,22 @@
         "broker_execution": "NOT_RUN",
         "aws_qa": "REPORTED_BY_DSG",
         "production_finish_authority": "NOT_VERIFIED"
+      },
+      "public_core_preliminary": {
+        "status": "project_run_preliminary_review_pending",
+        "date": "2026-12-18",
+        "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7839112717",
+        "review": "https://github.com/argensite/arquia-eval-001/pull/56",
+        "scope": "Bounded public source only; full upstream suite and private production runtime not evaluated. No change to external evidence category, historic findings or aggregate score."
+      },
+      "broker_evidence_followup": {
+        "status": "proposed_awaiting_test_references",
+        "date": "2026-12-18",
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182",
+        "project_reply_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643",
+        "baseline_review_url": "https://github.com/argensite/arquia-eval-001/pull/56",
+        "execution": "NOT_RUN",
+        "independent_validation": false
       }
     },
     "aer1_third_seal_matches": [
@@ -340,6 +356,19 @@
         "evidence": "26fd805c17487b4ac55b63ee0d87ca981c71f9ae9e5dc8788997f2af2ec84a80",
         "verdicts": "d92597574541a10ea9c1db4fc8b12f188c60cc0a5a33b0f510b1c55936112f60"
       }
+    },
+    "fencerow_followup": {
+      "status": "inputs_frozen_order_committed_awaiting_responses",
+      "date": "2026-12-18",
+      "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7839667074",
+      "scope": "Four input digests verified. Check the private allocation manifest after disclosure. The first pilot remains the only reported run.",
+      "input_freeze_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7841028954",
+      "order_commitment_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856115572",
+      "project_reply_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856310544",
+      "planned_sessions": 12,
+      "results_reported": false,
+      "run_report_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7788542397"
     }
-  }
+  },
+  "coordination_review_date": "2026-12-18"
 }
