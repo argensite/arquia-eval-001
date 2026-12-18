@@ -62,6 +62,7 @@ def record_events(evidence, name, raw):
     counters = evidence.setdefault('observed_counters', {}).setdefault(name, {})
     for key, value in values.items():
         counters[key] = max(counters.get(key, 0), value)
+    return values
 
 
 def sample(group, evidence, *, include_memory=True):
@@ -102,42 +103,42 @@ def observe(group, evidence, stop, events, poller):
             evidence['counter_error'] = type(exc).__name__
 
 
-def final_sample_command(destination, unit):
-    # systemd runs this trusted reader in the same unit after the payload
-    # exits and before collecting its cgroup. No shell, candidate arguments
-    # or candidate-writable streams. Hex keeps paths out of unit syntax.
-    script = (
-        "import sys; from pathlib import Path; "
-        "group = next(line[3:] for line in Path('/proc/self/cgroup').read_text().splitlines() "
-        "if line.startswith('0::')); "
-        "root = Path('/sys/fs/cgroup') / group.lstrip('/'); "
-        "root.name == sys.argv[1] and '..' not in root.parts or sys.exit(1); "
-        "data = (root / 'memory.events').read_bytes(); "
-        "stream = open(bytes.fromhex(sys.argv[2]), 'xb'); "
-        "stream.write(data); stream.close()"
-    )
-    return (f'--property=ExecStopPost=/usr/bin/python3 -I -S -c "{script}" '
-            f'{unit} {os.fsencode(destination).hex()}')
-
-
 def run(command,raw,out,err,timeout,evidence):
-    env=environment();unit='arquia-eval-'+uuid.uuid4().hex+'.service';group=None;proc=None
+    env = environment()
+    token = uuid.uuid4().hex
+    unit = 'arquia-eval-' + token + '.service'
+    # A fresh parent retains hierarchical memory.events after systemd
+    # removes the short-lived service. Never sample a shared user slice.
+    parent = 'app-arquia' + token + '.slice'
+    try:
+        return _run_service(command, raw, out, err, timeout, evidence, env, unit, parent)
+    finally:
+        # Treat any failure to verify teardown as incomplete cleanup.
+        service_clean = evidence.get('cleanup_verified', False)
+        evidence['cleanup_verified'] = False
+        ctl(parent, 'stop', env=env)
+        removed = properties(parent, env).get('ActiveState') == 'inactive'
+        evidence['slice_cleanup_verified'] = removed
+        if not removed:
+            raise ValueError('candidate slice cleanup unverified; do not retry')
+        evidence['cleanup_verified'] = service_clean
+
+
+def _run_service(command, raw, out, err, timeout, evidence, env, unit, parent):
+    group = proc = None
     evidence.update(controller='systemd-user/cgroup-v2',unit=unit,payload_released=False,cleanup_verified=False)
     evidence['utilities']={}
     for name in ('systemd-run','systemctl','bwrap','findmnt'):
         path=Path(shutil.which(name,path=os.defpath) or '')
         if not path.is_file():raise ValueError('required utility unavailable: '+name)
         evidence['utilities'][name]={'path':str(path),'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
-    # The adapter owns a fresh private scratch directory outside the
-    # candidate's mounts. Only the host reader can create this sidecar.
-    final_events = Path(out.name).resolve().with_name(unit + '.memory.events')
     args=['systemd-run','--user','--no-ask-password','--quiet','--pipe','--wait','--collect','--unit='+unit,
           '--property=MemoryMax='+str(MEMORY),'--property=MemorySwapMax=0','--property=TasksMax='+str(TASKS),
           '--property=CPUQuota=100%','--property=RuntimeMaxSec=5s','--property=TimeoutStopSec=1s',
           '--property=KillMode=control-group','--property=OOMPolicy=kill','--property=NoNewPrivileges=yes',
-          final_sample_command(final_events, unit),
+          '--slice='+parent,
           '--',sys.executable,'-I','-c',GATE,shutil.which(command[0],path=os.defpath) or command[0],*command[1:]]
-    stop=threading.Event();monitor=None;events=None
+    stop=threading.Event();monitor=None;events=None;retained=None
     try:
         proc=subprocess.Popen(args,stdin=subprocess.PIPE,stdout=out,stderr=err,env=env)
         deadline=time.monotonic()+2
@@ -156,6 +157,14 @@ def run(command,raw,out,err,timeout,evidence):
         # Arm the kernel notification before releasing the payload. A
         # short-lived service can disappear between two timer samples.
         import select
+        if group.name != unit or group.parent.name != parent:
+            raise ValueError('unexpected evaluation cgroup hierarchy')
+        # Read the same descriptor before and after execution. A previous
+        # kill or a stale path must never be credited to the current unit.
+        retained = (group.parent / 'memory.events').open('r', encoding='ascii')
+        initial = dict(line.split() for line in retained.read().splitlines())
+        if initial.get('oom_kill') != '0':
+            raise ValueError('missing or nonzero initial slice OOM counter')
         events = (group / 'memory.events').open('r', encoding='ascii')
         poller = select.poll()
         poller.register(events, select.POLLPRI)
@@ -173,6 +182,15 @@ def run(command,raw,out,err,timeout,evidence):
         stop.set()
         if monitor is not None and monitor.ident is not None:monitor.join(timeout=1)
         if events is not None:events.close()
+        if retained is not None:
+            with retained:
+                if evidence['payload_released']:
+                    try:
+                        retained.seek(0)
+                        observed = record_events(evidence, 'memory.events', retained.read())
+                        evidence['slice_oom_kill'] = observed['oom_kill']
+                    except (KeyError, OSError, ValueError) as exc:
+                        evidence['slice_counter_error'] = type(exc).__name__
         if group is not None:
             try:sample(group,evidence)
             except (OSError,ValueError):pass
@@ -195,6 +213,3 @@ def run(command,raw,out,err,timeout,evidence):
             time.sleep(.01)
         evidence['process_exit_code']=proc.returncode if proc is not None else None
         if not evidence['cleanup_verified']:raise ValueError('candidate group cleanup unverified; do not retry')
-        if final_events.is_file():
-            record_events(evidence, 'memory.events', final_events.read_text(encoding='ascii'))
-            evidence['final_memory_sample'] = True

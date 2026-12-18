@@ -48,7 +48,8 @@ for pid in children:os.waitpid(pid,0)
         # teardown. The real kernel must still report a kill for this unit.
         with patch('process_boundary.observe', return_value=None):
             boundary = self.check_memory_growth()
-        self.assertTrue(boundary['final_memory_sample'])
+        self.assertGreater(boundary['slice_oom_kill'], 0)
+        self.assertTrue(boundary['slice_cleanup_verified'])
 
     def check_memory_growth(self):
         candidate=self.candidate('''for _ in range(2):
