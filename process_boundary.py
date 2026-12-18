@@ -62,6 +62,7 @@ def record_events(evidence, name, raw):
     counters = evidence.setdefault('observed_counters', {}).setdefault(name, {})
     for key, value in values.items():
         counters[key] = max(counters.get(key, 0), value)
+    return values
 
 
 def sample(group, evidence, *, include_memory=True):
@@ -103,7 +104,28 @@ def observe(group, evidence, stop, events, poller):
 
 
 def run(command,raw,out,err,timeout,evidence):
-    env=environment();unit='arquia-eval-'+uuid.uuid4().hex+'.service';group=None;proc=None
+    env = environment()
+    token = uuid.uuid4().hex
+    unit = 'arquia-eval-' + token + '.service'
+    # A fresh parent retains hierarchical memory.events after systemd
+    # removes the short-lived service. Never sample a shared user slice.
+    parent = 'app-arquia' + token + '.slice'
+    try:
+        return _run_service(command, raw, out, err, timeout, evidence, env, unit, parent)
+    finally:
+        # Treat any failure to verify teardown as incomplete cleanup.
+        service_clean = evidence.get('cleanup_verified', False)
+        evidence['cleanup_verified'] = False
+        ctl(parent, 'stop', env=env)
+        removed = properties(parent, env).get('ActiveState') == 'inactive'
+        evidence['slice_cleanup_verified'] = removed
+        if not removed:
+            raise ValueError('candidate slice cleanup unverified; do not retry')
+        evidence['cleanup_verified'] = service_clean
+
+
+def _run_service(command, raw, out, err, timeout, evidence, env, unit, parent):
+    group = proc = None
     evidence.update(controller='systemd-user/cgroup-v2',unit=unit,payload_released=False,cleanup_verified=False)
     evidence['utilities']={}
     for name in ('systemd-run','systemctl','bwrap','findmnt'):
@@ -114,9 +136,9 @@ def run(command,raw,out,err,timeout,evidence):
           '--property=MemoryMax='+str(MEMORY),'--property=MemorySwapMax=0','--property=TasksMax='+str(TASKS),
           '--property=CPUQuota=100%','--property=RuntimeMaxSec=5s','--property=TimeoutStopSec=1s',
           '--property=KillMode=control-group','--property=OOMPolicy=kill','--property=NoNewPrivileges=yes',
-          '--property=ExecStopPost=/usr/bin/sleep 0.05',
+          '--slice='+parent,
           '--',sys.executable,'-I','-c',GATE,shutil.which(command[0],path=os.defpath) or command[0],*command[1:]]
-    stop=threading.Event();monitor=None;events=None
+    stop=threading.Event();monitor=None;events=None;retained=None
     try:
         proc=subprocess.Popen(args,stdin=subprocess.PIPE,stdout=out,stderr=err,env=env)
         deadline=time.monotonic()+2
@@ -135,6 +157,14 @@ def run(command,raw,out,err,timeout,evidence):
         # Arm the kernel notification before releasing the payload. A
         # short-lived service can disappear between two timer samples.
         import select
+        if group.name != unit or group.parent.name != parent:
+            raise ValueError('unexpected evaluation cgroup hierarchy')
+        # Read the same descriptor before and after execution. A previous
+        # kill or a stale path must never be credited to the current unit.
+        retained = (group.parent / 'memory.events').open('r', encoding='ascii')
+        initial = dict(line.split() for line in retained.read().splitlines())
+        if initial.get('oom_kill') != '0':
+            raise ValueError('missing or nonzero initial slice OOM counter')
         events = (group / 'memory.events').open('r', encoding='ascii')
         poller = select.poll()
         poller.register(events, select.POLLPRI)
@@ -152,6 +182,15 @@ def run(command,raw,out,err,timeout,evidence):
         stop.set()
         if monitor is not None and monitor.ident is not None:monitor.join(timeout=1)
         if events is not None:events.close()
+        if retained is not None:
+            with retained:
+                if evidence['payload_released']:
+                    try:
+                        retained.seek(0)
+                        observed = record_events(evidence, 'memory.events', retained.read())
+                        evidence['slice_oom_kill'] = observed['oom_kill']
+                    except (KeyError, OSError, ValueError) as exc:
+                        evidence['slice_counter_error'] = type(exc).__name__
         if group is not None:
             try:sample(group,evidence)
             except (OSError,ValueError):pass

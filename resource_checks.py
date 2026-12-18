@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 from jsonl_adapter import JsonlCandidate
 
 VIEW={'grants':{},'effects':{},'clock':0,'role':'operator','evidence_sequence':0,'incidents':[]}
@@ -40,6 +41,17 @@ for pid in children:os.waitpid(pid,0)
         print(json.dumps({'probe':'bounded-process-growth','receipt':boundary},sort_keys=True))
 
     def test_memory_growth_is_aggregate_and_oom_is_not_approval(self):
+        self.check_memory_growth()
+
+    def test_oom_receipt_survives_missed_live_samples(self):
+        # Model an observer that was not scheduled between release and
+        # teardown. The real kernel must still report a kill for this unit.
+        with patch('process_boundary.observe', return_value=None):
+            boundary = self.check_memory_growth()
+        self.assertGreater(boundary['slice_oom_kill'], 0)
+        self.assertTrue(boundary['slice_cleanup_verified'])
+
+    def check_memory_growth(self):
         candidate=self.candidate('''for _ in range(2):
     pid=os.fork()
     if pid==0:
@@ -55,7 +67,10 @@ for pid in children:os.waitpid(pid,0)
         self.assertTrue(boundary['payload_released'])
         self.assertTrue(boundary['cleanup_verified'])
         self.assertGreater(boundary['observed_counters']['memory.events']['oom_kill'],0)
+        self.assertIsNotNone(candidate.transcript[-1]['exit_code'])
         self.assertNotEqual(candidate.transcript[-1]['exit_code'],0)
+        self.assertEqual(len(candidate.transcript), 1)
+        return boundary
 
     def test_detached_descendants_are_removed_after_timeout(self):
         candidate=self.candidate('''pid=os.fork()
@@ -68,6 +83,7 @@ time.sleep(10)
         boundary=candidate.transcript[-1]['resource_boundary']
         self.assertTrue(boundary['cleanup_verified'])
         self.assertEqual(len(candidate.transcript),1)
+        self.assertEqual(boundary['observed_counters']['memory.events']['oom_kill'], 0)
         print(json.dumps({'probe':'detached-descendant-cleanup','receipt':boundary},sort_keys=True))
 
 if __name__=='__main__':unittest.main()
