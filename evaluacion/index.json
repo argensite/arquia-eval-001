@@ -2408,7 +2408,9 @@
       "followup": {
         "status": "design_only_not_run",
         "source_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7789253726",
-        "scope": "Proposed 12-session attribution-prompt comparison; input hashes not yet frozen and no outcomes reported at observation time."
+        "scope": "Agreed 12-session descriptive text-only attribution-prompt comparison; input freeze and outcome report are pending. Original pilot outcomes remain unchanged.",
+        "project_agreement_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7839667074",
+        "project_agreement_date": "2026-12-18"
       }
     }
   ],
