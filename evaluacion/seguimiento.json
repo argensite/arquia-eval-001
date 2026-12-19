@@ -200,7 +200,42 @@
         "execution": "NOT_RUN",
         "independent_validation": false,
         "materials_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961",
-        "confirmation_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299"
+        "confirmation_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299",
+        "internal_candidate_report": {
+          "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7867337114",
+          "reported_at": "2026-12-19T12:50:29Z",
+          "execution_by": "DSG ONE",
+          "scope": "Unpublished Broker candidate and Workroom runner, offline synthetic provider, fresh processes reopening the same job store.",
+          "public_reproduction": "UNSUPPORTED",
+          "execution_by_arquia": "NOT_RUN",
+          "independent_validation": false,
+          "production_validation": false,
+          "reported_cases": [
+            {
+              "case": "unconfirmed_after_restart",
+              "reported_result": "PASS",
+              "same_job": true,
+              "dispatches": 1,
+              "outcome": "UNKNOWN",
+              "observation_recorded": false
+            },
+            {
+              "case": "confirmed_no_effect_after_restart",
+              "reported_result": "PASS",
+              "same_job": true,
+              "dispatches": 1,
+              "outcome": "CONFIRMED_NO_EFFECT",
+              "observation_recorded": true,
+              "duplicate_receipt": "IDEMPOTENT",
+              "job_completed_or_reopened": false
+            }
+          ],
+          "untested_by_reporter_in_this_run": [
+            "in_flight_revocation",
+            "signed_finish_authority"
+          ],
+          "historical_r6_hard_stop": "FAIL_UNCHANGED"
+        }
       },
       "public_core_20261219": {
         "date": "2026-12-19",

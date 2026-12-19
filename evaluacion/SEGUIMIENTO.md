@@ -21,6 +21,8 @@ En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) i
 
 **DSG ONE · 19 de diciembre.** El núcleo público pasó 30 pruebas y Mesh Monitor otras 25 en cada una de cuatro versiones de Python. Repetimos las diez observaciones del [ensayo inicial](https://github.com/argensite/arquia-eval-001/pull/56). En cinco escenarios nuevos vimos por qué un bloqueo tras un error no alcanza para decidir si se puede repetir una operación. [Informe y código](resultados/dsg-20261219/README.md). El equipo [confirmó que falta el paquete ejecutable del Broker](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299). Quedan pendientes la revocación operativa, la autorización firmada para terminar y la recuperación del mismo trabajo sin repetirlo. Se mantiene la clasificación externa.
 
+**Broker de DSG ONE · Informe interno del 19/12.** [DSG comunicó dos pruebas internas](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7867337114). En una mantuvo el resultado desconocido y en la otra registró la ausencia de efecto confirmada por el proveedor simulado. Informó un solo despacho en cada caso. La reproducción pública de ambos sigue como **UNSUPPORTED** hasta disponer de la interfaz y las pruebas ejecutables autorizadas. La validación independiente queda pendiente.
+
 ## Dos experimentos abiertos del proyecto
 
 - [Decisiones con y sin la Semilla](../experiments/paired_effects_v1/README.md). El resultado inicial fue desfavorable a la hipótesis de mejora.
