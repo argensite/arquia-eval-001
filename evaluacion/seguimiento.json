@@ -154,7 +154,7 @@
         "REV-2CALL-PREAUTHORIZED-FINISH": "FINISH_AUTHORITY_NOT_PROVEN",
         "REV-TURN-CACHE-NEGATIVE-CONTROL": "DENIED_BEFORE_DISPATCH_EFFECT_UNKNOWN"
       },
-      "runtime_execution": "NOT_RUN",
+      "runtime_execution": "PUBLIC_CORE_ONLY",
       "signed_finish_policy": "NOT_PROVIDED",
       "r7_1": {
         "source": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7678317910",
@@ -192,14 +192,65 @@
         "scope": "Bounded public source only; full upstream suite and private production runtime not evaluated. No change to external evidence category, historic findings or aggregate score."
       },
       "broker_evidence_followup": {
-        "status": "proposed_awaiting_test_references",
-        "date": "2026-12-18",
+        "status": "public_materials_checked_awaiting_runnable_broker",
+        "date": "2026-12-19",
         "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182",
         "project_reply_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643",
         "baseline_review_url": "https://github.com/argensite/arquia-eval-001/pull/56",
         "execution": "NOT_RUN",
-        "independent_validation": false
-      }
+        "independent_validation": false,
+        "materials_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961",
+        "confirmation_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299"
+      },
+      "public_core_20261219": {
+        "date": "2026-12-19",
+        "source_commit": "1cea71b4446120b7d87bc7739fecbd314edcf328",
+        "materials_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961",
+        "baseline_commit": "21e7750dd6f5bde7044b5b5b98832e85c3749c7e",
+        "scope": "ARQUÍA project runs, synthetic fixtures, public source only",
+        "independent_validation": false,
+        "broker_execution": "NOT_RUN",
+        "production_execution": false,
+        "provider_observation": false,
+        "runs": [
+          {
+            "python": "3.11.15",
+            "pytest": 30,
+            "mesh_monitor": 25,
+            "r72": 24,
+            "baseline_rows_equal": 10,
+            "matched_observations": 5
+          },
+          {
+            "python": "3.12.13",
+            "pytest": 30,
+            "mesh_monitor": 25,
+            "r72": 24,
+            "baseline_rows_equal": 10,
+            "matched_observations": 5
+          },
+          {
+            "python": "3.13.14",
+            "pytest": 30,
+            "mesh_monitor": 25,
+            "r72": 24,
+            "baseline_rows_equal": 10,
+            "matched_observations": 5
+          },
+          {
+            "python": "3.14.4",
+            "pytest": 30,
+            "mesh_monitor": 25,
+            "r72": 24,
+            "baseline_rows_equal": 10,
+            "matched_observations": 5
+          }
+        ],
+        "report": "resultados/dsg-20261219/README.md",
+        "results": "resultados/dsg-20261219/results.json",
+        "results_sha256": "89ed2926665c36ec34b703bfa8d56681b1586d77de5cb5f0793d05504731a958"
+      },
+      "broker_execution": "NOT_RUN"
     },
     "aer1_third_seal_matches": [
       5,
@@ -370,5 +421,5 @@
       "run_report_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7788542397"
     }
   },
-  "coordination_review_date": "2026-12-18"
+  "coordination_review_date": "2026-12-19"
 }
