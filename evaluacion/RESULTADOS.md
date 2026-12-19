@@ -262,11 +262,11 @@ On December 13, ARQUÍA tested Prism’s suggestion in a separate synthetic expe
 
 [Experimento reproducible / Reproducible experiment](../experiments/c29_trace_v1/README.md) · [Resultados / Results](index.json) · `prism-c29-prefix-v1-20261213`
 
-### DSG ONE · Núcleo público y próxima etapa / Public core and next stage
+### DSG ONE · Qué acredita un bloqueo / Evidence after an execution error
 
-El [ensayo preliminar del proyecto](https://github.com/argensite/arquia-eval-001/pull/56) registró un efecto sintético aunque el adaptador devolvió un error. [DSG propuso](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182) probar por separado la revocación, la recuperación, el alcance firmado y la evidencia de cada operación. [Pedimos los archivos de prueba](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643) para distinguir un resultado desconocido de la ausencia confirmada de efecto. La segunda etapa sigue pendiente. Se conservan los resultados históricos.
+El 19 de diciembre ARQUÍA ejecutó las 30 pruebas principales y las 25 de Mesh Monitor con cuatro versiones de Python. Todas pasaron. Reprodujimos las diez observaciones del [ensayo inicial](https://github.com/argensite/arquia-eval-001/pull/56) y los 24 controles de R7.2. En cinco escenarios nuevos, el núcleo guardó un comprobante cuando el adaptador devolvió un resultado, incluso si indicó que no hubo cambio. Un error dejó el mismo bloqueo y cero comprobantes tanto con efecto como sin él o sin confirmación. El simulador aportó las observaciones. [Informe y código](resultados/dsg-20261219/README.md).
 
-**English.** The [preliminary project probe](https://github.com/argensite/arquia-eval-001/pull/56) recorded a synthetic effect even though the adapter raised an error. For the [proposed offline Broker + Evidence evaluation](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182), ARQUÍA [requested reproducible fixtures](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643) to distinguish an unknown outcome from confirmed absence of an effect. The second stage has not run.
+**English.** All 30 main tests and 25 Mesh Monitor tests passed on each of four Python versions. The same adapter exception left the same decision and zero persisted records in three distinct synthetic histories. An explicit return of no change produced a record. [DSG shared the test references](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961) and [confirmed the Broker package remains unpublished](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299). Operational revocation, signed finish authority and Broker recovery remain open. [Results and scope](resultados/dsg-20261219/results.json).
 
 ### C29 · Qué detuvo el segundo despacho / What stopped the second dispatch
 

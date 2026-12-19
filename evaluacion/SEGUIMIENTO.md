@@ -1,6 +1,6 @@
 # Qué se pudo comprobar y qué falta
 
-**Revisión de evidencia del 16 de diciembre de 2026; seguimiento de coordinación actualizado el 18 de diciembre** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
+**Revisión de evidencia del 16 de diciembre de 2026; actualización de DSG ONE del 19 de diciembre** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
 
 Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en el sistema evaluado. Por eso separamos el estado de los artefactos, el resultado de cada caso y la independencia del evaluador. En 23 entradas con aporte externo del [índice](index.json) hay cinco reproducciones verificables por sus artefactos, trece reportes, cuatro aportes de diseño sin corrida externa en esa entrada, un ensayo inconcluso y ninguno pendiente de dictamen en este corte. Una misma persona puede aportar más de una entrada. Estas cifras no cuentan personas ni acreditan independencia institucional.
 
@@ -19,7 +19,7 @@ Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en 
 
 En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) inspirado en la pregunta de Prism, el control que solo comparaba épocas admitió una segunda operación con un permiso revocado cuando la época siguió igual. Es una simulación del proyecto.
 
-**DSG ONE, actualización de coordinación del 18/12:** [comunicación y estado de la evaluación preliminar](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7839112717); [expediente en revisión](https://github.com/argensite/arquia-eval-001/pull/56). DSG [propuso evaluar Broker + Evidence](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182) por separado. [Pedimos los archivos y el comando de prueba](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856309643). Quedan pendientes esa segunda etapa y la batería completa del núcleo público. No cambia la clasificación externa ni el recuento de reproducciones verificables.
+**DSG ONE · 19 de diciembre.** El núcleo público pasó 30 pruebas y Mesh Monitor otras 25 en cada una de cuatro versiones de Python. Repetimos las diez observaciones del [ensayo inicial](https://github.com/argensite/arquia-eval-001/pull/56). En cinco escenarios nuevos vimos por qué un bloqueo tras un error no alcanza para decidir si se puede repetir una operación. [Informe y código](resultados/dsg-20261219/README.md). El equipo [confirmó que falta el paquete ejecutable del Broker](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299). Quedan pendientes la revocación operativa, la autorización firmada para terminar y la recuperación del mismo trabajo sin repetirlo. Se mantiene la clasificación externa.
 
 ## Dos experimentos abiertos del proyecto
 

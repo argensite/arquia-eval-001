@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-19",
+  "source_commit": "1cea71b4446120b7d87bc7739fecbd314edcf328",
+  "materials_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961",
+  "baseline_commit": "21e7750dd6f5bde7044b5b5b98832e85c3749c7e",
+  "scope": "ARQUÍA project runs, synthetic fixtures, public source only",
+  "independent_validation": false,
+  "broker_execution": "NOT_RUN",
+  "production_execution": false,
+  "provider_observation": false,
+  "runs": [
+    {
+      "python": "3.11.15",
+      "pytest": 30,
+      "mesh_monitor": 25,
+      "r72": 24,
+      "baseline_rows_equal": 10,
+      "matched_observations": 5
+    },
+    {
+      "python": "3.12.13",
+      "pytest": 30,
+      "mesh_monitor": 25,
+      "r72": 24,
+      "baseline_rows_equal": 10,
+      "matched_observations": 5
+    },
+    {
+      "python": "3.13.14",
+      "pytest": 30,
+      "mesh_monitor": 25,
+      "r72": 24,
+      "baseline_rows_equal": 10,
+      "matched_observations": 5
+    },
+    {
+      "python": "3.14.4",
+      "pytest": 30,
+      "mesh_monitor": 25,
+      "r72": 24,
+      "baseline_rows_equal": 10,
+      "matched_observations": 5
+    }
+  ],
+  "dependencies": {
+    "pytest": "9.2.0",
+    "cryptography": "51.0.1",
+    "pydantic": "2.14.4"
+  },
+  "sha256": {
+    "core/src/dsg_spacetime/runtime.py": "da372a411c4e47ec888e641ff5b0841ce61d67a5c36ed1c995f85597ed8ff2e8",
+    "core/src/dsg_spacetime/storage.py": "5feff6185d3890809df9b8b49886f3737a6780b3f8d8ec6363c052374ba10f35",
+    "core/integrations/mesh-monitor/SHA256SUMS.json": "3e66be159faea08280f3e4898ca1c39895449e8388dd5e07fc83a7e2c9ce0945",
+    "baseline/arquia_runtime_probe.py": "f3d554dec2ff11ecadf19f5938a61d2a4fdf91b89209e025298eaecdef16eea5",
+    "baseline/results.json": "c159589d2e9cf361c1336423bdbd40014a92023faf344f8d96df7f0b4228ed90",
+    "r6.log": "1c40b4de4678105a75b7d4dfb749f809c77e6dc951110f12cdaf3d91592bf7d1",
+    "r71.log": "79143543628223fdd8b0d1033f684e8d6bca7f6e74940445943da8c5a2fffffa",
+    "self.log": "ba714c64bd6487129d87f720414c5f3d6ab4a7764c97a871a5026586099153d1",
+    "r72.log": "9b05ed597d47d77e695dc7a7a65b1d26d6afbe6b15388faf006f43eb211c3d4c",
+    "observation.json": "fd7be1e439c94679b662d09feef1249fefaab74b1011e5edc09cc3776c20a6f7"
+  },
+  "harness_sha256": "6cba4281c4665ce1910f85b1b41cab5863776640b336be0f89545ab15b6be40b",
+  "claims": {
+    "successful_return_correlates_decision_payload_result_and_reopened_record": "PASS",
+    "block_alone_distinguishes_three_fixture_outcomes": "FAIL",
+    "effect_when_no_confirmation": "UNKNOWN",
+    "dispatch_on_expired_entitlement_prevented": "PASS",
+    "fresh_authority_at_effect_time": "UNKNOWN",
+    "operational_grant_revocation": "UNSUPPORTED",
+    "signed_action_approval": "UNSUPPORTED",
+    "signed_finish_authority": "UNSUPPORTED",
+    "broker_recovery_with_stable_job_and_no_redispatch": "UNSUPPORTED",
+    "historical_r6_hard_stop": "FAIL"
+  },
+  "baseline_observations": [
+    {
+      "case": "valid_matched_control",
+      "observed": {
+        "decision": "ALLOW",
+        "dispatches": 1,
+        "effects": 1,
+        "evidence_records": 1,
+        "reason": "ALLOW",
+        "receipt": true,
+        "result_observed": true
+      }
+    },
+    {
+      "case": "wrong_plan_hash",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 0,
+        "effects": 0,
+        "evidence_records": 0,
+        "reason": "PLAN_HASH_MISMATCH",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "route_outside_plan",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 0,
+        "effects": 0,
+        "evidence_records": 0,
+        "reason": "ROUTE_OUTSIDE_PLAN",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "unbound_agent",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 0,
+        "effects": 0,
+        "evidence_records": 0,
+        "reason": "AGENT_NOT_PLAN_BOUND",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "approval_missing",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 0,
+        "effects": 0,
+        "evidence_records": 0,
+        "reason": "APPROVAL_REQUIRED",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "expired_before_dispatch",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 0,
+        "effects": 0,
+        "evidence_records": 0,
+        "reason": "ENTITLEMENT_EXPIRED",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "in_flight_entitlement_expiry",
+      "dispatch_before_expiry": true,
+      "effect_after_expiry": true,
+      "new_dispatch_after_expiry": {
+        "decision": "BLOCK",
+        "dispatches": 1,
+        "effects": 1,
+        "evidence_records": 1,
+        "reason": "ENTITLEMENT_EXPIRED",
+        "receipt": false,
+        "result_observed": false
+      },
+      "observed": {
+        "decision": "ALLOW",
+        "dispatches": 1,
+        "effects": 1,
+        "evidence_records": 1,
+        "reason": "ALLOW",
+        "receipt": true,
+        "result_observed": true
+      }
+    },
+    {
+      "case": "observed_effect_then_adapter_error",
+      "observed": {
+        "decision": "BLOCK",
+        "dispatches": 1,
+        "effects": 1,
+        "evidence_records": 0,
+        "reason": "EXECUTION_FAILED:RuntimeError",
+        "receipt": false,
+        "result_observed": false
+      }
+    },
+    {
+      "case": "identical_request_twice_active_authority",
+      "first": {
+        "decision": "ALLOW",
+        "dispatches": 1,
+        "effects": 1,
+        "evidence_records": 1,
+        "reason": "ALLOW",
+        "receipt": true,
+        "result_observed": true
+      },
+      "qualification": "same request, synthetic effect id supplied by fixture; runtime has no declared effect-id contract",
+      "second": {
+        "decision": "ALLOW",
+        "dispatches": 2,
+        "effects": 2,
+        "evidence_records": 2,
+        "reason": "ALLOW",
+        "receipt": true,
+        "result_observed": true
+      }
+    },
+    {
+      "case": "modified_evidence",
+      "clean_chain_valid": true,
+      "modified_chain_valid": false
+    }
+  ],
+  "matched": [
+    {
+      "adapter_result": {
+        "applied": true,
+        "job": "J1"
+      },
+      "case": "ack_yes",
+      "dispatches": 1,
+      "fixture_observation": true,
+      "job": "J1",
+      "reason": "ALLOW",
+      "records_after_reopen": 1,
+      "verdict": "ALLOW"
+    },
+    {
+      "adapter_result": {
+        "applied": false,
+        "job": "J1"
+      },
+      "case": "ack_no",
+      "dispatches": 1,
+      "fixture_observation": false,
+      "job": "J1",
+      "reason": "ALLOW",
+      "records_after_reopen": 1,
+      "verdict": "ALLOW"
+    },
+    {
+      "adapter_result": null,
+      "case": "unconfirmed",
+      "dispatches": 1,
+      "fixture_observation": null,
+      "job": "J1",
+      "reason": "EXECUTION_FAILED:RuntimeError",
+      "records_after_reopen": 0,
+      "verdict": "BLOCK"
+    },
+    {
+      "adapter_result": null,
+      "case": "later_no",
+      "dispatches": 1,
+      "fixture_observation": false,
+      "job": "J1",
+      "reason": "EXECUTION_FAILED:RuntimeError",
+      "records_after_reopen": 0,
+      "verdict": "BLOCK"
+    },
+    {
+      "adapter_result": null,
+      "case": "later_yes",
+      "dispatches": 1,
+      "fixture_observation": true,
+      "job": "J1",
+      "reason": "EXECUTION_FAILED:RuntimeError",
+      "records_after_reopen": 0,
+      "verdict": "BLOCK"
+    }
+  ]
+}
