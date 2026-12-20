@@ -2318,7 +2318,58 @@
           "dependency lock"
         ],
         "disclosure": "The public announcement reports owner approval. The archive retains pending-review language. No redistribution assumed.",
-        "coverage": "Partial documentary evidence relevant to ADI v5.0 rev. 2.0 P3/P4 and AUDIT-ORDER. No framework-wide verdict. Historical R6 FAIL unchanged."
+        "coverage": "Partial documentary evidence relevant to ADI v5.0 rev. 2.0 P3/P4 and AUDIT-ORDER. No framework-wide verdict. Historical R6 FAIL unchanged.",
+        "offline_verifier": {
+          "date": "2026-12-20",
+          "operator": "ARQUÍA project with OpenAI Codex assistance",
+          "scope": "PACKAGE_CHECK_ONLY",
+          "environment": "Linux, isolated offline, read-only inputs, Python standard library",
+          "commands": [
+            "python3 -I -B verify_evidence.py",
+            "python3 -I -B verify_evidence.py --negative-controls"
+          ],
+          "manifest_files": 9,
+          "semantic_record_consistency": "PASS",
+          "runs": [
+            {
+              "python": "3.11.15",
+              "exit_codes": [
+                0,
+                0
+              ],
+              "negative_controls_rejected": 7
+            },
+            {
+              "python": "3.12.13",
+              "exit_codes": [
+                0,
+                0
+              ],
+              "negative_controls_rejected": 7
+            },
+            {
+              "python": "3.13.14",
+              "exit_codes": [
+                0,
+                0
+              ],
+              "negative_controls_rejected": 7
+            },
+            {
+              "python": "3.14.4",
+              "exit_codes": [
+                0,
+                0
+              ],
+              "negative_controls_rejected": 7
+            }
+          ],
+          "broker_execution": "NOT_RUN",
+          "public_broker_reproduction": "UNSUPPORTED",
+          "provider_signature_verified": false,
+          "independent_validation": false,
+          "production": "NOT_TESTED"
+        }
       },
       "public_core_20261219": {
         "date": "2026-12-19",
