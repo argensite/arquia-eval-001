@@ -1,6 +1,6 @@
 # Qué se pudo comprobar y qué falta
 
-**Revisión de evidencia del 16 de diciembre de 2026; actualización de DSG ONE del 19 de diciembre** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
+**Revisión de evidencia del 16 de diciembre de 2026; actualización de DSG ONE del 20 de diciembre** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
 
 Un recibo puede probar una entrega aunque todavía falte saber qué ocurrió en el sistema evaluado. Por eso separamos el estado de los artefactos, el resultado de cada caso y la independencia del evaluador. En 23 entradas con aporte externo del [índice](index.json) hay cinco reproducciones verificables por sus artefactos, trece reportes, cuatro aportes de diseño sin corrida externa en esa entrada, un ensayo inconcluso y ninguno pendiente de dictamen en este corte. Una misma persona puede aportar más de una entrada. Estas cifras no cuentan personas ni acreditan independencia institucional.
 
@@ -22,6 +22,8 @@ En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) i
 **DSG ONE · 19 de diciembre.** El núcleo público pasó 30 pruebas y Mesh Monitor otras 25 en cada una de cuatro versiones de Python. Repetimos las diez observaciones del [ensayo inicial](https://github.com/argensite/arquia-eval-001/pull/56). En cinco escenarios nuevos vimos por qué un bloqueo tras un error no alcanza para decidir si se puede repetir una operación. [Informe y código](resultados/dsg-20261219/README.md). El equipo [confirmó que falta el paquete ejecutable del Broker](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7861570299). Quedan pendientes la revocación operativa, la autorización firmada para terminar y la recuperación del mismo trabajo sin repetirlo. Se mantiene la clasificación externa.
 
 **Broker de DSG ONE · Informe interno del 19/12.** [DSG comunicó dos pruebas internas](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7867337114). En una mantuvo el resultado desconocido y en la otra registró la ausencia de efecto confirmada por el proveedor simulado. Informó un solo despacho en cada caso. La reproducción pública de ambos sigue como **UNSUPPORTED** hasta disponer de la interfaz y las pruebas ejecutables autorizadas. La validación independiente queda pendiente.
+
+**Broker de DSG ONE · R2, 20/12.** El [paquete documental R2 publicado por DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7883369861) ya figura en [RESULTADOS.md](RESULTADOS.md) y el [índice canónico](index.json). ARQUÍA cotejó el tamaño y SHA-256 del ZIP y nueve huellas de su manifiesto; son registros depurados de corridas anteriores, no una ejecución nueva. El par anterior no superó el criterio; la candidata obtuvo dos PASS según DSG. La reproducción pública sigue **UNSUPPORTED** y la validación independiente del Broker pendiente: faltan la candidata o parche exactos, el ensayo ejecutable, las salidas y códigos originales y las versiones completas de dependencias. La firma del proveedor no fue verificada por ARQUÍA. R6 sigue FAIL. Alcance documental parcial de ADI P3/P4 y AUDIT-ORDER; no representa evaluación integral del marco.
 
 ## Dos experimentos abiertos del proyecto
 
