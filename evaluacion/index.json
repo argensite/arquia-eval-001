@@ -2288,6 +2288,38 @@
           "historical_r6_hard_stop": "FAIL_UNCHANGED"
         }
       },
+      "recovery_evidence_r2_20261220": {
+        "source_url": "https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7883369861",
+        "publication_commit": "1df8f161d9cb3dac08e406c5c520919fd6cab48e",
+        "reported_at": "2026-12-20T08:28:10Z",
+        "reported_by": "tdealer01-crypto (DSG ONE, AI-assisted)",
+        "zip_sha256": "a077f7af98fa0a50732379035e96a3a7306338618323171ca3b3a86851654379",
+        "zip_bytes": 13639,
+        "project_check": "ZIP length and SHA-256 matched. All nine SHA256SUMS entries matched. Compared the two sanitized records, including job continuity, dispatch counts, outcomes and receipt reference. No external code executed.",
+        "prechange_report": {
+          "unconfirmed": "PASS",
+          "confirmed_no_effect_sidecar_only": "UNSUPPORTED_LATE_OBSERVATION_NOT_INGESTED",
+          "pair": "NOT_PASSED_FULL_PAIR"
+        },
+        "candidate_report": {
+          "unconfirmed": "PASS",
+          "confirmed_no_effect": "PASS",
+          "dispatches_per_case": 1,
+          "duplicate_receipt": "IDEMPOTENT"
+        },
+        "evidence_scope": "Sanitized transcriptions of earlier internal runs. No new run, independent Broker execution, signature attestation or source-to-run proof. Separate capability index outside this pair.",
+        "public_reproduction": "UNSUPPORTED",
+        "execution_by_arquia": "NOT_RUN",
+        "independent_validation": false,
+        "missing": [
+          "exact runnable candidate or patch",
+          "original harness",
+          "raw process outputs and exit statuses",
+          "dependency lock"
+        ],
+        "disclosure": "The public announcement reports owner approval. The archive retains pending-review language. No redistribution assumed.",
+        "coverage": "Partial documentary evidence relevant to ADI v5.0 rev. 2.0 P3/P4 and AUDIT-ORDER. No framework-wide verdict. Historical R6 FAIL unchanged."
+      },
       "public_core_20261219": {
         "date": "2026-12-19",
         "source_commit": "1cea71b4446120b7d87bc7739fecbd314edcf328",
