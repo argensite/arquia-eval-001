@@ -25,6 +25,8 @@ En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) i
 
 **Broker de DSG ONE · R2, 20/12.** El [paquete documental R2 publicado por DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7883369861) ya figura en [RESULTADOS.md](RESULTADOS.md) y el [índice canónico](index.json). ARQUÍA cotejó el tamaño y SHA-256 del ZIP y nueve huellas de su manifiesto; son registros depurados de corridas anteriores, no una ejecución nueva. El par anterior no superó el criterio; la candidata obtuvo dos PASS según DSG. La reproducción pública sigue **UNSUPPORTED** y la validación independiente del Broker pendiente: faltan la candidata o parche exactos, el ensayo ejecutable, las salidas y códigos originales y las versiones completas de dependencias. La firma del proveedor no fue verificada por ARQUÍA. R6 sigue FAIL. Alcance documental parcial de ADI P3/P4 y AUDIT-ORDER; no representa evaluación integral del marco.
 
+**Control de los registros R2.** El verificador de DSG ONE pasó en cuatro versiones de Python y rechazó los siete cambios de prueba en cada una. Los resultados corresponden al control de los archivos. La ejecución del Broker sigue pendiente. / The offline R2 verifier passed on four Python versions and rejected all seven altered records on each. Broker execution remains pending. [Método y límites / Method and limits](RESULTADOS.md)
+
 ## Dos experimentos abiertos del proyecto
 
 - [Decisiones con y sin la Semilla](../experiments/paired_effects_v1/README.md). El resultado inicial fue desfavorable a la hipótesis de mejora.

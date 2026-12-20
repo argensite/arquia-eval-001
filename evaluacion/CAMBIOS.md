@@ -2,6 +2,7 @@
 
 | Fecha / Date | Cambio / Change | Fuente permanente / Permanent source |
 | --- | --- | --- |
+| 2026-12-20 | DSG ONE · ARQUÍA verificó los registros R2 en cuatro versiones de Python. El verificador rechazó 7 de 7 alteraciones por versión. Sigue pendiente la ejecución del Broker. | [Fuente R2](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7883369861) · [Método y límites](RESULTADOS.md) |
 | 2026-12-19 | DSG ONE informó dos casos internos de recuperación tras reiniciar. La reproducción pública de ambos sigue pendiente. | [Informe del equipo](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7867337114) |
 | 2026-12-19 | DSG ONE · Pruebas del núcleo público y de Mesh Monitor en cuatro versiones de Python. Cinco escenarios comparan la respuesta del adaptador con los efectos y los comprobantes. El Broker sigue pendiente. | [Ensayo](resultados/dsg-20261219/README.md) · [Materiales](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961) |
 | 2026-12-18 | Fencerow fijó las entradas y el orden del seguimiento. DSG propuso una segunda etapa. Siguen pendientes los resultados de ambas pruebas. | [Fencerow](https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7856115572) · [DSG](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7841203182) |
