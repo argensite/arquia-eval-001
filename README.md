@@ -1,5 +1,7 @@
 # ARQUÍA-EVAL-001
 
+<!-- current-eval --> **[ARQUÍA-EVAL 0.2.6 · Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
+
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 
 **[Invitación personal de José María Garbini](PRESENTACION_PERSONAL_SEMILLA.md)** · Evaluación abierta de la Semilla ARQUÍA.

@@ -12,11 +12,9 @@ Extract the ZIP and run `python3 verify_package.py` to check the files. See `REL
 
 Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git. Citá la guía por separado. Record the full ZIP or checkout commit with your results. Cite the guide separately.
 
-## Versiones anteriores · Earlier releases
+## Ejemplo / Example
 
-Usá la edición que cita cada informe para repetir una corrida anterior. Use the
-edition cited by each report when reproducing earlier runs. [Paquetes y huellas,
-incluidos v0.2.4 preliminar y v0.1.2 estable / Release archives and checksums](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
+[Ejecutá los casos D a I / Run cases D through I](RELEASE_NOTES.md). [Historial para reproducir informes anteriores / History for earlier runs](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
 
 ## Linux and macOS
 

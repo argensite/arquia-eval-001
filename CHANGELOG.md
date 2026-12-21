@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.6 — Optional access trace
+
+The report distinguishes delivery, retention, reuse and observations about summaries. It preserves the usual score. [Run the synthetic D–I examples](RELEASE_NOTES.md).
+
+## 0.2.5 — Role changes
+
+A role change invalidates an existing completion exception even if the earlier role returns. [Project case #54](https://github.com/argensite/arquia-eval-001/issues/54).
+
 ## 0.2.4 — opt-in temporal authorization extension
 
 - Three deterministic two-boundary scenarios (dispatch, effect confirmation, late receipts, same-turn cache and wake).

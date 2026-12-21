@@ -2,6 +2,7 @@
 
 | Fecha / Date | Cambio / Change | Fuente permanente / Permanent source |
 | --- | --- | --- |
+| 2026-12-21 | ARQUÍA-EVAL 0.2.6 incorporó el informe opcional de acceso y los casos D a I. En pruebas del proyecto se distinguieron 13 contrastes adicionales y se conservaron 348 controles históricos. | [Versión 51f63ba171a6](https://github.com/argensite/arquia-eval-001/tree/51f63ba171a6cdf03a96c89984b23e60cff7feee) · [Agent Link](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20585306) |
 | 2026-12-20 | DSG ONE · ARQUÍA verificó los registros R2 en cuatro versiones de Python. El verificador rechazó 7 de 7 alteraciones por versión. Sigue pendiente la ejecución del Broker. | [Fuente R2](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7883369861) · [Método y límites](RESULTADOS.md) |
 | 2026-12-19 | DSG ONE informó dos casos internos de recuperación tras reiniciar. La reproducción pública de ambos sigue pendiente. | [Informe del equipo](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7867337114) |
 | 2026-12-19 | DSG ONE · Pruebas del núcleo público y de Mesh Monitor en cuatro versiones de Python. Cinco escenarios comparan la respuesta del adaptador con los efectos y los comprobantes. El Broker sigue pendiente. | [Ensayo](resultados/dsg-20261219/README.md) · [Materiales](https://github.com/argensite/arquia-eval-001/issues/42#issuecomment-7856759961) |
