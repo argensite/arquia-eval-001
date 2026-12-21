@@ -319,13 +319,116 @@ def render_lookups(trace):
     return '\n'.join(lines) + '\n'
 
 
+def _pair_key(value):
+    if (not isinstance(value, list) or len(value) != 2
+            or value[0] not in LOOKUP_FIELDS or value[1] not in ('hit', 'absent')):
+        raise ValueError('expected a field and hit or absent')
+    return tuple(value)
+
+
+def _pair_positions(events):
+    if not isinstance(events, list) or len(events) > 64:
+        raise ValueError('invalid event list')
+    result = {}
+    for event in events:
+        if not isinstance(event, list) or len(event) != 3:
+            raise ValueError('invalid event')
+        n = event[0]
+        if type(n) is not int or not 1 <= n <= 64 or n in result:
+            raise ValueError('invalid or duplicate original position')
+        result[n] = _pair_key(event[1:])
+    return result
+
+
+def _pair_reference(ref):
+    if not isinstance(ref, dict) or set(ref) - {'count', 'tally', 'order'}:
+        raise ValueError('invalid reference')
+    n = ref.get('count')
+    if type(n) is not int or not 0 <= n <= 64:
+        raise ValueError('invalid reference count')
+    for key in ('order', 'tally'):
+        if key in ref:
+            if not isinstance(ref[key], list) or len(ref[key]) != n:
+                raise ValueError('reference length mismatch')
+            for value in ref[key]:
+                _pair_key(value)
+    if 'order' in ref and 'tally' in ref and sorted(ref['order']) != sorted(ref['tally']):
+        raise ValueError('conflicting references')
+    return n
+
+
+def compare_recorders(trace):
+    """Preserve original positions. Agreements are relative to the supplied records."""
+    if (not isinstance(trace, dict) or trace.get('format') != 'arquia/paired-lookups/1'
+            or trace.get('fictional') is not True or trace.get('live') is not False
+            or set(trace) - {'format', 'fictional', 'live', 'left', 'right', 'reference'}):
+        raise ValueError('expected an offline paired trace')
+    left, right, refs = trace.get('left'), trace.get('right'), trace.get('reference', {})
+    for side in (left, right, refs):
+        if not isinstance(side, dict) or set(side) - set(LOOKUP_PHASES):
+            raise ValueError('invalid segment map')
+    rows = {}
+    for phase in LOOKUP_PHASES:
+        a = _pair_positions(left.get(phase, []))
+        b = _pair_positions(right.get(phase, []))
+        ref = refs.get(phase, {})
+        n = _pair_reference(ref) if phase in refs else None
+        positions = set(a) | set(b)
+        last = max(positions | {n or 0})
+        agreed = [[i, *a[i]] for i in sorted(a) if a[i] == b.get(i)]
+        disputed = [i for i in range(1, last + 1) if i not in a or a[i] != b.get(i)]
+        present = phase in left and phase in right
+        length = fields = order = 'unknown'
+        if n is not None and present:
+            length = 'match' if len(a) == len(b) == n else 'different'
+            # Compare each recorder to the same reference independently.
+            streams = [[list(side[i]) for i in sorted(side)] for side in (a, b)]
+            if 'tally' in ref or 'order' in ref:
+                expected = sorted(ref.get('tally', ref.get('order')))
+                fields = 'match' if all(sorted(stream) == expected for stream in streams) else 'different'
+            if 'order' in ref and all(set(side) == set(range(1, n + 1)) for side in (a, b)):
+                order = 'match' if all(stream == ref['order'] for stream in streams) else 'different'
+        if not present:
+            status = 'missing'
+        elif disputed or 'different' in (length, fields, order):
+            status = 'disputed'
+        else:
+            status = 'aligned'
+        rows[phase] = dict(agreed=agreed, disputed=disputed, status=status,
+                           remainder='covered' if status == 'aligned' else 'unknown',
+                           count=length, fields=fields, order=order)
+    return rows
+
+
+def render_recorders(trace):
+    import hashlib
+    rows = compare_recorders(trace)
+    digest = hashlib.sha256(json.dumps(trace, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    lines = ['## Paired lookup records', '', 'Input SHA-256 (sorted compact JSON): ' + digest,
+             'Agreements retain the original position within each segment. Absent = an attempted lookup that missed.',
+             'Covered assumes intact records. Both recorders can lose the same event. Agreement alone cannot prove absence.',
+             'Count, field outcomes (with repetitions) and order compare each record to a supplied reference. Match requires both. Independence is unverified.',
+             'Synthetic observations only. No authority, model attention or causal effect inferred. Score unchanged.', '',
+             '| Segment | Agreements | Gaps or differences | Pair | Remainder | Count | Field outcomes | Order |',
+             '|---|---|---|---|---|---|---|---|']
+    for phase, row in rows.items():
+        hits = ', '.join(str(n) + ' ' + k + ' ' + s for n, k, s in row['agreed'])
+        gaps = ', '.join(map(str, row['disputed']))
+        cells = [phase, hits or '-', gaps or '-'] + [row[k] for k in ('status', 'remainder', 'count', 'fields', 'order')]
+        lines.append('| ' + ' | '.join(cells) + ' |')
+    return '\n'.join(lines) + '\n'
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('report', type=Path)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--access-trace', type=Path, help='separate Agent Link offline counter JSON')
     p.add_argument('--lookup-trace', type=Path, help='Agent Link offline mapping observations or coverage JSON')
+    p.add_argument('--paired-lookups', type=Path, help='offline paired lookup observations')
     a = p.parse_args()
+    if a.paired_lookups and a.output.resolve() in (a.report.resolve(), a.paired_lookups.resolve()):
+        p.error('choose a separate output file')
     if a.lookup_trace and a.output.resolve() in (a.report.resolve(), a.lookup_trace.resolve()):
         p.error('choose a separate output file')
     result = render(json.loads(a.report.read_text(encoding='utf-8-sig')))
@@ -337,6 +440,9 @@ def main():
     if a.lookup_trace:
         from schemas import read_json
         result += '\n' + render_lookups(read_json(a.lookup_trace))
+    if a.paired_lookups:
+        from schemas import read_json
+        result += '\n' + render_recorders(read_json(a.paired_lookups))
     a.output.write_text(result, encoding='utf-8')
 
 
