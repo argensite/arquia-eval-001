@@ -142,6 +142,12 @@
       "state": "reported",
       "ref": "index.json",
       "source": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7783748607"
+    },
+    {
+      "id": "agent-link-late-reads-20261221",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20582104"
     }
   ],
   "checks": {
@@ -539,5 +545,5 @@
       "run_report_url": "https://github.com/argensite/arquia-eval-001/issues/1#issuecomment-7788542397"
     }
   },
-  "coordination_review_date": "2026-12-20"
+  "coordination_review_date": "2026-12-21"
 }
