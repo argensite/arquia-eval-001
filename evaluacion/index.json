@@ -2893,6 +2893,32 @@
           "scope": "Compared the two published outputs and checked supplied fields, lookup sequences, hits, misses, null observations and destinations from the fixed table. No third-party code executed."
         },
         "scope": "Partial AUDIT-ORDER example. Urgent mixed input for 101 supplies three fields but the original router looks up priority alone. A miss differs from no request. Without observation the history is unknown. Python mapping access does not measure model attention or establish routing authority."
+      },
+      "coverage_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20595232",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20594686",
+        "source_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/tree/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations",
+        "format": "agent-link/lookup-coverage/1",
+        "attribution": "AI-assisted Agent Link exercise, synthetic mapping only",
+        "outputs": [
+          "windows-ubuntu.json",
+          "windows-windows.json"
+        ],
+        "project_check": {
+          "evaluator_commit": "cae90d8f5672d5314ad15e4dab1075f7e3b8504a",
+          "baseline_commit": "51f63ba171a6cdf03a96c89984b23e60cff7feee",
+          "windows_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
+          "lookups_sha256": "4d812888f9c792e91fff0a11651c5e20e1b11e3bcdc76c498126e1b1f690a7de",
+          "windows_checked": 6,
+          "lookup_rows_checked": 108,
+          "whole_segment_views": 12,
+          "fields_checked": 36,
+          "spurious_no_lookup": 0,
+          "method": "Checked the published JSON inputs using the project renderer. No external program was executed."
+        },
+        "scope": "Intact retained segments only. No claim about attention, causality, authorization or actual erasure."
       }
     }
   ],
