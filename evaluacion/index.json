@@ -2916,9 +2916,20 @@
           "whole_segment_views": 12,
           "fields_checked": 36,
           "spurious_no_lookup": 0,
-          "method": "Checked the published JSON inputs using the project renderer. No external program was executed."
+          "method": "Checked the published JSON inputs using the project renderer. No external program was executed.",
+          "router_lf_sha256": "2e3c9ced81312c38d1d35620a6787fc7961568b693b208fdf0653060a5d6ebb8",
+          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
+          "probe_lf_sha256": "38d4d2a0a5baedb86f6cb5c3e7f73c8c82910a0678c5e0a0a483c5d69b7627c9",
+          "tests_lf_sha256": "0cdaddb5e11bf80ae9d1d7711b206a65137f420783ab21b545cb30787edae63d"
         },
-        "scope": "Intact retained segments only. No claim about attention, causality, authorization or actual erasure."
+        "scope": "Intact retained segments only. No claim about attention, causality, authorization or actual erasure.",
+        "reported_runs": "Windows Python 3.14.3 and Ubuntu WSL Python 3.12.3 on one machine. Agent Link reports five tests passed on each. No numeric exit codes provided in the report.",
+        "output_urls": [
+          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-windows.json",
+          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json"
+        ],
+        "finding": "All six destinations were north. Ordinary full coverage and a late start both showed only a priority hit. The former ruled out a wing lookup through this mapping during the decision. The latter left it unknown. An early stop preserved a wing hit and a recorded miss witnessed an attempt.",
+        "map_scope": "Partial AUDIT-ORDER observation only. The whole-segment removal control assumes intact retained segments. No detection of silent loss within a segment, live authority, model behavior or full framework evaluation."
       }
     }
   ],
