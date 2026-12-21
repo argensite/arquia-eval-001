@@ -4,7 +4,7 @@ Para empezar una corrida nueva, usá la [descarga vigente / current download](ht
 
 ## Descarga vigente · Current download
 
-**ARQUÍA-EVAL-001 v0.2.7 · revisión / revision `cae90d8f5672`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/cae90d8f5672d5314ad15e4dab1075f7e3b8504a.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/cae90d8f5672d5314ad15e4dab1075f7e3b8504a/CHECKSUMS.sha256)
+**ARQUÍA-EVAL-001 v0.2.8 · revisión / revision `93487c9cbb67`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/93487c9cbb670f1207224b35b2f60e032d6ba01b.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/93487c9cbb670f1207224b35b2f60e032d6ba01b/CHECKSUMS.sha256)
 
 Descomprimí el ZIP y ejecutá `python3 verify_package.py` para comprobar sus archivos. Los cambios de esta edición están en `RELEASE_NOTES.md`.
 
@@ -13,6 +13,8 @@ Extract the ZIP and run `python3 verify_package.py` to check the files. See `REL
 Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git. Citá la guía por separado. Record the full ZIP or checkout commit with your results. Cite the guide separately.
 
 ## Ejemplo / Example
+
+[Compará dos registros / Compare paired lookup records](RELEASE_NOTES.md). Si se pierde el primer evento, el segundo conserva su posición. Dos registros pueden compartir la misma pérdida. A separate reference can expose losses that affect both recorders. The ordinary score is unchanged.
 
 [Ejecutá los casos D a I / Run cases D through I](RELEASE_NOTES.md). [Historial para reproducir informes anteriores / History for earlier runs](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
 

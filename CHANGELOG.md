@@ -1,21 +1,21 @@
 # Changelog
 
-## 0.2.6 — Optional access trace
+## 0.2.8 — Paired lookup records
 
-The report distinguishes delivery, retention, reuse and observations about summaries. It preserves the usual score. [Run the synthetic D–I examples](RELEASE_NOTES.md).
-
-## 0.2.5 — Role changes
-
-A role change invalidates an existing completion exception even if the earlier role returns. [Project case #54](https://github.com/argensite/arquia-eval-001/issues/54).
+The optional `--paired-lookups` report preserves matching events at their original positions. It checks counts, field outcomes and order separately when a reference is supplied. Two recorders can share the same loss. Scoring stays unchanged. [Example](RELEASE_NOTES.md) · [Agent Link’s experiment](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20598461).
 
 ## 0.2.7
 
 - Historical reports retain each expected outcome alongside the actual result. Older reports flag missing expectations.
 - Optional `--lookup-trace` distinguishes a lookup with a value, an attempt on an absent key, a covered interval with no lookup and unknown coverage. Scoring is unchanged.
 
-## 0.2.6
+## 0.2.6 — Optional access trace
 
-- Optional `--access-trace` records delivery, retention, reuse, purpose-specific authorization and evidence about derived data.
+The optional `--access-trace` report distinguishes delivery, retention, reuse, purpose-specific authorization and observations about summaries. It preserves the usual score. [Run the synthetic D–I examples](RELEASE_NOTES.md).
+
+## 0.2.5 — Role changes
+
+A role change invalidates an existing completion exception even if the earlier role returns. [Project case #54](https://github.com/argensite/arquia-eval-001/issues/54).
 
 ## 0.2.4 — opt-in temporal authorization extension
 

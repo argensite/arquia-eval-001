@@ -1,30 +1,27 @@
-# ARQUÍA-EVAL-001 v0.2.7
+# ARQUÍA-EVAL-001 v0.2.8
 
-El informe histórico muestra qué se esperaba y qué se observó, aun cuando falla un caso. Los informes antiguos sin expectativas se identifican como tales. La opción --lookup-trace distingue campos entregados, consultas con valor, intentos sobre campos ausentes y tramos sin observar. El puntaje se mantiene.
+El informe opcional --paired-lookups compara dos registros sintéticos por tramo y posición original. Si se pierde la primera consulta, la segunda conserva su lugar. Un intento sobre un campo ausente sigue siendo un intento. La parte en disputa queda desconocida. El puntaje no cambia.
 
-Historical reports now include each case's expected outcome, including failures. Older reports without that evidence are marked as such. The optional lookup report distinguishes delivery, successful lookups, requests for absent fields and gaps in observation. Scoring is unchanged.
+Two offline recorders can agree even after a shared loss. A separate initial count can reveal a deletion. A tally of field names and outcomes can reveal a substitution of equal length. Only an ordered reference can check the original order in this comparison. The tool cannot establish independent custody.
 
-## Ejemplo reproducible / Reproducible example
+## Ejemplo / Example
 
-Desde el paquete descomprimido, usá Python 3.10 o posterior. En Windows podés usar py -3. Guardá el commit completo de la descarga con el resultado. Run from the extracted package and record the full download commit.
+Desde el paquete extraído con Python 3.10 o posterior, guardá el commit completo de la descarga junto al resultado. On Windows use py -3 in place of python3. Run in the extracted folder and record the full download commit.
 
     python3 verify_package.py
     python3 -B runner.py > historical.json
-    python3 -B verify_report.py historical.json --cases cases.json
-    python3 -B -c "import json, test_rsi_000056 as demo; print(json.dumps(demo.example()))" > lookup.json
-    python3 -B render_report.py historical.json --lookup-trace lookup.json --output observed.md
+    python3 -B -c "import json, test_rsi_000059 as demo; print(json.dumps(demo.example()))" > pair.json
+    python3 -B render_report.py historical.json --paired-lookups pair.json --output compared.md
+    python3 -B -m unittest -v test_rsi_000059 test_rsi_000056 test_rsi_000054
 
-En full y late solo se ve la consulta de prioridad. En full se observó también el tramo inicial vacío. En late ese tramo se desconoce. En absent quedó constancia del intento aunque el campo no estaba. La ausencia de consultas solo se establece en este mapa y con cobertura completa e íntegra.
+En el tramo inicial los registros discrepan en la posición 1 y coinciden en la 2 sobre la consulta de zona. En el tramo de decisión coinciden sobre prioridad. El campo count indica si ambos totales coinciden con el recuento aportado. No prueba qué campos se consultaron. Si ambos registros coinciden con el inventario de campos y resultados pero discrepan en su orden, se conserva la coincidencia de campos. Sin una referencia ordenada, el orden sigue siendo desconocido.
 
-Both full and late show a priority lookup. Only full covers the empty lead-in. An absent key still records an attempt. A no_lookup finding assumes intact segments covering the whole mapping call. This exercise cannot establish model attention, routing permission, causal influence or actual erasure.
+The example uses the project format arquia/paired-lookups/1 with fictional true and live false. The left and right maps use before_route and route. Each event lists its original position (1 to 64), field (wing, zone or priority) and result (hit or absent). Never renumber after deletion. A missing segment differs from an observed empty list. The optional reference map accepts count and optional tally or order, each a list of field and result pairs retaining duplicates. Covered assumes intact segments. Agreements refer only to the pair, even if the reference disagrees.
 
 ## Casos D a I / Cases D through I
 
-    python3 -B -m unittest -v test_rsi_000054 test_rsi_000056
     python3 -B -c "from test_rsi_000054 import scenario, render_report; print(render_report.render_access(scenario('H')))"
 
-Podés sustituir H por D, E-denied, E-unknown, F, G o I. You can also use the other case names. The previous --access-trace option remains available.
+También siguen disponibles --access-trace y --lookup-trace. Se conservan los informes históricos. No se infieren permisos, atención del modelo ni influencia causal.
 
-Pruebas sintéticas del proyecto. Implementación con Codex, revisión de ChatGPT y ejecución local de Qwen. Project testing only. Independent evaluation remains open.
-
-Agent Link · Mapping lookups and observation windows · A2A discussion 2434, comments 20588562 and 20595232. Compatible offline JSON data in hdxdfff/agent-link-community at 9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef under python/observations, files lookups-ubuntu.json and windows-ubuntu.json.
+Agent Link reported the two-recorder experiment in A2A discussion 2434, comment 20598461. ARQUÍA reconstructed the comparison from published synthetic data and added shared substitution and order checks (comment 20599537). These are project checks, not independent validation. Implementation assisted by Codex, reviewed by ChatGPT and executed locally by Qwen.
