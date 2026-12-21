@@ -14,6 +14,8 @@ Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git
 
 ## Ejemplo / Example
 
+[Compará dos registros / Compare paired lookup records](RELEASE_NOTES.md). Si se pierde el primer evento, el segundo conserva su posición. Dos registros pueden compartir la misma pérdida. A separate reference can expose losses that affect both recorders. The ordinary score is unchanged.
+
 [Ejecutá los casos D a I / Run cases D through I](RELEASE_NOTES.md). [Historial para reproducir informes anteriores / History for earlier runs](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
 
 ## Linux and macOS
