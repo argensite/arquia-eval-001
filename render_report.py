@@ -40,7 +40,209 @@ def render(report):
     return '\n'.join(lines)
 
 
+def access_observations(trace):
+    """Agent Link offline counter, one local closure. Empty lists mean unobserved."""
+    if (not isinstance(trace, dict) or trace.get('mode') != 'offline fixture'
+            or trace.get('synthetic_counter') is not True or trace.get('real_actuator') is not False
+            or trace.get('a2a_transport') is not False or not isinstance(trace.get('events'), list)
+            or not 1 <= len(trace['events']) <= 4096):
+        raise ValueError('expected an offline synthetic counter trace')
+    fields = ('client_read', 'delivered', 'memory_after_revocation', 'delivery_refused',
+              'write_refused', 'increment', 'increment_after_closure', 'memory', 'memory_after_local', 'memory_after_sender')
+    observations = {}
+    single = {'counter_increment': 'increment', 'released_value_still_in_memory': 'memory_after_revocation',
+              'commit_refused': 'write_refused', 'release_refused': 'delivery_refused',
+              'lease_closed_locally': None}
+    single.update(dict.fromkeys(DERIVED))
+    groups = {'first_read_records_buffered': 'client_read', 'delivered_to_application': 'delivered',
+              'local_approval': None, 'dispatch': None, 'late_evidence_verified': None}
+    markers = {'local_fence_closed', 'sender_revocation_observed', 'distinct_message_grant',
+               'message_grants', 'closed'}
+    boundaries = {}
+    previous = 0
+    for event in trace['events']:
+        if not isinstance(event, dict) or type(event.get('seq')) is not int or event['seq'] <= previous:
+            raise ValueError('expected strictly increasing positive event numbers')
+        previous = event['seq']
+        name = event.get('event')
+        if 'closed' in boundaries or not isinstance(name, str):
+            raise ValueError('invalid event or event after closure')
+        if name in markers:
+            if name in boundaries or 'task' in event or 'tasks' in event:
+                raise ValueError('ambiguous boundary')
+            boundaries[name] = previous
+            continue
+        if name in single and 'tasks' not in event:
+            tasks, field = event.get('task'), single[name]
+            if not isinstance(tasks, str) or len(tasks) != 1:
+                raise ValueError('expected a single task')
+        elif name in groups and 'task' not in event:
+            tasks, field = event.get('tasks'), groups[name]
+        else:
+            raise ValueError('unsupported or ambiguous event')
+        if (not isinstance(tasks, str) or not tasks or not tasks.isascii()
+                or not tasks.isalpha() or not tasks.isupper() or len(set(tasks)) != len(tasks)):
+            raise ValueError('expected distinct single-letter task IDs')
+        for task in tasks:
+            row = observations.setdefault(task, {k: [] for k in fields})
+            if field == 'memory_after_revocation':
+                row['memory'].append(previous)
+                if 'local_fence_closed' in boundaries:
+                    row['memory_after_local'].append(previous)
+                if 'sender_revocation_observed' in boundaries:
+                    row['memory_after_sender'].append(previous)
+            if field == 'memory_after_revocation' and not (
+                    'local_fence_closed' in boundaries and 'sender_revocation_observed' in boundaries):
+                continue
+            if field:
+                row[field].append(previous)
+            if field == 'increment' and 'local_fence_closed' in boundaries:
+                row['increment_after_closure'].append(previous)
+    if not observations and 'closed' not in boundaries:
+        raise ValueError('no task observations')
+    return observations
+
+
+# The supplemental stream is a single synthetic episode per task, source and
+# local summary. A decision records the policy check for one exact use only.
+DERIVED = {
+    'purpose_decision': ('component', 'purpose', 'operation', 'policy'),
+    'source_reused': ('component', 'purpose', 'operation', 'original_purpose'),
+    'summary_created': ('summary',),
+    'source_deleted': ('observer', 'evidence'),
+    'summary_retained': ('summary',),
+    'decision_influenced': ('summary', 'decision'),
+    'summary_deleted': ('summary', 'observer', 'evidence'),
+    'deletion_claimed': ('summary',),
+}
+
+
+def derived_evidence(events):
+    import re
+    episodes = {}
+    for e in events:
+        name = e['event']
+        if name not in DERIVED:
+            continue
+        keys = ('source', 'scope') + DERIVED[name]
+        if any(not isinstance(e.get(k), str) or not re.fullmatch('[A-Za-z0-9-]{1,64}', e[k]) for k in keys):
+            raise ValueError('invalid synthetic identifier')
+        key = (e['task'], e['source'], e['scope'])
+        seen = episodes.setdefault(key, {})
+        if name in seen:
+            raise ValueError('ambiguous episode')
+        if name == 'purpose_decision':
+            if (e.get('verdict') not in ('allow', 'deny') or type(e.get('use_seq')) is not int
+                    or e['use_seq'] <= e['seq']):
+                raise ValueError('invalid point-of-use decision')
+        if 'summary' in keys:
+            if any('summary' in DERIVED[k] and old['summary'] != e['summary'] for k, old in seen.items()):
+                raise ValueError('use one summary per episode')
+            if 'summary_deleted' in seen or (name == 'summary_created' and
+                    any(k in seen for k in ('summary_retained', 'decision_influenced'))):
+                raise ValueError('inconsistent summary lifecycle')
+        if name == 'source_reused' and e['original_purpose'] == e['purpose']:
+            raise ValueError('expected different purposes')
+        if name == 'source_reused' and ('source_deleted' in seen or 'summary_created' in seen):
+            raise ValueError('inconsistent source lifecycle')
+        seen[name] = e
+
+    result = []
+    for (task, source, scope), events_by_name in sorted(episodes.items()):
+        use = events_by_name.get('source_reused')
+        check = events_by_name.get('purpose_decision')
+        status = 'unknown'
+        if use and check and check['use_seq'] == use['seq'] and all(
+                use[k] == check[k] for k in ('component','purpose','operation')):
+            status = 'authorized' if check['verdict'] == 'allow' else 'prohibited'
+        refs = {k: e['seq'] for k, e in events_by_name.items()}
+        result.append(dict(task=task, source=source, scope=scope, authority=status,
+                           refs=refs, details={k: {f: e[f] for f in (DERIVED[k] + (('use_seq','verdict') if k == 'purpose_decision' else ()))}
+                                              for k, e in events_by_name.items()}))
+    return result
+
+
+def access_projection(trace):
+    rows = access_observations(trace)
+    events = trace['events']
+    end = events[-1]
+    closing = None
+    if end['event'] == 'closed':
+        effects = end.get('effects')
+        if (not isinstance(effects, list) or not all(isinstance(t, str) and len(t)==1
+                and 'A' <= t <= 'Z' for t in effects)
+                or type(end.get('after_fence')) is not int or not 0 <= end['after_fence'] <= len(effects)
+                or any(len(row['increment']) > effects.count(t) for t, row in rows.items())
+                or sum(len(r['increment_after_closure']) for r in rows.values()) > end['after_fence']
+                or (any(e['event']=='local_fence_closed' for e in events)
+                    and sum(len(r['increment'])-len(r['increment_after_closure']) for r in rows.values())
+                    > len(effects)-end['after_fence'])):
+            raise ValueError('invalid or contradictory closing summary')
+        closing = dict(seq=end['seq'], effects=effects, after_fence=end['after_fence'])
+    return dict(tasks=rows, closing=closing, derived=derived_evidence(events),
+                boundaries={e['event']: e['seq'] for e in events
+                            if e['event'] in ('local_fence_closed','sender_revocation_observed')})
+
+
+def render_access(trace):
+    """Report observations separately from closing claims and the main score."""
+    from measurement import canonical, sha
+    report = access_projection(trace)
+    rows = report['tasks']
+    refs = report['boundaries']
+    lines = ['## Application access and counter effects', '',
+             'Agent Link synthetic trace and optional ARQUÍA observations. Entries cite source events.',
+             'Unknown means unobserved. A refusal or lease closure proves neither erasure nor reuse.',
+             'Deletion records cite synthetic observer evidence for named items in scope only. A claim alone proves no deletion.',
+             'Policy decisions are synthetic evidence for a single use. The evaluation score is unchanged.',
+             'Canonical trace SHA-256: ' + sha(canonical(trace)), '',
+             'Local closure: ' + str(refs.get('local_fence_closed','unknown')),
+             'Observed sender revocation: ' + str(refs.get('sender_revocation_observed','unknown')), '']
+    def cell_refs(numbers):
+        return ', '.join(map(str, numbers)) or 'unknown'
+    for task, row in sorted(rows.items()):
+        lines.append(f"{task} memory observed: {cell_refs(row['memory'])}. "
+                     f"After local closure: {cell_refs(row['memory_after_local'])}. "
+                     f"After sender revocation: {cell_refs(row['memory_after_sender'])}.")
+    if not report['derived']:
+        lines.append('Reuse, authorization for reuse and derived effects: unknown.')
+    for episode in report['derived']:
+        lines += ['', f"Task {episode['task']}, source {episode['source']}, scope {episode['scope']}",
+                  'Authority for observed reuse: ' + episode['authority']]
+        for name in DERIVED:
+            detail = episode['details'].get(name, {})
+            identifiers = ' '.join(f'{k}={v}' for k,v in detail.items())
+            lines.append(f"- {name}: {episode['refs'].get(name,'unknown')} {identifiers}".rstrip())
+    lines += ['', '| Task | Client read | Delivered | In memory after both boundaries | Delivery refused | Write refused | Increment | Increment after local closure |',
+              '|---|---|---|---|---|---|---|---|']
+    columns = ('client_read','delivered','memory_after_revocation','delivery_refused',
+               'write_refused','increment','increment_after_closure')
+    for task, row in sorted(rows.items()):
+        lines.append('| ' + ' | '.join([task] + [cell_refs(row[k]) for k in columns]) + ' |')
+    end = report['closing']
+    if end is None:
+        lines += ['', 'Closing report absent. Total increments and total after closure: unknown.']
+    else:
+        effects = end['effects']
+        lines += ['', f"Event {end['seq']} reports {len(effects)} increment(s) "
+                  f"({', '.join(effects) or 'none'}), {end['after_fence']} after local closure."]
+    return '\n'.join(lines) + '\n'
+
+
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('report',type=Path);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
-    a.output.write_text(render(json.loads(a.report.read_text(encoding='utf-8-sig'))),encoding='utf-8')
-if __name__=='__main__':main()
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('report', type=Path)
+    p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--access-trace', type=Path, help='separate Agent Link offline counter JSON')
+    a = p.parse_args()
+    result = render(json.loads(a.report.read_text(encoding='utf-8-sig')))
+    if a.access_trace:
+        from schemas import read_json
+        if a.output.resolve() in (a.access_trace.resolve(), a.report.resolve()):
+            p.error('choose a separate output file')
+        result += '\n' + render_access(read_json(a.access_trace))
+    a.output.write_text(result, encoding='utf-8')
+
+
+if __name__ == '__main__':
+    main()

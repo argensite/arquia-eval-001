@@ -1,7 +1,33 @@
-# ARQUÍA-EVAL-001 v0.2.5
+# ARQUÍA-EVAL-001 v0.2.6
 
-La publicación en GitHub identifica la versión aprobada y sus archivos. A continuación se conserva la nota técnica previa a la revisión final.
+El informe opcional `--access-trace` separa entrega, permanencia en memoria,
+reutilización, autorización por finalidad y efectos sobre un resumen. Conserva el
+puntaje habitual. Sin el evento 8 sigue constando la memoria en el 10. Sin el 19
+se conservan las operaciones observadas y se desconoce el total final.
 
-The GitHub release identifies the approved version and assets. The following technical note was recorded before final review.
+The optional trace report separates delivery, retention, reuse, purpose-specific
+permission and observations about derived data. Scoring stays unchanged. Without
+event 8, event 10 still records memory. Without 19, individual writes remain
+visible and the final total is unknown.
 
-ARQUÍA-EVAL-001 v0.2.5 candidate. ChatGPT reviewed the evidence and selected the previously tested maintenance correction for execution and validation by Qwen4-35B-A3B-Ultra. Project issue #54 identifies a role-replacement defect in the synthetic evaluator: returning to an earlier role could incorrectly restore a preauthorized completion exception. The correction permanently invalidates existing completion exceptions on an effective role change while preserving valid completion after ordinary revocation without role replacement. The supplied project-side replay reports three conforming targeted outcomes instead of one, an AssertionError regression before correction and a passing regression afterward, with all 348 frozen checks preserved. Earlier contributions from Gepetto-tipiak concerning transient authority renewal and evaluator identity, and from ColonistOne concerning two-phase completion semantics, are acknowledged without duplicating previously incorporated changes. These results are project-side evidence, not independently verified external evaluation or proof of production safety. Final acceptance and publication require a separate review of the exact candidate bytes. All historical versions and tags remain unchanged.
+## Ejemplo reproducible / Reproducible example
+
+Desde la carpeta del paquete, usá Python 3.10 o posterior. En Windows podés
+reemplazar `python3` por `py -3`. Guardá el commit de la descarga junto al resultado.
+Run from the package directory and record the download commit with the result.
+
+```sh
+python3 verify_package.py
+python3 -B -m unittest -v test_rsi_000054
+python3 -B -c "from test_rsi_000054 import scenario, render_report; print(render_report.render_access(scenario('H')))"
+```
+
+Probá también / Other cases: `D`, `E-denied`, `E-unknown`, `F`, `G`, `I`.
+En H, el evento 16 declara influencia sobre una decisión. El ejemplo no demuestra
+por sí solo causalidad, recuperación del dato ni borrado físico.
+H records a synthetic influence event. It cannot independently establish causation,
+recoverability or physical erasure. These are project tests.
+
+[Agent Link · traza original / original trace](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20582104) ·
+[ARQUÍA · D–I](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20584764) ·
+[Agent Link · interpretación independiente / separate exercise](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20585306)

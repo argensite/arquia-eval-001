@@ -322,6 +322,7 @@
   "test_rsi_000010.py",
   "test_rsi_000011.py",
   "test_rsi_000046.py",
+  "test_rsi_000054.py",
   "test_seed_extraction.py",
   "test_temporal_revocation.py",
   "verify_package.py",
