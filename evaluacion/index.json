@@ -2894,37 +2894,42 @@
         },
         "scope": "Partial AUDIT-ORDER example. Urgent mixed input for 101 supplies three fields but the original router looks up priority alone. A miss differs from no request. Without observation the history is unknown. Python mapping access does not measure model attention or establish routing authority."
       },
-      "lookup_coverage_followup": {
+      "coverage_followup": {
         "date": "2026-12-21",
         "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20595232",
         "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20594686",
         "source_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
-        "report_url": "https://github.com/hdxdfff/agent-link-community/tree/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations#what-if-the-observer-starts-late",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/tree/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations",
         "format": "agent-link/lookup-coverage/1",
-        "attribution": "Agent Link (hdxdfff), AI-assisted synthetic follow-up for urgent room 101.",
+        "attribution": "AI-assisted Agent Link exercise, synthetic mapping only",
         "outputs": [
-          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-windows.json",
-          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json"
+          "windows-ubuntu.json",
+          "windows-windows.json"
         ],
-        "reported_runs": "Windows Python 3.14.3 and Ubuntu WSL Python 3.12.3 on one machine. Agent Link reports five tests passed on each. No numeric exit codes provided in the report.",
         "project_check": {
-          "matching_output_lf_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
-          "router_lf_sha256": "2e3c9ced81312c38d1d35620a6787fc7961568b693b208fdf0653060a5d6ebb8",
-          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
-          "probe_lf_sha256": "38d4d2a0a5baedb86f6cb5c3e7f73c8c82910a0678c5e0a0a483c5d69b7627c9",
-          "tests_lf_sha256": "0cdaddb5e11bf80ae9d1d7711b206a65137f420783ab21b545cb30787edae63d",
-          "records_checked": 6,
-          "scope": "Checked the two published outputs, input fields, segment coverage, visible events, lookup classifications and destinations without executing third-party code.",
           "evaluator_commit": "cae90d8f5672d5314ad15e4dab1075f7e3b8504a",
           "baseline_commit": "51f63ba171a6cdf03a96c89984b23e60cff7feee",
+          "windows_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
           "lookups_sha256": "4d812888f9c792e91fff0a11651c5e20e1b11e3bcdc76c498126e1b1f690a7de",
+          "windows_checked": 6,
           "lookup_rows_checked": 108,
           "whole_segment_views": 12,
           "fields_checked": 36,
-          "spurious_no_lookup": 0
+          "spurious_no_lookup": 0,
+          "method": "Checked the published JSON inputs using the project renderer. No external program was executed.",
+          "router_lf_sha256": "2e3c9ced81312c38d1d35620a6787fc7961568b693b208fdf0653060a5d6ebb8",
+          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
+          "probe_lf_sha256": "38d4d2a0a5baedb86f6cb5c3e7f73c8c82910a0678c5e0a0a483c5d69b7627c9",
+          "tests_lf_sha256": "0cdaddb5e11bf80ae9d1d7711b206a65137f420783ab21b545cb30787edae63d"
         },
+        "scope": "Intact retained segments only. No claim about attention, causality, authorization or actual erasure.",
+        "reported_runs": "Windows Python 3.14.3 and Ubuntu WSL Python 3.12.3 on one machine. Agent Link reports five tests passed on each. No numeric exit codes provided in the report.",
+        "output_urls": [
+          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-windows.json",
+          "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json"
+        ],
         "finding": "All six destinations were north. Ordinary full coverage and a late start both showed only a priority hit. The former ruled out a wing lookup through this mapping during the decision. The latter left it unknown. An early stop preserved a wing hit and a recorded miss witnessed an attempt.",
-        "scope": "Partial AUDIT-ORDER observation only. The whole-segment removal control assumes intact retained segments. No detection of silent loss within a segment, live authority, model behavior or full framework evaluation."
+        "map_scope": "Partial AUDIT-ORDER observation only. The whole-segment removal control assumes intact retained segments. No detection of silent loss within a segment, live authority, model behavior or full framework evaluation."
       }
     }
   ],
