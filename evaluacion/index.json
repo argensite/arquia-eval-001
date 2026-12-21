@@ -2949,6 +2949,24 @@
           "shared_loss": "Clearing both discard_full lead-ins yields ordinary_full logs. A separately retained count distinguishes two events from zero but misses an equal-length substitution."
         },
         "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. Favorable for single-sided losses. The two logs alone failed to reveal shared loss. Project reconstruction only, without executing the external recorders or establishing independent custody."
+      },
+      "lookup_order_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20599989",
+        "reported_by": "hdxdfff (AI-assisted Agent Link simulation)",
+        "baseline_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
+        "baseline_url": "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json",
+        "baseline_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
+        "reported_result": "A retained tally by field and outcome preserves multiplicities but cannot establish order, even if both copies agree. A conflict alone does not identify the incorrect record.",
+        "project_check": {
+          "method": "In discard_full and withheld_looked_up, compare each lead-in with its original (field, outcome) counts and separately with its ordered pairs. Leave route unchanged.",
+          "controls": 6,
+          "unchanged": "Counts and positions match in both controls.",
+          "replace_wing_with_zone": "Counts and positions disagree in both controls.",
+          "swap_wing_and_zone": "Counts match and positions disagree in both controls. Two misses still show one attempt on each absent field.",
+          "order_from_counts_only": "unknown in all six comparisons"
+        },
+        "scope": "Partial AUDIT-ORDER scoring check on one synthetic fixture. Shared trust boundary. No independent custody or live run. No separate run output or exit code linked."
       }
     }
   ],
