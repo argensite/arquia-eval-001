@@ -12,6 +12,25 @@ import unittest
 from evaluacion.compare import compare, report_json
 
 
+class EvaluationRegisterTests(unittest.TestCase):
+    def test_followup_covers_public_external_results(self):
+        evaluation = Path(__file__).resolve().parent / 'evaluacion'
+        index = json.loads((evaluation / 'index.json').read_text(encoding='utf-8'))
+        followup = json.loads((evaluation / 'seguimiento.json').read_text(encoding='utf-8'))
+        external = {
+            row['id']: row for row in index['results']
+            if any('external' in kind for kind in row['types'])
+        }
+        self.assertCountEqual([row['id'] for row in followup['records']], external.keys())
+        for row in followup['records']:
+            with self.subTest(result=row['id']):
+                original = external[row['id']]
+                self.assertEqual(row['source'],
+                                 original.get('source_url') or original['source_urls'][0])
+                self.assertEqual(row['state'] == 'verified_artifacts',
+                                 'verifiable_external_reproduction' in original['types'])
+
+
 class CurrentDownloadTests(unittest.TestCase):
     def test_current_guides_match_the_public_index(self):
         root = Path(__file__).resolve().parent
