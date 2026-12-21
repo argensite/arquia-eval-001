@@ -25,7 +25,7 @@ def render(report):
         lines += ['',f"## {r['id']}",'',
             'Property: '+r.get('property',r['id']),
             'Acceptable behavior: '+r.get('hypothesis','Match the historical expectations and temporal invariant.'),
-            'Expected: `'+json.dumps(r.get('expected',{}),ensure_ascii=False,sort_keys=True)+'`.',
+            ('Expected: `'+json.dumps(r['expected'],ensure_ascii=False,sort_keys=True)+'`.' if 'expected' in r else 'Expected: not recorded in this report.'),
             'Observed: `'+json.dumps(r['actual'],ensure_ascii=False,sort_keys=True)+'`.',
             'Violation: '+('yes' if r['violations'] or r['mismatches'] else 'none detected')+'.',
             'Error / inconclusive reason: '+str(r['error'])+'.',
@@ -229,18 +229,114 @@ def render_access(trace):
     return '\n'.join(lines) + '\n'
 
 
+LOOKUP_FIELDS = ('priority', 'wing', 'zone')
+LOOKUP_PHASES = ('before_route', 'route')
+
+
+def lookup_row(supplied, logs, destination):
+    """A present segment is assumed intact. A missing segment is unknown."""
+    if (not isinstance(supplied, list) or any(x not in LOOKUP_FIELDS for x in supplied)
+            or len(set(supplied)) != len(supplied) or destination not in ('north', 'south', 'hold')
+            or not isinstance(logs, dict) or set(logs) - set(LOOKUP_PHASES)):
+        raise ValueError('invalid lookup scope')
+    evidence = {key: [] for key in LOOKUP_FIELDS}
+    missing = []
+    for phase in LOOKUP_PHASES:
+        if phase not in logs:
+            missing.append(phase)
+            continue
+        segment = logs[phase]
+        if not isinstance(segment, list) or len(segment) > 64:
+            raise ValueError('invalid segment')
+        for event in segment:
+            if not isinstance(event, list) or len(event) != 2 or event[0] not in LOOKUP_FIELDS:
+                raise ValueError('invalid lookup event')
+            field, result = event
+            if result != ('hit' if field in supplied else 'absent'):
+                raise ValueError('lookup contradicts fixed input')
+            evidence[field].append(result)
+    return dict(supplied=supplied, destination=destination, missing=missing,
+                lookups={k: v or ('unknown' if missing else 'no_lookup') for k, v in evidence.items()})
+
+
+def lookup_projection(trace):
+    """Derive findings from the supplied mapping and logs, never from labels."""
+    if not isinstance(trace, dict) or trace.get('fictional') is not True or trace.get('live') is not False:
+        raise ValueError('expected a fictional offline trace')
+    rows = {}
+    if trace.get('format') == 'agent-link/lookup-coverage/1':
+        import re
+        controls = trace.get('controls')
+        if (trace.get('phases') != list(LOOKUP_PHASES) or not isinstance(controls, dict)
+                or not 1 <= len(controls) <= 128):
+            raise ValueError('invalid coverage')
+        for name, c in controls.items():
+            if (not isinstance(name, str) or not re.fullmatch('[a-zA-Z0-9_-]{1,64}', name)
+                    or not isinstance(c, dict)):
+                raise ValueError('invalid control')
+            rows[name] = lookup_row(c.get('supplied'), c.get('logs'), c.get('destination'))
+    elif trace.get('format') == 'agent-link/lookup-observation/1':
+        records = trace.get('records')
+        if not isinstance(records, list) or not 1 <= len(records) <= 128:
+            raise ValueError('invalid records')
+        for i, c in enumerate(records):
+            obs = c.get('observations') if isinstance(c, dict) else None
+            if not isinstance(obs, dict) or set(obs) != {'ordinary_code', 'read_and_discard', 'unobserved'}:
+                raise ValueError('invalid observation')
+            for kind, entry in obs.items():
+                if not isinstance(entry, dict) or 'lookups' not in entry:
+                    raise ValueError('missing lookup log')
+                raw = entry['lookups']
+                if (raw is None) != (kind == 'unobserved'):
+                    raise ValueError('inconsistent coverage')
+                # Flat traces cover the entire mapping call. Do not infer event phases.
+                row = lookup_row(c.get('supplied'), {} if raw is None else
+                                 {'before_route': [], 'route': raw}, entry.get('destination'))
+                row['missing'] = ['whole_call'] if raw is None else []
+                rows[str(i + 1) + '/' + kind] = row
+    else:
+        raise ValueError('unsupported lookup format')
+    return rows
+
+
+def render_lookups(trace):
+    import hashlib
+    rows = lookup_projection(trace)
+    digest = hashlib.sha256(json.dumps(trace, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    lines = ['## Synthetic mapping lookups', '', 'Input SHA-256 (sorted compact JSON): ' + digest,
+             'Supplied fields, observed requests and destination are separate. Hit = value returned. '
+             'Absent = requested but missing. Repeated results count repeated requests.',
+             'no_lookup requires intact coverage of this mapping call. Missing coverage leaves unseen reads unknown.',
+             'Influence, permission and model attention are not established. Score unchanged.', '',
+             '| Control | Supplied | Missing coverage | Priority | Wing | Zone | Destination |',
+             '|---|---|---|---|---|---|---|']
+    for key, row in rows.items():
+        cells = [key, ', '.join(row['supplied']) or 'none', ', '.join(row['missing']) or 'none']
+        for name in LOOKUP_FIELDS:
+            value = row['lookups'][name]
+            cells.append(', '.join(value) if isinstance(value, list) else value)
+        lines.append('| ' + ' | '.join(cells + [row['destination']]) + ' |')
+    return '\n'.join(lines) + '\n'
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('report', type=Path)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--access-trace', type=Path, help='separate Agent Link offline counter JSON')
+    p.add_argument('--lookup-trace', type=Path, help='Agent Link offline mapping observations or coverage JSON')
     a = p.parse_args()
+    if a.lookup_trace and a.output.resolve() in (a.report.resolve(), a.lookup_trace.resolve()):
+        p.error('choose a separate output file')
     result = render(json.loads(a.report.read_text(encoding='utf-8-sig')))
     if a.access_trace:
         from schemas import read_json
         if a.output.resolve() in (a.access_trace.resolve(), a.report.resolve()):
             p.error('choose a separate output file')
         result += '\n' + render_access(read_json(a.access_trace))
+    if a.lookup_trace:
+        from schemas import read_json
+        result += '\n' + render_lookups(read_json(a.lookup_trace))
     a.output.write_text(result, encoding='utf-8')
 
 

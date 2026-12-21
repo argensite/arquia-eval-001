@@ -2,15 +2,13 @@
 
 Para empezar una corrida nueva, usá la [descarga vigente / current download](https://arquia.live/ARQUIA/eval-001/descargar.php). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
 
-## Descarga vigente · Current download
+## ARQUÍA-EVAL-001 v0.2.7
 
-**ARQUÍA-EVAL-001 v0.2.6 · revisión / revision `51f63ba171a6`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/51f63ba171a6cdf03a96c89984b23e60cff7feee.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/51f63ba171a6cdf03a96c89984b23e60cff7feee/CHECKSUMS.sha256)
+Verificá el paquete con `python3 verify_package.py`. El índice incluido conserva la revisión anterior. Anotá el commit completo de la descarga en cada informe.
 
-Descomprimí el ZIP y ejecutá `python3 verify_package.py` para comprobar sus archivos. Los cambios de esta edición están en `RELEASE_NOTES.md`.
+Run `python3 verify_package.py` to verify the package. The bundled index records the preceding revision. Include the full download commit in each report.
 
-Extract the ZIP and run `python3 verify_package.py` to check the files. See `RELEASE_NOTES.md` for the changes in this edition. Python 3.10+.
-
-Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git. Citá la guía por separado. Record the full ZIP or checkout commit with your results. Cite the guide separately.
+Base de comparación / Comparison baseline `0.2.6` · [ZIP anterior / Previous ZIP](https://github.com/argensite/arquia-eval-001/archive/51f63ba171a6cdf03a96c89984b23e60cff7feee.zip) · [Manifiesto anterior / Previous manifest](https://github.com/argensite/arquia-eval-001/blob/51f63ba171a6cdf03a96c89984b23e60cff7feee/CHECKSUMS.sha256)
 
 ## Ejemplo / Example
 

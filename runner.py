@@ -9,7 +9,7 @@ from pathlib import Path
 import platform
 import sys
 
-VERSION = "0.2.6"
+VERSION = "0.2.7"
 ROOT = Path(__file__).resolve().parent
 MUTANTS = {
     "receipt-renewal": "ReceiptRenewal", "blind-recovery": "BlindRecovery",
@@ -64,7 +64,7 @@ def evaluate(cls, cases):
             got, mismatches = None, {}
             error = type(exc).__name__ + ": " + str(exc)
         results.append(dict(id=case["id"], passed=not (mismatches or violations or error),
-            mismatches=mismatches, violations=violations, error=error, actual=got, trace=trace))
+            expected=copy.deepcopy(case["expect"]), mismatches=mismatches, violations=violations, error=error, actual=got, trace=trace))
     return results
 
 
