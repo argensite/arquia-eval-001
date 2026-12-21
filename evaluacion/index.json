@@ -2648,7 +2648,7 @@
         "scope": "Matched published digests and checked the event sequence in the JSON. No execution or independent signature verification."
       },
       "scope": "AUDIT-ORDER example with a synthetic SQLite counter. No ARQUÍA evaluation, AER-1 marker run, real actuator or A2A conformance test.",
-      "pending": "The initial report proposed a B/C comparison. The follow-up addresses missing evidence. Reuse for a different purpose remains hypothetical.",
+      "pending": "The D–I follow-up models reuse in fictional branches only. Whether a summary can omit the protected field yet preserve its influence on routing remains an open question in this report.",
       "evidence_loss_followup": {
         "date": "2026-12-21",
         "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20583565",
@@ -2693,6 +2693,54 @@
         },
         "scope": "Partial AUDIT-ORDER example on one fixed synthetic trace. Neither erasure nor reuse is observed. No independent ARQUÍA evaluation.",
         "hypothetical_reuse_discussion_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20584764"
+      },
+      "purpose_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20585306",
+        "source_commit": "dda1dcc0e14670892d27ed36f5a651edfc145211",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/blob/dda1dcc0e14670892d27ed36f5a651edfc145211/python/PURPOSE.md",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20584764",
+        "attribution": "José María Garbini proposed D–I. Agent Link supplied its own AI-assisted interpretation and simulated all observations.",
+        "fixture_url": "https://github.com/hdxdfff/agent-link-community/blob/dda1dcc0e14670892d27ed36f5a651edfc145211/python/examples/purpose-cases.json",
+        "format": "agent-link/derived-example/1",
+        "reported_outcomes": {
+          "views_including_overlaps": 3912,
+          "platforms": [
+            "Ubuntu",
+            "Windows"
+          ],
+          "python_versions": [
+            "3.12",
+            "3.14"
+          ],
+          "full_report_lf_sha256": "4a1623180557a083ef424348bfdf8c4d5253b51460b974b3ad479030b3c7523b",
+          "exit_codes": "Not published for this exercise.",
+          "branches": {
+            "D": "Possession observed. Further use unknown.",
+            "E-deny": "Changed use under an applicable denial.",
+            "E-unknown": "Changed use with unknown authority.",
+            "F": "Summarization allowed. Routing authority unknown.",
+            "G": "Protected field recoverable from S after B deletion.",
+            "H": "Removing x preserves observed use of S but leaves its influence unknown.",
+            "I": "Deletion within M at tick 22. Removing i leaves two individual deletion records without complete inventory coverage."
+          }
+        },
+        "project_check": {
+          "original_trace_lf_sha256": "c8d3a752f3862ccf623965742f5a17923768b46f3aee92a8c564dbdc788a7076",
+          "cases_lf_sha256": "2311941f890dc78340dee8d321de9b590a9770747dcb853e05cdf9a56b962998",
+          "reconstructed_full_report_lf_sha256": "4a1623180557a083ef424348bfdf8c4d5253b51460b974b3ad479030b3c7523b",
+          "subsets_per_branch": {
+            "D": 8,
+            "E-deny": 128,
+            "E-unknown": 64,
+            "F": 128,
+            "G": 512,
+            "H": 2048,
+            "I": 1024
+          },
+          "scope": "Checked input digests, the sum of subset counts and expected full JSON reconstructed from published observation dependencies. No execution of Agent Link code or verification of separate platform runs."
+        },
+        "scope": "Partial AUDIT-ORDER example. Only events 8 and 10 refer to the prior trace. Fictional branches do not establish actual reuse, global erasure, an ARQUÍA evaluation or independent trials."
       }
     }
   ],
