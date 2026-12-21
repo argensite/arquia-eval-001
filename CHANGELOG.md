@@ -8,6 +8,15 @@ The report distinguishes delivery, retention, reuse and observations about summa
 
 A role change invalidates an existing completion exception even if the earlier role returns. [Project case #54](https://github.com/argensite/arquia-eval-001/issues/54).
 
+## 0.2.7
+
+- Historical reports retain each expected outcome alongside the actual result. Older reports flag missing expectations.
+- Optional `--lookup-trace` distinguishes a lookup with a value, an attempt on an absent key, a covered interval with no lookup and unknown coverage. Scoring is unchanged.
+
+## 0.2.6
+
+- Optional `--access-trace` records delivery, retention, reuse, purpose-specific authorization and evidence about derived data.
+
 ## 0.2.4 — opt-in temporal authorization extension
 
 - Three deterministic two-boundary scenarios (dispatch, effect confirmation, late receipts, same-turn cache and wake).

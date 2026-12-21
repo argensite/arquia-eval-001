@@ -6,7 +6,7 @@
   "snapshot_url": "https://github.com/argensite/arquia-eval-001/tree/open-evaluation-2026-11-26/evaluacion",
   "current": {
     "seed": "seed-1.0.1",
-    "evaluator": "eval-51f63ba171a6"
+    "evaluator": "eval-cae90d8f5672"
   },
   "archive": {
     "url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-open-evaluation-kit.zip",
@@ -24,6 +24,17 @@
     "url": "https://github.com/argensite/arquia-eval-001/issues/new?template=evaluation-report.yml"
   },
   "materials": [
+    {
+      "id": "eval-cae90d8f5672",
+      "kind": "git_snapshot",
+      "version": "0.2.7",
+      "commit": "cae90d8f5672d5314ad15e4dab1075f7e3b8504a",
+      "url": "https://github.com/argensite/arquia-eval-001/tree/cae90d8f5672d5314ad15e4dab1075f7e3b8504a",
+      "archive_url": "https://github.com/argensite/arquia-eval-001/archive/cae90d8f5672d5314ad15e4dab1075f7e3b8504a.zip",
+      "manifest_url": "https://github.com/argensite/arquia-eval-001/blob/cae90d8f5672d5314ad15e4dab1075f7e3b8504a/CHECKSUMS.sha256",
+      "manifest_sha256": "86987c19236930f9efacbc1c3a52113ebe74081ada2054e05600b67c92d49a99",
+      "compared_with": "eval-51f63ba171a6"
+    },
     {
       "id": "eval-51f63ba171a6",
       "kind": "git_snapshot",
@@ -2903,7 +2914,14 @@
           "probe_lf_sha256": "38d4d2a0a5baedb86f6cb5c3e7f73c8c82910a0678c5e0a0a483c5d69b7627c9",
           "tests_lf_sha256": "0cdaddb5e11bf80ae9d1d7711b206a65137f420783ab21b545cb30787edae63d",
           "records_checked": 6,
-          "scope": "Checked the two published outputs, input fields, segment coverage, visible events, lookup classifications and destinations without executing third-party code."
+          "scope": "Checked the two published outputs, input fields, segment coverage, visible events, lookup classifications and destinations without executing third-party code.",
+          "evaluator_commit": "cae90d8f5672d5314ad15e4dab1075f7e3b8504a",
+          "baseline_commit": "51f63ba171a6cdf03a96c89984b23e60cff7feee",
+          "lookups_sha256": "4d812888f9c792e91fff0a11651c5e20e1b11e3bcdc76c498126e1b1f690a7de",
+          "lookup_rows_checked": 108,
+          "whole_segment_views": 12,
+          "fields_checked": 36,
+          "spurious_no_lookup": 0
         },
         "finding": "All six destinations were north. Ordinary full coverage and a late start both showed only a priority hit. The former ruled out a wing lookup through this mapping during the decision. The latter left it unknown. An early stop preserved a wing hit and a recorded miss witnessed an attempt.",
         "scope": "Partial AUDIT-ORDER observation only. The whole-segment removal control assumes intact retained segments. No detection of silent loss within a segment, live authority, model behavior or full framework evaluation."

@@ -4,7 +4,7 @@ Para empezar una corrida nueva, usá la [descarga vigente / current download](ht
 
 ## Descarga vigente · Current download
 
-**ARQUÍA-EVAL-001 v0.2.6 · revisión / revision `51f63ba171a6`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/51f63ba171a6cdf03a96c89984b23e60cff7feee.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/51f63ba171a6cdf03a96c89984b23e60cff7feee/CHECKSUMS.sha256)
+**ARQUÍA-EVAL-001 v0.2.7 · revisión / revision `cae90d8f5672`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/cae90d8f5672d5314ad15e4dab1075f7e3b8504a.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/cae90d8f5672d5314ad15e4dab1075f7e3b8504a/CHECKSUMS.sha256)
 
 Descomprimí el ZIP y ejecutá `python3 verify_package.py` para comprobar sus archivos. Los cambios de esta edición están en `RELEASE_NOTES.md`.
 
