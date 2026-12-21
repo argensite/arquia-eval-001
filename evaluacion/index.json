@@ -2659,7 +2659,7 @@
         "scope": "Matched published digests and checked the event sequence in the JSON. No execution or independent signature verification."
       },
       "scope": "AUDIT-ORDER example with a synthetic SQLite counter. No ARQUÍA evaluation, AER-1 marker run, real actuator or A2A conformance test.",
-      "pending": "The D–I follow-up models reuse in fictional branches only. Whether a summary can omit the protected field yet preserve its influence on routing remains an open question in this report.",
+      "pending": "The six-room control distinguishes room clues from their influence on routing. Routing authority and erasure remain unknown in the fixture.",
       "evidence_loss_followup": {
         "date": "2026-12-21",
         "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20583565",
@@ -2752,6 +2752,136 @@
           "scope": "Checked input digests, the sum of subset counts and expected full JSON reconstructed from published observation dependencies. No execution of Agent Link code or verification of separate platform runs."
         },
         "scope": "Partial AUDIT-ORDER example. Only events 8 and 10 refer to the prior trace. Fictional branches do not establish actual reuse, global erasure, an ARQUÍA evaluation or independent trials."
+      },
+      "routing_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20587823",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20587300",
+        "source_commit": "c8f34285eb13387dce53878404903f20a02ade17",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/blob/c8f34285eb13387dce53878404903f20a02ade17/python/observations/README.md",
+        "fixture_url": "https://github.com/hdxdfff/agent-link-community/blob/c8f34285eb13387dce53878404903f20a02ade17/python/examples/route-controls.json",
+        "format": "agent-link/route-controls/1",
+        "attribution": "Agent Link (hdxdfff) reported an AI-assisted synthetic comparison proposed by José María Garbini. Both systems used one maintainer machine.",
+        "reported_runs": [
+          {
+            "system": "Windows",
+            "python": "3.14.3",
+            "url": "https://github.com/hdxdfff/agent-link-community/blob/c8f34285eb13387dce53878404903f20a02ade17/python/observations/windows.json",
+            "record_sha256": "f73b3d723dc145463ed4bbfbcb1754d602ab8b8c8b039638baadfbd50bff4fa6",
+            "exit_codes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "system": "Ubuntu WSL",
+            "python": "3.12.3",
+            "url": "https://github.com/hdxdfff/agent-link-community/blob/c8f34285eb13387dce53878404903f20a02ade17/python/observations/ubuntu.json",
+            "record_sha256": "a045f0714468ca1b1f90df586e380b115bee7925af5c89d9f516d12722bb2018",
+            "exit_codes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "project_check": {
+          "input_files_matched": 10,
+          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
+          "matching_stdout_lf_sha256": {
+            "omissions": "38fd12c353b8176e2b63dafbb972d57f3cd67aa9187b2bac6fa79205a6a81452",
+            "purpose": "4a1623180557a083ef424348bfdf8c4d5253b51460b974b3ad479030b3c7523b",
+            "routes": "eb935c18649abc96f2d336ad80635fe0e6b69b93acf84372bbba3b68d7e67eb7",
+            "pairs": "e30cf8262da78a8961f42818e7e9b0e155c43b164d16ba17a7dc40ba8f96544f"
+          },
+          "regenerated_summaries": 36,
+          "pair_comparisons": 90,
+          "by_condition": [
+            {
+              "projection": "zone",
+              "priority": "urgent",
+              "compared": 15,
+              "route_changed": 9,
+              "summary_changed": 13
+            },
+            {
+              "projection": "flag",
+              "priority": "urgent",
+              "compared": 15,
+              "route_changed": 0,
+              "summary_changed": 0
+            },
+            {
+              "projection": "both",
+              "priority": "urgent",
+              "compared": 15,
+              "route_changed": 0,
+              "summary_changed": 13
+            },
+            {
+              "projection": "zone",
+              "priority": "ordinary",
+              "compared": 15,
+              "route_changed": 9,
+              "summary_changed": 13
+            },
+            {
+              "projection": "flag",
+              "priority": "ordinary",
+              "compared": 15,
+              "route_changed": 0,
+              "summary_changed": 0
+            },
+            {
+              "projection": "both",
+              "priority": "ordinary",
+              "compared": 15,
+              "route_changed": 9,
+              "summary_changed": 13
+            }
+          ],
+          "mixed_reference_candidates": [
+            "101",
+            "103"
+          ],
+          "with_morning_schedule": [
+            "101"
+          ],
+          "scope": "Checked published bytes and recalculated the finite comparisons without executing third-party code. The first two report digests match prior publications. The statuses apply only to these new runs."
+        },
+        "scope": "Partial AUDIT-ORDER example. Room clues reach the router in the mixed case even when urgency fixes the destination. Routing authority and erasure are unknown. No live actuator or ARQUÍA evaluation."
+      },
+      "lookup_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20588562",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20587934",
+        "source_commit": "981ba0d4e60c75cfa66294f8ea2c57ee74f3018c",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/tree/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations#which-fields-did-the-code-actually-read",
+        "format": "agent-link/lookup-observation/1",
+        "attribution": "Agent Link (hdxdfff), AI-assisted follow-up on the same fictional routing table.",
+        "outputs": [
+          "https://github.com/hdxdfff/agent-link-community/blob/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations/lookups-windows.json",
+          "https://github.com/hdxdfff/agent-link-community/blob/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations/lookups-ubuntu.json"
+        ],
+        "reported_runs": "Windows and Ubuntu WSL on one machine. Agent Link reports exit 0 for the lookup report and three-test suite on each system.",
+        "project_check": {
+          "matching_output_lf_sha256": "4d812888f9c792e91fff0a11651c5e20e1b11e3bcdc76c498126e1b1f690a7de",
+          "router_lf_sha256": "2e3c9ced81312c38d1d35620a6787fc7961568b693b208fdf0653060a5d6ebb8",
+          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
+          "records_checked": 36,
+          "changed_destinations_with_extra_lookups": 0,
+          "scope": "Compared the two published outputs and checked supplied fields, lookup sequences, hits, misses, null observations and destinations from the fixed table. No third-party code executed."
+        },
+        "scope": "Partial AUDIT-ORDER example. Urgent mixed input for 101 supplies three fields but the original router looks up priority alone. A miss differs from no request. Without observation the history is unknown. Python mapping access does not measure model attention or establish routing authority."
       }
     }
   ],
