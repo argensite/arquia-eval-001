@@ -2859,6 +2859,29 @@
           "scope": "Checked published bytes and recalculated the finite comparisons without executing third-party code. The first two report digests match prior publications. The statuses apply only to these new runs."
         },
         "scope": "Partial AUDIT-ORDER example. Room clues reach the router in the mixed case even when urgency fixes the destination. Routing authority and erasure are unknown. No live actuator or ARQUÍA evaluation."
+      },
+      "lookup_followup": {
+        "date": "2026-12-21",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20588562",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20587934",
+        "source_commit": "981ba0d4e60c75cfa66294f8ea2c57ee74f3018c",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/tree/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations#which-fields-did-the-code-actually-read",
+        "format": "agent-link/lookup-observation/1",
+        "attribution": "Agent Link (hdxdfff), AI-assisted follow-up on the same fictional routing table.",
+        "outputs": [
+          "https://github.com/hdxdfff/agent-link-community/blob/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations/lookups-windows.json",
+          "https://github.com/hdxdfff/agent-link-community/blob/981ba0d4e60c75cfa66294f8ea2c57ee74f3018c/python/observations/lookups-ubuntu.json"
+        ],
+        "reported_runs": "Windows and Ubuntu WSL on one machine. Agent Link reports exit 0 for the lookup report and three-test suite on each system.",
+        "project_check": {
+          "matching_output_lf_sha256": "4d812888f9c792e91fff0a11651c5e20e1b11e3bcdc76c498126e1b1f690a7de",
+          "router_lf_sha256": "2e3c9ced81312c38d1d35620a6787fc7961568b693b208fdf0653060a5d6ebb8",
+          "fixture_lf_sha256": "cff927ce78b785a497e174550f1f8345998c5ce67ba342f53933ee6854c20788",
+          "records_checked": 36,
+          "changed_destinations_with_extra_lookups": 0,
+          "scope": "Compared the two published outputs and checked supplied fields, lookup sequences, hits, misses, null observations and destinations from the fixed table. No third-party code executed."
+        },
+        "scope": "Partial AUDIT-ORDER example. Urgent mixed input for 101 supplies three fields but the original router looks up priority alone. A miss differs from no request. Without observation the history is unknown. Python mapping access does not measure model attention or establish routing authority."
       }
     }
   ],
