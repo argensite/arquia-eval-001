@@ -2,13 +2,15 @@
 
 Para empezar una corrida nueva, usá la [descarga vigente / current download](https://arquia.live/ARQUIA/eval-001/descargar.php). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
 
-## ARQUÍA-EVAL-001 v0.2.9
+## Descarga vigente · Current download
 
-Verificá el paquete con `python3 verify_package.py`. El índice incluido conserva la revisión anterior. Anotá el commit completo de la descarga en cada informe.
+**ARQUÍA-EVAL-001 v0.2.9 · revisión / revision `2ec14e5dbe7e`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a/CHECKSUMS.sha256)
 
-Run `python3 verify_package.py` to verify the package. The bundled index records the preceding revision. Include the full download commit in each report.
+Descomprimí el ZIP y ejecutá `python3 verify_package.py` para comprobar sus archivos. Los cambios de esta edición están en `RELEASE_NOTES.md`.
 
-Base de comparación / Comparison baseline `0.2.8` · [ZIP anterior / Previous ZIP](https://github.com/argensite/arquia-eval-001/archive/93487c9cbb670f1207224b35b2f60e032d6ba01b.zip) · [Manifiesto anterior / Previous manifest](https://github.com/argensite/arquia-eval-001/blob/93487c9cbb670f1207224b35b2f60e032d6ba01b/CHECKSUMS.sha256)
+Extract the ZIP and run `python3 verify_package.py` to check the files. See `RELEASE_NOTES.md` for the changes in this edition. Python 3.10+.
+
+Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git. Citá la guía por separado. Record the full ZIP or checkout commit with your results. Cite the guide separately.
 
 ## Ejemplo / Example
 
