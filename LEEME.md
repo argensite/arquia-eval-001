@@ -1,7 +1,7 @@
 # ARQUÍA-EVAL-001
 
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.8 · Descargar ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.9 · Descargar ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
 
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 

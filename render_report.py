@@ -400,6 +400,52 @@ def compare_recorders(trace):
     return rows
 
 
+def _source_evidence(trace):
+    """Render only validated observations. Keep tallies distinct from positions."""
+    from collections import Counter
+
+    def inventory(pairs):
+        counts = Counter(map(tuple, pairs))
+        return ', '.join(f'{k} {s} x{n}' for (k, s), n in sorted(counts.items())) or 'empty'
+
+    def positions(events):
+        return ', '.join(f'{i} {k} {s}' for i, k, s in sorted(events)) or 'empty'
+
+    def line(cells):
+        return '| ' + ' | '.join(cells) + ' |'
+
+    # Reuse the pair rule with just one stream, so a missing peer never hides
+    # the available comparison. The original pair verdict stays separate.
+    checks = {side: compare_recorders(dict(trace, left=trace[side], right=trace[side]))
+              for side in ('left', 'right')}
+    lines = ['', '### Evidence by source', '',
+             'The last three columns compare one recorder at a time with the supplied reference.',
+             'A tally preserves repetitions, not order. Positions are local to each segment.',
+             'Missing means not supplied. Empty means supplied with no entries.',
+             'A conflict alone cannot identify which source is wrong. Independence is unverified.', '',
+             '| Segment | Source | Entries | Field outcomes | Original positions | Count vs ref | Fields vs ref | Order vs ref |',
+             '|---|---|---|---|---|---|---|---|']
+    for phase in LOOKUP_PHASES:
+        for side in ('left', 'right'):
+            events = trace[side].get(phase)
+            facts = (['missing'] * 3 if events is None else
+                     [str(len(events)), inventory(e[1:] for e in events), positions(events)])
+            row = checks[side][phase]
+            lines.append(line([phase, side] + facts + [row[k] for k in ('count', 'fields', 'order')]))
+        ref = trace.get('reference', {}).get(phase)
+        facts = ['missing'] * 3
+        if ref is not None:
+            facts[0] = str(ref['count'])
+            if 'tally' in ref:
+                facts[1] = 'tally: ' + inventory(ref['tally'])
+            elif 'order' in ref:
+                facts[1] = 'from order: ' + inventory(ref['order'])
+            if 'order' in ref:
+                facts[2] = positions((i, *e) for i, e in enumerate(ref['order'], 1))
+        lines.append(line([phase, 'reference'] + facts + ['-'] * 3))
+    return lines
+
+
 def render_recorders(trace):
     import hashlib
     rows = compare_recorders(trace)
@@ -416,6 +462,7 @@ def render_recorders(trace):
         gaps = ', '.join(map(str, row['disputed']))
         cells = [phase, hits or '-', gaps or '-'] + [row[k] for k in ('status', 'remainder', 'count', 'fields', 'order')]
         lines.append('| ' + ' | '.join(cells) + ' |')
+    lines.extend(_source_evidence(trace))
     return '\n'.join(lines) + '\n'
 
 

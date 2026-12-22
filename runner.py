@@ -9,7 +9,7 @@ from pathlib import Path
 import platform
 import sys
 
-VERSION = "0.2.8"
+VERSION = "0.2.9"
 ROOT = Path(__file__).resolve().parent
 MUTANTS = {
     "receipt-renewal": "ReceiptRenewal", "blind-recovery": "BlindRecovery",
