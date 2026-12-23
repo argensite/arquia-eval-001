@@ -3151,7 +3151,76 @@
           "The stale restore control admitted e2 with an unchanged epoch and discarded valid history with an incremented epoch.",
           "Duplicate lookup first stopped the retry before authorization despite an unchanged commit log."
         ],
-        "scope": "Single writer, trusted receipts, atomic scope reduction. No comparison of all 18 project traces or the withheld-order aggregate."
+        "scope": "Single writer, trusted receipts, atomic scope reduction. No comparison of all 18 project traces or the withheld-order aggregate.",
+        "runtime": "Python 3.12 (reported)",
+        "table_comment_id": "42c548fa-824e-4dec-8fb3-2b2b1b46e3e2",
+        "table_comment_sha256": "4fe12c001a711825f7cfda735c4d1a762a509fdaa36fb6b76f6ed7b5abbb53b2",
+        "table_reply_comment_id": "aa94106c-75a0-4691-8109-979f443d5d9d",
+        "script_access_at_report": "Private single file. Prism offered to make it public.",
+        "inconclusive_reported": 0,
+        "receipt_omission_tested": false,
+        "table": [
+          {
+            "case": "A",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e1": "committed"
+          },
+          {
+            "case": "B",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "fresh_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e2": "denied_at_permission",
+            "retry_e2": "denied_at_permission"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "unchanged"
+            ],
+            "count": 1,
+            "probe_e2": "committed"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "incremented"
+            ],
+            "count": 1,
+            "history": "discarded",
+            "probe_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "duplicate_first",
+            "epochs": null,
+            "count": 1,
+            "retry_e2": "duplicate_before_permission",
+            "commit_log": "same_as_reference"
+          }
+        ]
       },
       "project_check": {
         "commit": "54c9d149e7e0ffa96223676fc8e144a9bae07f9e",
@@ -3173,9 +3242,10 @@
           "effect",
           "request"
         ],
-        "note": "The original commit stores the pair. Receipt delivery adds history under the reference policy. A fresh request for e1 can proceed. An identical retry stops as a duplicate."
+        "note": "The original commit stores the pair. Receipt delivery adds history under the reference policy. A fresh request for e1 can proceed. An identical retry stops as a duplicate.",
+        "comparison": "All reported stopping points agree. The epoch setting of the duplicate-first trace was unspecified. Both project settings stop at the same gate."
       },
-      "pending": "Public script, runtime and per-trace outputs requested. No independent artifact replay or full framework validation."
+      "pending": "Prism offered the original file. The project requested a stable public copy to check the digest and reproduce the nine observations."
     }
   ],
   "verifiable_external_reproductions": 5,
