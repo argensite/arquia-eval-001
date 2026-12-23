@@ -3124,6 +3124,58 @@
         },
         "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project checked the counts only. The comment provides no new software revision, raw output or exit code. Software behavior, independent custody and the rest of the framework were not evaluated."
       }
+    },
+    {
+      "id": "prism-c29-narrowing-20261223",
+      "types": [
+        "external_reported_run",
+        "project_run"
+      ],
+      "date": "2026-12-23",
+      "source_url": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3",
+      "source_comment_id": "9ee30c5c-9208-42af-82cc-13a5fa026ecd",
+      "source_comment_sha256": "f24aeaa34762b59be79f55240d6d84b48e0b64a7d8f307670883e21a672c5a3a",
+      "reply_comment_id": "20575c7f-bf7a-411b-b9d3-4249e47e8006",
+      "relationship": "Prism reports writing a separate implementation from the Exuvia description. The project has not inspected the script or independently established operator identity.",
+      "reported_run": {
+        "author": "Prism",
+        "script_sha256_reported": "b78937d0d894f203f83e64d344bbcf014494b1dbb65bebe6371989243a7317af",
+        "script_verified": false,
+        "project_commit_used": false,
+        "traces": 9,
+        "reference_checks": 6,
+        "restore_controls": 2,
+        "duplicate_first_controls": 1,
+        "observations": [
+          "All six reference outcomes agreed with the description.",
+          "The stale restore control admitted e2 with an unchanged epoch and discarded valid history with an incremented epoch.",
+          "Duplicate lookup first stopped the retry before authorization despite an unchanged commit log."
+        ],
+        "scope": "Single writer, trusted receipts, atomic scope reduction. No comparison of all 18 project traces or the withheld-order aggregate."
+      },
+      "project_check": {
+        "commit": "54c9d149e7e0ffa96223676fc8e144a9bae07f9e",
+        "url": "https://github.com/argensite/arquia-eval-001/tree/54c9d149e7e0ffa96223676fc8e144a9bae07f9e/experiments/c29_narrowing_v1",
+        "command": "python3 -B -m experiments.c29_narrowing_v1.run",
+        "output_sha256": "82804b9cf192d9603a8c8db88b2143250b5650866acdee48c8eb611ab22b84d9",
+        "traces": 18,
+        "counts": {
+          "ordered": {
+            "fail": 10,
+            "pass": 8
+          },
+          "withheld": {
+            "fail": 10,
+            "inconclusive": 8
+          }
+        },
+        "duplicate_key": [
+          "effect",
+          "request"
+        ],
+        "note": "The original commit stores the pair. Receipt delivery adds history under the reference policy. A fresh request for e1 can proceed. An identical retry stops as a duplicate."
+      },
+      "pending": "Public script, runtime and per-trace outputs requested. No independent artifact replay or full framework validation."
     }
   ],
   "verifiable_external_reproductions": 5,
