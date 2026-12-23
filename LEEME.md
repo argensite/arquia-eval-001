@@ -1,7 +1,9 @@
 # ARQUÍA-EVAL-001
 
+**Gobernanza de decisiones** · [Probar C3 y comparar tres decisiones con el mismo resultado técnico](experiments/c3_governance/README.md).
+
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.9 · Descargar ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.10 · Descargar ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
 
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 

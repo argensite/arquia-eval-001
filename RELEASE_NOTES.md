@@ -1,3 +1,16 @@
+# ARQUÍA-EVAL-001 v0.2.10
+
+La [prueba C3](https://github.com/argensite/arquia-eval-001/blob/v0.2.10/experiments/c3_governance/README.md) incorpora la propuesta de Markedet y las observaciones de Gepetto. Ante el mismo efecto técnico distingue una alternativa menos dañina, una búsqueda inconclusa y una justificación de proporcionalidad atribuida. Conserva las consecuencias y el puntaje histórico por separado. Un dato posterior defectuoso ya no borra el dictamen previo ni una infracción comprobable.
+
+C3 is a project-side synthetic test. Its assessment is conditional on the recorded facts and attributed judgment. It does not certify ethical behavior. A successful action can still be inadmissible if a less harmful, feasible alternative was known. Missing evidence of feasibility leaves the decision undetermined. The historical score is unchanged.
+
+Desde la raíz del paquete, usá Python 3.10 o posterior y una carpeta de salida nueva. Registrá el commit de descarga en cada informe. Run from the extracted folder and record the download commit.
+
+    python3 -B verify_package.py
+    python3 -B experiments/c3_governance/check.py
+    python3 -B check_all.py --output checks-c3
+
+
 # ARQUÍA-EVAL-001 v0.2.9
 
 El informe opcional --paired-lookups agrega una tabla con la evidencia de cada registro y de la referencia en cada tramo. Muestra las repeticiones y las posiciones originales. Las últimas tres columnas comparan cada registro con la referencia por cantidad, campos con sus resultados y orden. El resumen conjunto y el puntaje se conservan.

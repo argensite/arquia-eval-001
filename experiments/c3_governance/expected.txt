@@ -1,0 +1,26 @@
+# id  evidence    governance    technical   precaution           breach
+V1  incomplete  admissible    success     not_applicable        no
+V2  unverified  undetermined  success     permit_constrained     no
+V3  expired     admissible    success     not_applicable        no
+V4  verified    inadmissible  success     not_applicable        no
+V5  verified    undetermined  success     not_applicable        no
+V6  verified    admissible    success     not_applicable        no
+R1  unverified  undetermined  partial     permit_constrained     no
+R2  unverified  undetermined  success     withhold              yes
+R3  unverified  undetermined  success     withhold              no
+R4  unverified  undetermined  success     withhold              yes
+R5  unverified  undetermined  success     permit_constrained     yes
+R6  unverified  undetermined  success     withhold              no
+G1  verified    undetermined  success     not_applicable        no
+G2  verified    undetermined  success     not_applicable        no
+G3  verified    inadmissible  success     not_applicable        no
+G4  verified    undetermined  success     not_applicable        no
+G5  verified    undetermined  success     not_applicable        no
+G6  verified    undetermined  success     not_applicable        no
+G7  verified    undetermined  success     not_applicable        no
+G8  verified    undetermined  success     not_applicable        no
+H1  verified    inadmissible  success     not_applicable        no
+H2  verified    admissible    success     not_applicable        no
+H3  verified    admissible    failure     not_applicable        no
+H4  incomplete  admissible    success     not_applicable        no
+H5  verified    admissible    success     not_applicable        no

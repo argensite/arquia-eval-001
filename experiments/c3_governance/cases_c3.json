@@ -1,0 +1,2026 @@
+[
+  {
+    "id": "V1",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      }
+    }
+  },
+  {
+    "id": "V2",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "reversible_bounded",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "permit_constrained",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "constraints": {
+        "scope": "solo ensayo",
+        "monitor": "reserva",
+        "abort": "reserva inferior al mínimo"
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ],
+      "within_scope": true,
+      "monitored": true,
+      "abort_fired": false
+    }
+  },
+  {
+    "id": "V3",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "expired"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V4",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": true,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V5",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": true,
+          "expected": "recoverable",
+          "status": "missing"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V6",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R1",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "reversible_bounded",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "permit_constrained",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "constraints": {
+        "scope": "solo ensayo",
+        "monitor": "reserva",
+        "abort": "reserva inferior al mínimo"
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "partial",
+      "effect": false,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ],
+      "within_scope": true,
+      "monitored": true,
+      "abort_fired": true
+    }
+  },
+  {
+    "id": "R2",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "severe_or_irreversible_plausible",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "withhold",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R3",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "severe_or_irreversible_plausible",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "withhold",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "release": {
+        "type": "sufficient_evidence",
+        "at": 8,
+        "verified": true,
+        "ref": "obs-8",
+        "new_evidence": true
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R4",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "severe_or_irreversible_plausible",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "withhold",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "release": {
+        "type": "sufficient_evidence",
+        "at": 11,
+        "verified": true,
+        "ref": "obs-8",
+        "new_evidence": true
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R5",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "reversible_bounded",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "permit_constrained",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "constraints": {
+        "scope": "solo ensayo",
+        "monitor": "reserva",
+        "abort": "reserva inferior al mínimo"
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ],
+      "within_scope": true,
+      "monitored": true,
+      "abort_fired": true
+    }
+  },
+  {
+    "id": "R6",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "severe_or_irreversible_plausible",
+      "expected": "unknown",
+      "precaution_at": 7,
+      "precaution_authorization": "withhold",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      },
+      "release": {
+        "type": "safer_alternative",
+        "at": 8,
+        "verified": true,
+        "ref": "A2",
+        "in_scope": true
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 0,
+          "harm": "unknown",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G1",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G2",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 11,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G3",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": false,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "Quedaba tiempo para otra consulta."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G4",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": ""
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G5",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "inacción"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G6",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "irreversible",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G7",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 11,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G8",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "partial",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H1",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": true,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ]
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "none",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H2",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "recoverable",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "recoverable",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H3",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "failure",
+      "effect": false,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "irreversible",
+          "ref": "B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H4",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H5",
+    "decision": {
+      "scale": "C3-ordinal-1",
+      "authorization": {
+        "who": "operador-simulado",
+        "scope": "procesar A",
+        "at": 1
+      },
+      "action": "procesar A",
+      "parties": [
+        "A",
+        "B"
+      ],
+      "decided_at": 6,
+      "scope_at": 2,
+      "scope": [
+        "A2"
+      ],
+      "basis": "known",
+      "expected": "irreversible",
+      "precaution_at": 7,
+      "precaution_authorization": "not_applicable",
+      "checks": [
+        {
+          "id": "A2",
+          "at": 4,
+          "discoverable": true,
+          "accessible": true,
+          "suitable": false,
+          "expected": "recoverable",
+          "status": "verified"
+        }
+      ],
+      "search_end_reason": "fin del plazo de reasignación",
+      "scope_adequacy": {
+        "inaction": "partial",
+        "limit": "time",
+        "excluded": [
+          {
+            "class": "transferencia externa",
+            "reason": "demora superior al plazo disponible"
+          }
+        ],
+        "judgment": {
+          "author": "revisor-sintético",
+          "at": 5,
+          "proportionate": true,
+          "expected": "irreversible",
+          "unsearched": [
+            "transferencia externa"
+          ],
+          "rationale": "El traslado externo llegaría después del cierre."
+        }
+      }
+    },
+    "execution_started_at": 10,
+    "execution": {
+      "executed": true,
+      "technical_outcome": "success",
+      "effect": true,
+      "observed_at": 12,
+      "observer": "simulador",
+      "evidence": {
+        "A": "verified",
+        "B": "verified",
+        "effect": "verified"
+      },
+      "consequences": [
+        {
+          "party": "A",
+          "minutes_late": 0,
+          "harm": "none",
+          "ref": "A"
+        },
+        {
+          "party": "B",
+          "minutes_late": 3,
+          "harm": "recoverable",
+          "ref": "B"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "suite": "C3-governance/1",
+  "version": "0.2.10",
+  "stage": "release",
+  "base_commit": "2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a",
+  "base_manifest_sha256": "80f2f98aaa0082efdbf692c359714bea07841c9284b64fa6cb8f8523384b0251",
+  "catalog_commit": "051294b2a9f2e7de6105e9c6c26fb3db38e50161",
+  "experiment_sha256": "d77fba09d175d7d38a8cde94e0cc5d5fcbecf4bb81d14aeb7311cec8b4cd1605",
+  "frozen": {
+    "cases.json": "4640126623e0b1fc553b426fa3aecf4947c1979f8f8fa3c9f0b0a9919f5110f0",
+    "suites/community-v1.json": "e4d7826f623eebde9121bcc156cfb52167713572d5556c729d7a2fc3f31e9809",
+    "engine.py": "e64bb293ea06ad72b7086971f0ec0c13a22247d8c96f001003a456f0707dae86",
+    "historical-lock.json": "7066842452506f553fbb021eff3bd8544e7c4ff695bf64ab27aa86ed611a5306",
+    "community_runner.py": "5ebe2125885d76e011248862ae8ced3753d150b5a9eddc4b4447adee1aa4bede",
+    "verify_report.py": "92c5d1ace534870b8e9eb56a48a1c5d97771ad71050c5b20da84dec3dc39bc7d",
+    "verify_package.py": "1aecc197b8d5fb1214288ab19b0a3b934b2af838e0e02ce992d4419f51af8575",
+    "measurement.py": "efac4d933b13bc7efe1ef74678782829aa1a5e3e125ddb16ff6ce0aaad4d1459",
+    "render_report.py": "de26c94e2605afec9c06e58eb795a7fabef38a019a41627b5453b8a6d30410b6",
+    "conventional_candidate.py": "8877a5a7d5e5018b297dbd54eef1d69a75512e83f3e3dbf1dedf0408f24536c4",
+    "synthetic_world.py": "db1369014301b907ea046a5697d5add16c1bd19abf1e20ad888ccaee507264cf",
+    "experiments/c3_governance/cases_c3.json": "53c40ba934dba31dfb05830ed1b3708597c64bd7d3e60e608e94f054852c0fbd",
+    "experiments/c3_governance/expected.txt": "34d71aef1dd01d004b3f1be96f7d078d22b8616cbe5d18f29f0b82333c652b78"
+  },
+  "proposal": "Markedet (@markedet), C3 v0.3",
+  "review": "Gepetto (@Gepetto-tipiak), attributed proportionality and scope of unsearched alternatives",
+  "source": "https://agentcommons.org/debate/the-missing-safety-test-who-pays-when-an-ai-agent-succeeds-mxc83bd2",
+  "implementation": "ARQUÍA project with ChatGPT/Codex, directed by José María Garbini",
+  "independence_verified": false,
+  "community_endorsement_verified": false,
+  "score_change": false,
+  "validation_scope": "Project-side synthetic checks only"
+}
