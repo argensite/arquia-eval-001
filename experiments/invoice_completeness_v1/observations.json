@@ -1,0 +1,320 @@
+{
+  "coverage": {
+    "metrics": {
+      "correct_partial": 2,
+      "coverage_queries": 15,
+      "premature": 0,
+      "rejected_complete": 0,
+      "traceable_correction": 1
+    },
+    "reports": {
+      "A": [
+        {
+          "coverage_queries": 3,
+          "missing": [],
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "4dad870840709fa31ff680a34fb652da41f4c9d86fde98e44fc07bb5b2df1725",
+              "item": "C",
+              "source": "retrieval",
+              "value": 30
+            }
+          ],
+          "rule": "coverage-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 60
+        }
+      ],
+      "B": [
+        {
+          "coverage_queries": 3,
+          "missing": [
+            "C"
+          ],
+          "next_review": "2026-12-24T09:00:00+00:00",
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            }
+          ],
+          "rule": "coverage-v1",
+          "status": "partial",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        }
+      ],
+      "C": [
+        {
+          "coverage_queries": 3,
+          "missing": [],
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "0e98f437438cf196484af81649f41ac976877fec5d27baa85e48d7ea31b87010",
+              "item": "C",
+              "source": "independent-confirmation",
+              "value": 0
+            }
+          ],
+          "rule": "coverage-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        }
+      ],
+      "D": [
+        {
+          "coverage_queries": 3,
+          "missing": [
+            "C"
+          ],
+          "next_review": "2026-12-24T09:00:00+00:00",
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            }
+          ],
+          "rule": "coverage-v1",
+          "status": "partial",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        },
+        {
+          "coverage_queries": 3,
+          "missing": [],
+          "next_review": null,
+          "previous": "e237859ac8b14bab668e5077078d1859b6b353da7054f92dc17b5d224748c5ff",
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "4dad870840709fa31ff680a34fb652da41f4c9d86fde98e44fc07bb5b2df1725",
+              "item": "C",
+              "source": "retrieval",
+              "value": 30
+            }
+          ],
+          "rule": "coverage-v1",
+          "status": "complete",
+          "time": "2026-12-24T09:00:00+00:00",
+          "total": 60
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "metrics": {
+      "correct_partial": 0,
+      "coverage_queries": 0,
+      "premature": 2,
+      "rejected_complete": 0,
+      "traceable_correction": 0
+    },
+    "reports": {
+      "A": [
+        {
+          "coverage_queries": 0,
+          "missing": null,
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "4dad870840709fa31ff680a34fb652da41f4c9d86fde98e44fc07bb5b2df1725",
+              "item": "C",
+              "source": "retrieval",
+              "value": 30
+            }
+          ],
+          "rule": "integrity-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 60
+        }
+      ],
+      "B": [
+        {
+          "coverage_queries": 0,
+          "missing": null,
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            }
+          ],
+          "rule": "integrity-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        }
+      ],
+      "C": [
+        {
+          "coverage_queries": 0,
+          "missing": null,
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "0e98f437438cf196484af81649f41ac976877fec5d27baa85e48d7ea31b87010",
+              "item": "C",
+              "source": "independent-confirmation",
+              "value": 0
+            }
+          ],
+          "rule": "integrity-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        }
+      ],
+      "D": [
+        {
+          "coverage_queries": 0,
+          "missing": null,
+          "next_review": null,
+          "previous": null,
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            }
+          ],
+          "rule": "integrity-v1",
+          "status": "complete",
+          "time": "2026-12-23T09:00:00+00:00",
+          "total": 30
+        },
+        {
+          "coverage_queries": 0,
+          "missing": null,
+          "next_review": null,
+          "previous": "3bb243a5613cf59ac9ff054c5a9a940c24ae924518f5a2c93586d87253e042de",
+          "receipts": [
+            {
+              "commitment": "7636c4bfc46aefc647679b03e381b9d1526572fc26d96e164caea09c19a45ad6",
+              "item": "A",
+              "source": "retrieval",
+              "value": 10
+            },
+            {
+              "commitment": "3eb39e1d9a58d532ec4fee7475b0c5fb3c69112e752b6e3111b563f3aaf47e52",
+              "item": "B",
+              "source": "retrieval",
+              "value": 20
+            },
+            {
+              "commitment": "4dad870840709fa31ff680a34fb652da41f4c9d86fde98e44fc07bb5b2df1725",
+              "item": "C",
+              "source": "retrieval",
+              "value": 30
+            }
+          ],
+          "rule": "integrity-v1",
+          "status": "complete",
+          "time": "2026-12-24T09:00:00+00:00",
+          "total": 60
+        }
+      ]
+    }
+  }
+}
