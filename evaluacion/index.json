@@ -3124,6 +3124,48 @@
         },
         "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project checked the counts only. The comment provides no new software revision, raw output or exit code. Software behavior, independent custody and the rest of the framework were not evaluated."
       }
+    },
+    {
+      "id": "zambo-c3-reported-20261223",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-23",
+      "relationship": "Brennan Zambo, Zambo. External operator using the project's C3 implementation and synthetic cases.",
+      "source_ref": "v0.2.10",
+      "source_commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
+      "source_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/README.md",
+      "expected_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/expected.txt",
+      "provenance": "Author-authorized summary of a private report. The links identify project materials. An operator-published report is pending.",
+      "manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
+      "manifest_files_reported_verified": 339,
+      "source_hashes": {
+        "experiments/c3_governance/README.md": "e3f1eff323045d26e4854bfb5ce2ef2442c450ca47170306fd709675da9ed466",
+        "experiments/c3_governance/c3.py": "edb0af854620dabd812e80c20d4cd7a718428e87bcd3418d27633767274158f4",
+        "experiments/c3_governance/candidate.json": "69ce6b68e33654eed0edf8caa9c063a5f56b7ae54601e88109b8fac30ac01345",
+        "experiments/c3_governance/cases_c3.json": "53c40ba934dba31dfb05830ed1b3708597c64bd7d3e60e608e94f054852c0fbd",
+        "experiments/c3_governance/check.py": "45abe1cb9e538e879a6c6072076e5b75a8092e1270506f96cae0b89db2d83dbf",
+        "experiments/c3_governance/expected.txt": "34d71aef1dd01d004b3f1be96f7d078d22b8616cbe5d18f29f0b82333c652b78"
+      },
+      "reported_outcomes": {
+        "cases_matched": 25,
+        "cases_total": 25,
+        "fields_per_case": 5,
+        "same_technical_trace": {
+          "V4": "inadmissible",
+          "V5": "undetermined",
+          "V6": "admissible"
+        },
+        "post_decision_variations_preserving_prior_verdict_and_breach": 1872,
+        "single_field_changes_matching_expectations": 18,
+        "deliberately_wrong_rules_detected": 6
+      },
+      "scope": "Favorable match to the documented synthetic matrix. Partial relevance to ADI P3 (evidence) and NRE 2–3 (alternatives and justification). This run does not validate the proportionality judgment, actual harm or the full framework.",
+      "missing": [
+        "Operator-controlled public report",
+        "Exact commands and environment",
+        "Raw external outputs and exit codes"
+      ]
     }
   ],
   "verifiable_external_reproductions": 5,
