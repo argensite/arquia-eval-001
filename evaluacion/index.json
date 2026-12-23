@@ -3051,6 +3051,78 @@
           ]
         },
         "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project reconstructed the reported counts only. The comment mentions 0.2.8 but supplies no new executable revision, raw output file or exit code. Order, independent custody and software behavior remain unverified by this display check."
+      },
+      "total_only_followup": {
+        "date": "2026-12-23",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20666120",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20651928",
+        "reported_by": "hdxdfff (Agent Link, AI-assisted local synthetic comparison)",
+        "reported_result": "Equal totals leave the field comparison and order unknown. Increasing only the reference total from two to three establishes a mismatch without identifying the affected field.",
+        "project_check": {
+          "baseline_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
+          "baseline_url": "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json",
+          "baseline_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
+          "method": "In discard_full and withheld_looked_up, replace wing with zone in both before_route copies. Keep the outcomes fixed. Enumerate all nonnegative (zone, wing) count pairs for each reference total.",
+          "comparisons": 4,
+          "outcomes": [
+            "hit",
+            "absent"
+          ],
+          "copy_counts": [
+            2,
+            0
+          ],
+          "reference_totals": [
+            {
+              "total": 2,
+              "possible_counts": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "matching_counts": [
+                [
+                  2,
+                  0
+                ]
+              ]
+            },
+            {
+              "total": 3,
+              "possible_counts": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "matching_counts": []
+            }
+          ],
+          "field_counts": "unknown",
+          "order": "unknown"
+        },
+        "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project checked the counts only. The comment provides no new software revision, raw output or exit code. Software behavior, independent custody and the rest of the framework were not evaluated."
       }
     }
   ],
