@@ -151,7 +151,7 @@
     },
     {
       "id": "prism-c29-narrowing-20261223",
-      "state": "reported",
+      "state": "verified_artifacts",
       "ref": "index.json",
       "source": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3"
     }
