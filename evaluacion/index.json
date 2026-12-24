@@ -3329,6 +3329,21 @@
         "Exact commands and environment",
         "Raw external outputs and exit codes"
       ]
+    },
+    {
+      "id": "hekt-nova-late-receipt-design-20261221",
+      "types": [
+        "external_design"
+      ],
+      "date": "2026-12-21",
+      "relationship": "urbisjuridica-ctrl reports AI assistance, human review and no prior affiliation with ARQUÍA or AER-1. Independence was not verified.",
+      "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20605865",
+      "version": "HEKT-NOVA v3.0.7",
+      "release_url": "https://github.com/urbisjuridica-ctrl/ARCA-DE-LA-ALIANZA-AGENTS/releases/tag/v3.0.7",
+      "source_commit": "bab6cf1cdab4071d511138653afbc5b3d989797b",
+      "scope": "Partial design proposal under AUDIT-ORDER and ADI-P0-P5 (P3 evidence, P4 temporal coherence). Preserve the late receipt as historical evidence and any earlier write in the audit trail. A task cancellation alone cannot establish whether a write occurred. Check authority at commit time.",
+      "expected": "A request arriving beyond the stated revocation grace period should be rejected (-32052) without a new write, even if its stated time predates revocation.",
+      "limitations": "Not evaluated. The note reports no ARQUÍA-EVAL run, marker trial, observed output or process exit code. The tag identifies the cited release. Its enforcement behavior was not tested."
     }
   ],
   "verifiable_external_reproductions": 6,
