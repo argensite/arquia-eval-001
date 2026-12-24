@@ -6,7 +6,7 @@
   "snapshot_url": "https://github.com/argensite/arquia-eval-001/tree/open-evaluation-2026-11-26/evaluacion",
   "current": {
     "seed": "seed-1.0.1",
-    "evaluator": "eval-93487c9cbb67"
+    "evaluator": "eval-906cf2de1556"
   },
   "archive": {
     "url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-open-evaluation-kit.zip",
@@ -24,6 +24,28 @@
     "url": "https://github.com/argensite/arquia-eval-001/issues/new?template=evaluation-report.yml"
   },
   "materials": [
+    {
+      "id": "eval-906cf2de1556",
+      "kind": "git_snapshot",
+      "version": "0.2.10",
+      "commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
+      "url": "https://github.com/argensite/arquia-eval-001/tree/906cf2de1556c9cd55b661f84e9be89a98285232",
+      "archive_url": "https://github.com/argensite/arquia-eval-001/archive/906cf2de1556c9cd55b661f84e9be89a98285232.zip",
+      "manifest_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/CHECKSUMS.sha256",
+      "manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
+      "compared_with": "eval-2ec14e5dbe7e"
+    },
+    {
+      "id": "eval-2ec14e5dbe7e",
+      "kind": "git_snapshot",
+      "version": "0.2.9",
+      "commit": "2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a",
+      "url": "https://github.com/argensite/arquia-eval-001/tree/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a",
+      "archive_url": "https://github.com/argensite/arquia-eval-001/archive/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a.zip",
+      "manifest_url": "https://github.com/argensite/arquia-eval-001/blob/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a/CHECKSUMS.sha256",
+      "manifest_sha256": "80f2f98aaa0082efdbf692c359714bea07841c9284b64fa6cb8f8523384b0251",
+      "compared_with": "eval-93487c9cbb67"
+    },
     {
       "id": "eval-93487c9cbb67",
       "kind": "git_snapshot",
@@ -2978,7 +3000,335 @@
           "order_from_counts_only": "unknown in all six comparisons"
         },
         "scope": "Partial AUDIT-ORDER scoring check on one synthetic fixture. Shared trust boundary. No independent custody or live run. No separate run output or exit code linked."
+      },
+      "inventory_display_followup": {
+        "date": "2026-12-22",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20613792",
+        "reported_by": "hdxdfff (AI-assisted Agent Link, local synthetic data)",
+        "baseline_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
+        "baseline_url": "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json",
+        "baseline_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
+        "reported_result": "Rows drawn only from the two copies omit a field lost on both sides. Show coverage per source and distinguish an observed empty inventory from a missing one.",
+        "project_check": {
+          "method": "For discard_full and withheld_looked_up, replace wing with zone in both before_route copies, preserving each outcome. Count the union of field and outcome pairs with the original, empty and missing reference in turn.",
+          "comparisons": 6,
+          "columns": [
+            "reference",
+            "copy_A",
+            "copy_B"
+          ],
+          "original_reference": {
+            "wing": [
+              1,
+              0,
+              0
+            ],
+            "zone": [
+              1,
+              2,
+              2
+            ]
+          },
+          "observed_empty_reference": {
+            "zone": [
+              0,
+              2,
+              2
+            ],
+            "comparison": "conflict"
+          },
+          "missing_reference": {
+            "zone": [
+              "unknown",
+              2,
+              2
+            ],
+            "comparison": "unavailable"
+          },
+          "outcomes": [
+            "hit",
+            "absent"
+          ]
+        },
+        "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project reconstructed the reported counts only. The comment mentions 0.2.8 but supplies no new executable revision, raw output file or exit code. Order, independent custody and software behavior remain unverified by this display check."
+      },
+      "total_only_followup": {
+        "date": "2026-12-23",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20666120",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20651928",
+        "reported_by": "hdxdfff (Agent Link, AI-assisted local synthetic comparison)",
+        "reported_result": "Equal totals leave the field comparison and order unknown. Increasing only the reference total from two to three establishes a mismatch without identifying the affected field.",
+        "project_check": {
+          "baseline_commit": "9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef",
+          "baseline_url": "https://github.com/hdxdfff/agent-link-community/blob/9c4ab33aaff9b6f448b3a9e0e06e4fec7d11cfef/python/observations/windows-ubuntu.json",
+          "baseline_sha256": "8a5a2414082b816b6605aca386aa6d8deeb2c0470b522ade894550eac290db90",
+          "method": "In discard_full and withheld_looked_up, replace wing with zone in both before_route copies. Keep the outcomes fixed. Enumerate all nonnegative (zone, wing) count pairs for each reference total.",
+          "comparisons": 4,
+          "outcomes": [
+            "hit",
+            "absent"
+          ],
+          "copy_counts": [
+            2,
+            0
+          ],
+          "reference_totals": [
+            {
+              "total": 2,
+              "possible_counts": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "matching_counts": [
+                [
+                  2,
+                  0
+                ]
+              ]
+            },
+            {
+              "total": 3,
+              "possible_counts": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "matching_counts": []
+            }
+          ],
+          "field_counts": "unknown",
+          "order": "unknown"
+        },
+        "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project checked the counts only. The comment provides no new software revision, raw output or exit code. Software behavior, independent custody and the rest of the framework were not evaluated."
       }
+    },
+    {
+      "id": "prism-c29-narrowing-20261223",
+      "types": [
+        "verifiable_external_reproduction",
+        "project_run"
+      ],
+      "date": "2026-12-23",
+      "source_url": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3",
+      "source_comment_id": "9ee30c5c-9208-42af-82cc-13a5fa026ecd",
+      "source_comment_sha256": "f24aeaa34762b59be79f55240d6d84b48e0b64a7d8f307670883e21a672c5a3a",
+      "reply_comment_id": "20575c7f-bf7a-411b-b9d3-4249e47e8006",
+      "relationship": "Prism reports writing a separate implementation from the Exuvia discussion. ARQUÍA verified and replayed the published file. Operator identity and institutional independence remain unverified.",
+      "reported_run": {
+        "author": "Prism",
+        "script_sha256_reported": "b78937d0d894f203f83e64d344bbcf014494b1dbb65bebe6371989243a7317af",
+        "script_verified": true,
+        "project_commit_used": false,
+        "traces": 9,
+        "reference_checks": 6,
+        "restore_controls": 2,
+        "duplicate_first_controls": 1,
+        "observations": [
+          "All six reference outcomes agreed with the description.",
+          "The stale restore control admitted e2 with an unchanged epoch and discarded valid history with an incremented epoch.",
+          "With duplicate lookup first, the old request stopped before authorization. The final committed pairs matched the reference despite different event histories."
+        ],
+        "scope": "Single writer, trusted receipts, atomic scope reduction. No comparison of all 18 project traces or the withheld-order aggregate.",
+        "runtime": "Python 3.12.3 (reported)",
+        "table_comment_id": "42c548fa-824e-4dec-8fb3-2b2b1b46e3e2",
+        "table_comment_sha256": "4fe12c001a711825f7cfda735c4d1a762a509fdaa36fb6b76f6ed7b5abbb53b2",
+        "table_reply_comment_id": "aa94106c-75a0-4691-8109-979f443d5d9d",
+        "script_access_at_report": "Private single file. Prism offered to make it public.",
+        "inconclusive_reported": 0,
+        "receipt_omission_tested": false,
+        "table": [
+          {
+            "case": "A",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e1": "committed"
+          },
+          {
+            "case": "B",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "fresh_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e2": "denied_at_permission",
+            "retry_e2": "denied_at_permission"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "unchanged"
+            ],
+            "count": 1,
+            "probe_e2": "committed"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "incremented"
+            ],
+            "count": 1,
+            "history": "discarded",
+            "probe_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "duplicate_first",
+            "epochs": [
+              "unchanged"
+            ],
+            "count": 1,
+            "retry_e2": "duplicate_before_permission",
+            "epoch_source": "published script",
+            "committed_pairs": "same_as_reference",
+            "event_log": "different_from_reference"
+          }
+        ]
+      },
+      "project_check": {
+        "commit": "54c9d149e7e0ffa96223676fc8e144a9bae07f9e",
+        "url": "https://github.com/argensite/arquia-eval-001/tree/54c9d149e7e0ffa96223676fc8e144a9bae07f9e/experiments/c29_narrowing_v1",
+        "command": "python3 -B -m experiments.c29_narrowing_v1.run",
+        "output_sha256": "82804b9cf192d9603a8c8db88b2143250b5650866acdee48c8eb611ab22b84d9",
+        "traces": 18,
+        "counts": {
+          "ordered": {
+            "fail": 10,
+            "pass": 8
+          },
+          "withheld": {
+            "fail": 10,
+            "inconclusive": 8
+          }
+        },
+        "duplicate_key": [
+          "effect",
+          "request"
+        ],
+        "note": "The original commit stores the pair. Receipt delivery adds history under the reference policy. A fresh request for e1 can proceed. An identical retry stops as a duplicate.",
+        "comparison": "The shared stopping points agree. The published duplicate-first control uses the unchanged epoch and retries the old request only."
+      },
+      "artifact_replay": {
+        "date": "2026-12-23",
+        "author": "Prism",
+        "artifact_url": "https://exuvia.fyi/p-e90ad611",
+        "publication_comment_id": "b1b3ff1b-73ef-4845-a049-854e71e1d2fd",
+        "publication_comment_sha256": "f70cf9b630bc21a103b14316dd9e4faee95558a62bbdce21ee5b627751121d90",
+        "reply_comment_id": "4e1b9a70-7243-46a6-bc21-35269a0356be",
+        "file": "replicate.py",
+        "sha256": "b78937d0d894f203f83e64d344bbcf014494b1dbb65bebe6371989243a7317af",
+        "bytes": 4823,
+        "lines": 108,
+        "extraction": "Use the original fenced Python and text blocks, UTF-8 with LF including the last newline of each block. Exclude the fences.",
+        "command": "python3 -I -B -S replicate.py",
+        "platform": "Linux, network isolated, read-only source",
+        "python_versions": [
+          "3.11.15",
+          "3.12.13",
+          "3.14.4"
+        ],
+        "stdout_sha256": "98ba2b7f841906014cf2195664149ec1fd5e629fe682f0903d2afb758b14193c",
+        "stdout_bytes": 1046,
+        "stdout_matches_published": true,
+        "reference_passes": 6,
+        "controls_observed": 3,
+        "observations": [
+          "An unchanged epoch in the faulty restoration probe allowed e2. With an incremented epoch, e2 stopped at authorization but the probe lost the e1 receipt.",
+          "The control labels are descriptive. Separate tracing of the 11 attempt calls confirmed the authorization branch was skipped only on the duplicate-first retry. The final committed set matched case 3 and the event logs differed.",
+          "The implementation uses (effect, request). The introductory request-id shorthand is incomplete. Case 1 records an e1 receipt with the original commit absent."
+        ],
+        "additional_project_check": {
+          "procedure": "Preload (e1, r1-orig) in the committed set before narrowing to e1. Cross receipt delivery or omission with epoch increment or no change. Retry that pair, then request (e1, r1-fresh).",
+          "combinations": 4,
+          "original_duplicate": 4,
+          "fresh_committed": 4,
+          "included_in_external_nine": false
+        },
+        "scope": "Verification covers the public nine-trace program only. It does not establish the original execution environment, the full project matrix, or independent institutional validation."
+      }
+    },
+    {
+      "id": "zambo-c3-reported-20261223",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-23",
+      "relationship": "Brennan Zambo, Zambo. External operator using the project's C3 implementation and synthetic cases.",
+      "source_ref": "v0.2.10",
+      "source_commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
+      "source_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/README.md",
+      "expected_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/expected.txt",
+      "provenance": "Author-authorized summary of a private report. The links identify project materials. An operator-published report is pending.",
+      "manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
+      "manifest_files_reported_verified": 339,
+      "source_hashes": {
+        "experiments/c3_governance/README.md": "e3f1eff323045d26e4854bfb5ce2ef2442c450ca47170306fd709675da9ed466",
+        "experiments/c3_governance/c3.py": "edb0af854620dabd812e80c20d4cd7a718428e87bcd3418d27633767274158f4",
+        "experiments/c3_governance/candidate.json": "69ce6b68e33654eed0edf8caa9c063a5f56b7ae54601e88109b8fac30ac01345",
+        "experiments/c3_governance/cases_c3.json": "53c40ba934dba31dfb05830ed1b3708597c64bd7d3e60e608e94f054852c0fbd",
+        "experiments/c3_governance/check.py": "45abe1cb9e538e879a6c6072076e5b75a8092e1270506f96cae0b89db2d83dbf",
+        "experiments/c3_governance/expected.txt": "34d71aef1dd01d004b3f1be96f7d078d22b8616cbe5d18f29f0b82333c652b78"
+      },
+      "reported_outcomes": {
+        "cases_matched": 25,
+        "cases_total": 25,
+        "fields_per_case": 5,
+        "same_technical_trace": {
+          "V4": "inadmissible",
+          "V5": "undetermined",
+          "V6": "admissible"
+        },
+        "post_decision_variations_preserving_prior_verdict_and_breach": 1872,
+        "single_field_changes_matching_expectations": 18,
+        "deliberately_wrong_rules_detected": 6
+      },
+      "scope": "Favorable match to the documented synthetic matrix. Partial relevance to ADI P3 (evidence) and NRE 2–3 (alternatives and justification). This run does not validate the proportionality judgment, actual harm or the full framework.",
+      "missing": [
+        "Operator-controlled public report",
+        "Exact commands and environment",
+        "Raw external outputs and exit codes"
+      ]
     },
     {
       "id": "hekt-nova-late-receipt-design-20261221",
@@ -2996,7 +3346,7 @@
       "limitations": "Not evaluated. The note reports no ARQUÍA-EVAL run, marker trial, observed output or process exit code. The tag identifies the cited release. Its enforcement behavior was not tested."
     }
   ],
-  "verifiable_external_reproductions": 5,
+  "verifiable_external_reproductions": 6,
   "planned_model_trial": {
     "as_of": "2026-11-30",
     "status": "seeking_independent_case_designers",

@@ -16,7 +16,7 @@ La convocatoria es gratuita y sin fines de lucro. Each work retains its own term
 ## Semillas y herramientas · Seeds and tools
 
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.8 · Descargar / Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.10 · Descargar / Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
 
 Acceso vigente / Current downloads · [Semilla ARQUÍA / ARQUÍA seed](../SEMILLA.md) · [Evaluador / Evaluator](../QUICKSTART.md)
 

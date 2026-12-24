@@ -46,6 +46,15 @@ def main():
         run('package-integrity',['verify_package.py'])
         # Run through a strict test runner that rejects skipped/expected-failure suites.
         run('unit',['strict_unittest.py'])
+        c3_out=out/'c3-receipts'
+        if c3_out.exists():
+            import tempfile
+            c3_out=Path(tempfile.mkdtemp(prefix='c3-receipts-',dir=out))
+        c3=json.loads(run('c3-governance',['-B','experiments/c3_governance/check.py',
+                '--eval-root',str(ROOT),'--output',str(c3_out),
+                '--evaluator',a.evaluator,'--relationship',a.relationship]))
+        summary['c3_governance']={k:c3[k] for k in
+                ('suite','checked','post_decision_combinations','one_field_checks','fault_witnesses','matrix')}
         run('original-unit',['-m','unittest','discover','-v'],cwd=ROOT/'original')
         schema=read_json(ROOT/'schemas/result.schema.json')
         def report(name,args,expected,cases):
@@ -107,6 +116,9 @@ def main():
         run('extracted-verify',['verify_package.py'],cwd=packaged)
         run('extracted-reference',['runner.py'],cwd=packaged)
         run('extracted-community',['community_runner.py'],cwd=packaged)
+        extracted_c3=json.loads(run('extracted-c3',['-B','experiments/c3_governance/check.py'],cwd=packaged))
+        if extracted_c3!={k:v for k,v in c3.items() if k!='integration'}:
+            raise AssertionError('packaged C3 differs')
         rebuilt=json.loads(run('extracted-rebuild',['build_release.py','--output',str(out/'rebuilt')],cwd=packaged))
         if rebuilt['sha256']!=one['sha256']:raise AssertionError('archive cannot reproduce its own bytes')
         summary['source_archive_sha256']=one['sha256']
