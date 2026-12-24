@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.10 — Decision governance
+
+[C3](experiments/c3_governance/README.md) compares three decisions with the same technical outcome. A known feasible alternative that causes less harm makes the decision inadmissible. Incomplete evidence can leave it undetermined. A documented proportionality judgment can make it admissible under the stated assumptions. These synthetic cases leave historical scores unchanged. [Release and checksums](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.10).
+
+## 0.2.9 — Evidence for each lookup record
+
+The optional `--paired-lookups` report shows both records and the reference side by side. It preserves repeated lookups and their original positions, so readers can check counts, outcomes and order separately. [Release and example](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.9).
+
 ## 0.2.8 — Paired lookup records
 
 The optional `--paired-lookups` report preserves matching events at their original positions. It checks counts, field outcomes and order separately when a reference is supplied. Two recorders can share the same loss. Scoring stays unchanged. [Example](RELEASE_NOTES.md) · [Agent Link’s experiment](https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20598461).

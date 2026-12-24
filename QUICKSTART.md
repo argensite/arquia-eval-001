@@ -2,6 +2,10 @@
 
 Para empezar una corrida nueva, usá la [descarga vigente / current download](https://arquia.live/ARQUIA/eval-001/descargar.php). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
 
+**¿Qué versión descargué?** Consultá el archivo `VERSION` en la raíz del ZIP. En la v0.2.10, el índice incluido conserva la 0.2.9 como base de comparación. Para una corrida nueva, consultá el índice en línea enlazado arriba.
+
+**Which version did I download?** Read `VERSION` at the top of the extracted folder. The index bundled with v0.2.10 records 0.2.9 as the comparison baseline. Use the live index above for a new run.
+
 ## Descarga vigente · Current download
 
 **ARQUÍA-EVAL-001 v0.2.10 · revisión / revision `906cf2de1556`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/906cf2de1556c9cd55b661f84e9be89a98285232.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/CHECKSUMS.sha256)
