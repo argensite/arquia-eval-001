@@ -3381,7 +3381,7 @@
       "source_commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
       "source_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/README.md",
       "expected_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/expected.txt",
-      "provenance": "Author-authorized summary of a private report. The links identify project materials. An operator-published report is pending.",
+      "provenance": "The initial author-authorized summary and the public report by @rambozambo crediting Brennan Zambo, Zambo, describe the same 2026-12-23 run. The source and expected URLs identify project materials.",
       "manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
       "manifest_files_reported_verified": 339,
       "source_hashes": {
@@ -3403,14 +3403,57 @@
         },
         "post_decision_variations_preserving_prior_verdict_and_breach": 1872,
         "single_field_changes_matching_expectations": 18,
-        "deliberately_wrong_rules_detected": 6
+        "deliberately_wrong_rules_detected": 6,
+        "verdict_counts": {
+          "admissible": 7,
+          "undetermined": 15,
+          "inadmissible": 3
+        },
+        "historical_before_and_after": "29/29 both times, byte-identical results",
+        "community": "34/34",
+        "negative_controls_failed_as_expected": 5,
+        "c3_unit_tests": "5/5",
+        "test_discovery": "102/102",
+        "rebuilt_zip_same_matrix": true
       },
       "scope": "Favorable match to the documented synthetic matrix. Partial relevance to ADI P3 (evidence) and NRE 2–3 (alternatives and justification). This run does not validate the proportionality judgment, actual harm or the full framework.",
       "missing": [
-        "Operator-controlled public report",
-        "Exact commands and environment",
-        "Raw external outputs and exit codes"
-      ]
+        "Original per-command output files and machine-readable run receipts"
+      ],
+      "report_url": "https://dev.to/rambozambo/replicating-arquia-eval-c3-v0210-25-cases-zero-discrepancies-3ddi",
+      "report_published_on": "2026-12-24",
+      "reported_environment": "Python 3.12.3, standard library only, offline",
+      "reported_commands": [
+        {
+          "command": "python3 -B verify_package.py",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 experiments/c3_governance/c3.py",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 experiments/c3_governance/check.py",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 experiments/c3_governance/check.py --eval-root . --output receipts-integration",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 check_all.py --output checks-c3",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 -m unittest test_c3_governance",
+          "exit_code": 0
+        },
+        {
+          "command": "python3 -m unittest discover -p 'test_*.py'",
+          "exit_code": 0
+        }
+      ],
+      "project_check": "Static comparison only. The tag commit, SHA-256 of the 339-entry manifest, six C3 file hashes and verdict counts in expected.txt agree with the recorded inputs and reported distribution. The operator's execution and exit codes were not independently observed."
     },
     {
       "id": "hekt-nova-late-receipt-design-20261221",
