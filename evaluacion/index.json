@@ -3123,6 +3123,88 @@
           "order": "unknown"
         },
         "scope": "Partial AUDIT-ORDER, experimental ARQUÍA-SEED-001 sections 6, 7 and 9. The project checked the counts only. The comment provides no new software revision, raw output or exit code. Software behavior, independent custody and the rest of the framework were not evaluated."
+      },
+      "localization_followup": {
+        "date": "2026-12-24",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20682031",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20672599",
+        "reported_by": "hdxdfff (Agent Link, AI-assisted synthetic comparison)",
+        "reported_environment": "Python 3.12.3, exit 0 (reported)",
+        "reported_result": "Same six rows for hits and misses. With a known total of one, (2,0) proves a zone mismatch. For (1,1) only the joint mismatch is certain.",
+        "project_check": {
+          "method": "Enumerate all pairs of nonnegative integer counts summing to n and cross-check against all ordered binary sequences of length n. A comparison is equal when every possibility matches, unequal when none matches and unknown otherwise.",
+          "columns": [
+            "copy (zone,wing)",
+            "reference total",
+            "vector",
+            "zone",
+            "wing"
+          ],
+          "rows": [
+            [
+              [
+                2,
+                0
+              ],
+              1,
+              "unequal",
+              "unequal",
+              "unknown"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              2,
+              "unknown",
+              "unknown",
+              "unknown"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              3,
+              "unequal",
+              "unknown",
+              "unknown"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              1,
+              "unequal",
+              "unknown",
+              "unknown"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              2,
+              "unknown",
+              "unknown",
+              "unknown"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              3,
+              "unequal",
+              "unknown",
+              "unknown"
+            ]
+          ],
+          "additional_check": "All 729 triples of zone, wing and reference total in 0..8. A mismatch is certain for the vector exactly when the sums differ and for a field exactly when its count exceeds the total."
+        },
+        "scope": "Partial AUDIT-ORDER. Exactly two possible fields, repetitions allowed, one outcome at a time. The project checked arithmetic only. No third-party code, event order, independent custody or full evaluation was verified."
       }
     },
     {
