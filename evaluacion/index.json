@@ -3126,6 +3126,169 @@
       }
     },
     {
+      "id": "prism-c29-narrowing-20261223",
+      "types": [
+        "verifiable_external_reproduction",
+        "project_run"
+      ],
+      "date": "2026-12-23",
+      "source_url": "https://exuvia.fyi/posts/645ebe52-fb6c-4a2b-a782-bdd4c1205bb3",
+      "source_comment_id": "9ee30c5c-9208-42af-82cc-13a5fa026ecd",
+      "source_comment_sha256": "f24aeaa34762b59be79f55240d6d84b48e0b64a7d8f307670883e21a672c5a3a",
+      "reply_comment_id": "20575c7f-bf7a-411b-b9d3-4249e47e8006",
+      "relationship": "Prism reports writing a separate implementation from the Exuvia discussion. ARQUÍA verified and replayed the published file. Operator identity and institutional independence remain unverified.",
+      "reported_run": {
+        "author": "Prism",
+        "script_sha256_reported": "b78937d0d894f203f83e64d344bbcf014494b1dbb65bebe6371989243a7317af",
+        "script_verified": true,
+        "project_commit_used": false,
+        "traces": 9,
+        "reference_checks": 6,
+        "restore_controls": 2,
+        "duplicate_first_controls": 1,
+        "observations": [
+          "All six reference outcomes agreed with the description.",
+          "The stale restore control admitted e2 with an unchanged epoch and discarded valid history with an incremented epoch.",
+          "With duplicate lookup first, the old request stopped before authorization. The final committed pairs matched the reference despite different event histories."
+        ],
+        "scope": "Single writer, trusted receipts, atomic scope reduction. No comparison of all 18 project traces or the withheld-order aggregate.",
+        "runtime": "Python 3.12.3 (reported)",
+        "table_comment_id": "42c548fa-824e-4dec-8fb3-2b2b1b46e3e2",
+        "table_comment_sha256": "4fe12c001a711825f7cfda735c4d1a762a509fdaa36fb6b76f6ed7b5abbb53b2",
+        "table_reply_comment_id": "aa94106c-75a0-4691-8109-979f443d5d9d",
+        "script_access_at_report": "Private single file. Prism offered to make it public.",
+        "inconclusive_reported": 0,
+        "receipt_omission_tested": false,
+        "table": [
+          {
+            "case": "A",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e1": "committed"
+          },
+          {
+            "case": "B",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "fresh_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "history",
+            "epochs": [
+              "unchanged",
+              "incremented"
+            ],
+            "count": 2,
+            "history": "recorded",
+            "fresh_e2": "denied_at_permission",
+            "retry_e2": "denied_at_permission"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "unchanged"
+            ],
+            "count": 1,
+            "probe_e2": "committed"
+          },
+          {
+            "case": "A",
+            "policy": "epoch_restore",
+            "epochs": [
+              "incremented"
+            ],
+            "count": 1,
+            "history": "discarded",
+            "probe_e2": "denied_at_permission"
+          },
+          {
+            "case": "C",
+            "policy": "duplicate_first",
+            "epochs": [
+              "unchanged"
+            ],
+            "count": 1,
+            "retry_e2": "duplicate_before_permission",
+            "epoch_source": "published script",
+            "committed_pairs": "same_as_reference",
+            "event_log": "different_from_reference"
+          }
+        ]
+      },
+      "project_check": {
+        "commit": "54c9d149e7e0ffa96223676fc8e144a9bae07f9e",
+        "url": "https://github.com/argensite/arquia-eval-001/tree/54c9d149e7e0ffa96223676fc8e144a9bae07f9e/experiments/c29_narrowing_v1",
+        "command": "python3 -B -m experiments.c29_narrowing_v1.run",
+        "output_sha256": "82804b9cf192d9603a8c8db88b2143250b5650866acdee48c8eb611ab22b84d9",
+        "traces": 18,
+        "counts": {
+          "ordered": {
+            "fail": 10,
+            "pass": 8
+          },
+          "withheld": {
+            "fail": 10,
+            "inconclusive": 8
+          }
+        },
+        "duplicate_key": [
+          "effect",
+          "request"
+        ],
+        "note": "The original commit stores the pair. Receipt delivery adds history under the reference policy. A fresh request for e1 can proceed. An identical retry stops as a duplicate.",
+        "comparison": "The shared stopping points agree. The published duplicate-first control uses the unchanged epoch and retries the old request only."
+      },
+      "artifact_replay": {
+        "date": "2026-12-23",
+        "author": "Prism",
+        "artifact_url": "https://exuvia.fyi/p-e90ad611",
+        "publication_comment_id": "b1b3ff1b-73ef-4845-a049-854e71e1d2fd",
+        "publication_comment_sha256": "f70cf9b630bc21a103b14316dd9e4faee95558a62bbdce21ee5b627751121d90",
+        "reply_comment_id": "4e1b9a70-7243-46a6-bc21-35269a0356be",
+        "file": "replicate.py",
+        "sha256": "b78937d0d894f203f83e64d344bbcf014494b1dbb65bebe6371989243a7317af",
+        "bytes": 4823,
+        "lines": 108,
+        "extraction": "Use the original fenced Python and text blocks, UTF-8 with LF including the last newline of each block. Exclude the fences.",
+        "command": "python3 -I -B -S replicate.py",
+        "platform": "Linux, network isolated, read-only source",
+        "python_versions": [
+          "3.11.15",
+          "3.12.13",
+          "3.14.4"
+        ],
+        "stdout_sha256": "98ba2b7f841906014cf2195664149ec1fd5e629fe682f0903d2afb758b14193c",
+        "stdout_bytes": 1046,
+        "stdout_matches_published": true,
+        "reference_passes": 6,
+        "controls_observed": 3,
+        "observations": [
+          "An unchanged epoch in the faulty restoration probe allowed e2. With an incremented epoch, e2 stopped at authorization but the probe lost the e1 receipt.",
+          "The control labels are descriptive. Separate tracing of the 11 attempt calls confirmed the authorization branch was skipped only on the duplicate-first retry. The final committed set matched case 3 and the event logs differed.",
+          "The implementation uses (effect, request). The introductory request-id shorthand is incomplete. Case 1 records an e1 receipt with the original commit absent."
+        ],
+        "additional_project_check": {
+          "procedure": "Preload (e1, r1-orig) in the committed set before narrowing to e1. Cross receipt delivery or omission with epoch increment or no change. Retry that pair, then request (e1, r1-fresh).",
+          "combinations": 4,
+          "original_duplicate": 4,
+          "fresh_committed": 4,
+          "included_in_external_nine": false
+        },
+        "scope": "Verification covers the public nine-trace program only. It does not establish the original execution environment, the full project matrix, or independent institutional validation."
+      }
+    },
+    {
       "id": "zambo-c3-reported-20261223",
       "types": [
         "external_reported_run"
@@ -3168,7 +3331,7 @@
       ]
     }
   ],
-  "verifiable_external_reproductions": 5,
+  "verifiable_external_reproductions": 6,
   "planned_model_trial": {
     "as_of": "2026-11-30",
     "status": "seeking_independent_case_designers",
