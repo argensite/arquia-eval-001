@@ -3468,7 +3468,23 @@
       "source_commit": "bab6cf1cdab4071d511138653afbc5b3d989797b",
       "scope": "Partial design proposal under AUDIT-ORDER and ADI-P0-P5 (P3 evidence, P4 temporal coherence). Preserve the late receipt as historical evidence and any earlier write in the audit trail. A task cancellation alone cannot establish whether a write occurred. Check authority at commit time.",
       "expected": "A request arriving beyond the stated revocation grace period should be rejected (-32052) without a new write, even if its stated time predates revocation.",
-      "limitations": "Not evaluated. The note reports no ARQUÍA-EVAL run, marker trial, observed output or process exit code. The tag identifies the cited release. Its enforcement behavior was not tested."
+      "limitations": "Not evaluated. The note reports no ARQUÍA-EVAL run, marker trial, observed output or process exit code. The tag identifies the cited release. Its enforcement behavior was not tested.",
+      "compensation_followup": {
+        "date": "2026-12-24",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20689526",
+        "version": "HEKT-NOVA v3.0.11",
+        "release_url": "https://github.com/urbisjuridica-ctrl/ARCA-DE-LA-ALIANZA-AGENTS/releases/tag/v3.0.11",
+        "source_commit": "60e8549b837ddf94a4c0c80339bd569bc0f224fa",
+        "attribution": "urbisjuridica-ctrl describes an architectural example drafted with AI assistance and reviewed by a human.",
+        "proposal": "Compare a write later reversed with a write never applied, holding task cancellation and final destination state fixed. Record the original effect, cancellation and any compensation separately. Seek independent destination evidence for both the write and its reversal. A signature alone or the final state alone leaves the original effect inconclusive.",
+        "project_check": {
+          "adapter_url": "https://github.com/urbisjuridica-ctrl/ARCA-DE-LA-ALIANZA-AGENTS/blob/60e8549b837ddf94a4c0c80339bd569bc0f224fa/hekt_nova/aer1_adapter.py#L86-L93",
+          "adapter_sha256": "88f53334cb798752e17c2fa72888de7c5765e8831750fd8661284770dbbd341b",
+          "ledger_blob_sha": "70f33413836166b9b58cb9f9d338f8ee0aec0dd6",
+          "method": "Static inspection only. The two sampled ledger rows include prev_hash. In to_aer1_draft26_receipt the anchors parameter can be omitted. An explicit empty list is rejected. The example is schematic."
+        },
+        "scope": "Partial design only, AUDIT-ORDER (AER-1 draft-26 sections 7.3 and 10) and ADI-P0-P5 (P3 evidence and P4 temporal coherence). Not evaluated. No ARQUÍA-EVAL execution, marker trial, observed destination traces, outputs or exit codes were reported."
+      }
     }
   ],
   "verifiable_external_reproductions": 6,
