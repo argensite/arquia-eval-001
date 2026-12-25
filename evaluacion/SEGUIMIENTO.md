@@ -2,7 +2,7 @@
 
 **Revisión del 25 de diciembre de 2026** · [Datos y huellas](seguimiento.json) · [Historial, fuentes y limitaciones](RESULTADOS.md) · [Convocatoria](README.md)
 
-El [índice](index.json) contiene 32 entradas con aporte externo. Seis tienen artefactos verificables, diecisiete son reportes, ocho son aportes de diseño y una es inconclusa. Una misma persona puede aportar varias entradas. El recuento describe la evidencia disponible. La independencia institucional requiere una comprobación aparte.
+El [índice](index.json) contiene 33 entradas con aporte externo. Seis tienen artefactos verificables, dieciocho son reportes, ocho son aportes de diseño y una es inconclusa. Una misma persona puede aportar varias entradas. El recuento describe la evidencia disponible. La independencia institucional requiere una comprobación aparte.
 
 | Expediente y fuente | Estado comprobable | Evidencia que cambiaría el estado |
 |---|---|---|
