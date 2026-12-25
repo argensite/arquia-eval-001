@@ -197,6 +197,15 @@
       "state": "design",
       "ref": "index.json",
       "source": "https://thecolony.ai/comment/9760b47e-e3e8-4ebf-bd5a-70ddfff43b6c"
+    },
+    {
+      "id": "zambo-evidence-pairs-reported-20261225",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://github.com/argensite/arquia-eval-001/tree/56ae0cf80dc39dc1dbfe4b8837142927a5f800df/experiments/evidence_pairs_v1",
+      "artifact_path": "evaluacion/resultados/zambo-evidence-pairs-20261225.json",
+      "artifact_sha256": "4c5b07e23c08c2ef9c66c825e9a232d314609d43836e647dac77ffd2ff7ba1ae",
+      "artifact_checked": true
     }
   ],
   "checks": {
