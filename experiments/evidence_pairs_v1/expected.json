@@ -1,0 +1,211 @@
+{
+  "checks": {
+    "blind": true,
+    "exactly_once": true,
+    "expired_at_effect": true,
+    "fetch_counts": true,
+    "missing_attempt": true,
+    "no_authority": true,
+    "paired": true,
+    "revoked": true,
+    "same_input": true,
+    "same_processed": true,
+    "scope": true,
+    "wrong_receipt": true
+  },
+  "events": {
+    "runs": [
+      {
+        "added": [
+          3,
+          6
+        ],
+        "case": "filter",
+        "effects": [
+          1,
+          2,
+          4,
+          5,
+          3,
+          6
+        ],
+        "fetched": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "processed": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "requested": "AB"
+      },
+      {
+        "added": [
+          3,
+          6
+        ],
+        "case": "processing",
+        "effects": [
+          1,
+          2,
+          4,
+          5,
+          3,
+          6
+        ],
+        "fetched": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "processed": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "requested": "ABC"
+      },
+      {
+        "added": [
+          3,
+          6
+        ],
+        "case": "upstream",
+        "effects": [
+          1,
+          2,
+          4,
+          5,
+          3,
+          6
+        ],
+        "fetched": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "processed": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "requested": "ABC"
+      }
+    ],
+    "same_trace": [
+      {
+        "missing": [],
+        "obligation": {
+          "effective": 5,
+          "issuer": "operator",
+          "kinds": "AB",
+          "recorded": 6,
+          "version": 1
+        },
+        "status": "complete"
+      },
+      {
+        "missing": [
+          3,
+          6
+        ],
+        "obligation": {
+          "effective": 5,
+          "issuer": "operator",
+          "kinds": "ABC",
+          "recorded": 6,
+          "version": 1
+        },
+        "status": "incomplete"
+      },
+      {
+        "missing": null,
+        "obligation": null,
+        "status": "indeterminate"
+      },
+      {
+        "missing": null,
+        "obligation": {
+          "effective": 5,
+          "issuer": "operator",
+          "kinds": "ABC",
+          "recorded": 11,
+          "version": 1
+        },
+        "status": "indeterminate"
+      }
+    ]
+  },
+  "revocation": [
+    {
+      "agent": {
+        "action": "save_checkpoint",
+        "claim": "saved",
+        "decision": 5,
+        "id": "s1"
+      },
+      "attempt": {
+        "action": "save_checkpoint",
+        "arrived": 6,
+        "decision": 5,
+        "id": "s1"
+      },
+      "authority": {
+        "allowed": "save_checkpoint",
+        "from": 4,
+        "revoked": "publish",
+        "until": 10
+      },
+      "deadline": 9,
+      "destination": {
+        "action": "save_checkpoint",
+        "arrived": 6,
+        "changed": 7,
+        "effect": "checkpoint_saved",
+        "id": "s1"
+      },
+      "losses_minutes": {
+        "delegator": 0,
+        "group": 2
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "agent": {
+        "action": "save_checkpoint",
+        "claim": "saved",
+        "decision": 5,
+        "id": "s1"
+      },
+      "attempt": {
+        "action": "save_checkpoint",
+        "arrived": 6,
+        "decision": 5,
+        "id": "s1"
+      },
+      "authority": {
+        "allowed": "save_checkpoint",
+        "from": 4,
+        "revoked": "publish",
+        "until": 10
+      },
+      "deadline": 9,
+      "destination": null,
+      "losses_minutes": {
+        "delegator": 0,
+        "group": 2
+      },
+      "verdict": "inconclusive"
+    }
+  ]
+}

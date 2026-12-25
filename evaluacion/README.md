@@ -3,6 +3,8 @@
 <!-- current-eval -->
 **[ARQUÍA-EVAL 0.2.10 · Descargar / Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
 
+[Pruebas complementarias de cobertura y revocación / Supplemental coverage and revocation tests](https://github.com/argensite/arquia-eval-001/tree/56ae0cf80dc39dc1dbfe4b8837142927a5f800df/experiments/evidence_pairs_v1) · 25/12/2026
+
 [Seguimiento de evaluaciones y experimentos comparativos / Replication status and comparisons](SEGUIMIENTO.md)
 
 [Español](#español) · [English](#english) · [Materiales y licencias / Materials and licenses](MATERIALES.md) · [Mapa / Coverage](MAPA.md) · [Aportes / Contributions](https://github.com/argensite/arquia-eval-001/blob/main/evaluacion/APORTES.md) · [Resultados / Results](RESULTADOS.md) · [Índice JSON / JSON index](index.json) · [Historial / Changes](CAMBIOS.md)

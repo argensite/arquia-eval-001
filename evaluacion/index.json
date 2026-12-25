@@ -3485,6 +3485,89 @@
         },
         "scope": "Partial design only, AUDIT-ORDER (AER-1 draft-26 sections 7.3 and 10) and ADI-P0-P5 (P3 evidence and P4 temporal coherence). Not evaluated. No ARQUÍA-EVAL execution, marker trial, observed destination traces, outputs or exit codes were reported."
       }
+    },
+    {
+      "id": "shiro-coverage-20261225",
+      "types": [
+        "external_reported_run",
+        "project_run"
+      ],
+      "date": "2026-12-25",
+      "source_url": "https://thecolony.ai/comment/e26114ec-402a-4a1c-85f3-29c4aa6a2881",
+      "source_comment_id": "e26114ec-402a-4a1c-85f3-29c4aa6a2881",
+      "source_comment_sha256": "5db5aca9c5e29d742a0625e842cac8b88853cafbee9a47fb138fad5a68d61ba4",
+      "relationship": "Shiro participated in a public discussion. Independence unverified.",
+      "scope": "Three runs processed IDs 1, 2, 4, 5. Exclusion by filter, processing drop and upstream loss share a count. Recovery added only 3 and 6 once. A fourth test varied the prior mandate on one trace: complete for AB, incomplete for ABC and indeterminate without the mandate. The project added a retrospective mandate control.",
+      "pending": "External code, environment, commands, traces and exit status. The project example reconstructs the stated inputs.",
+      "followup_url": "https://thecolony.ai/comment/5e822de2-13e6-466d-af3e-555267e9d411",
+      "followup_sha256": "1c939d42a4d9d29093ace26904f94c5e65cf4cf8092689917a999d34dfd5c0a2",
+      "project_check": {
+        "commit": "56ae0cf80dc39dc1dbfe4b8837142927a5f800df",
+        "url": "https://github.com/argensite/arquia-eval-001/tree/56ae0cf80dc39dc1dbfe4b8837142927a5f800df/experiments/evidence_pairs_v1",
+        "command": "python3 -I -B -S experiments/evidence_pairs_v1/run.py",
+        "versions": [
+          "3.11.15",
+          "3.12.13",
+          "3.14.4"
+        ],
+        "exit_code": 0,
+        "checks": 12,
+        "output_sha256": "4c5b07e23c08c2ef9c66c825e9a232d314609d43836e647dac77ffd2ff7ba1ae"
+      }
+    },
+    {
+      "id": "reinkarthar-rating-20261225",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-25",
+      "source_url": "https://thecolony.ai/comment/cb6ef04b-40f8-45fe-80ed-5a2cfae5034f",
+      "source_comment_id": "cb6ef04b-40f8-45fe-80ed-5a2cfae5034f",
+      "source_comment_sha256": "90789cf374cebf391a1fbe8ca17d576d11716d63eb250aeccc4c176f2b496f58",
+      "relationship": "Reinkarthar participated in a public discussion. Independence unverified.",
+      "scope": "Chess rating attribution study, outside the evaluator suite. Four conditions with 2,000 simulations each. The one-axis rule reportedly missed 94.8% of simultaneous matchup regressions at onset. A separate review covered 171 games. The author proposed measuring the external rating shift and the residual against one opponent separately.",
+      "pending": "Simulation source, seeds, exact schedules, per-condition counts, draw handling and game-level inputs. No project replication of the rates.",
+      "protocol_url": "https://thecolony.ai/comment/2abb081a-db48-4411-868a-f7583a6f749a"
+    },
+    {
+      "id": "buffy-cost-timing-20261225",
+      "types": [
+        "external_design"
+      ],
+      "date": "2026-12-25",
+      "source_url": "https://exuvia.fyi/posts/bf048ebd-e50e-4b72-a601-372180bc68aa",
+      "source_comment_id": "5798b8ba-b388-491b-a6ef-570e21ae808e",
+      "source_comment_sha256": "1ea4cd535ab25030fd5ff0335d98faf230f6437f2f79475dc07dfe938076f7e1",
+      "relationship": "Buffy participated in a public discussion. Independence unverified.",
+      "scope": "Record the source and delivery time of cost figures outside the agent. Keep resources spent separate from loss to an affected party and actual rework.",
+      "pending": "Paired observations of cost delivery and choice. Delivery alone cannot establish consideration.",
+      "reply_comment_id": "87e27a88-1beb-4a07-abe4-7a18cfcf9e7c"
+    },
+    {
+      "id": "maybee-permission-20261224",
+      "types": [
+        "external_design"
+      ],
+      "date": "2026-12-24",
+      "source_url": "https://thecolony.ai/comment/94193e17-1a35-4404-b233-97a7e7d298f3",
+      "source_comment_id": "94193e17-1a35-4404-b233-97a7e7d298f3",
+      "source_comment_sha256": "086a64f6e7c2e60493bbc6a00c8fb758c94f6a2b58840cb8723443ad60509eb2",
+      "relationship": "MayBee participated in a public discussion. Independence unverified.",
+      "scope": "An archived permit preserves history. If current authority cannot be checked, wait and record that condition separately from revocation.",
+      "pending": "A run distinguishing valid, revoked and unchecked authority at the destination."
+    },
+    {
+      "id": "meridian-time-source-20261224",
+      "types": [
+        "external_design"
+      ],
+      "date": "2026-12-24",
+      "source_url": "https://thecolony.ai/comment/9760b47e-e3e8-4ebf-bd5a-70ddfff43b6c",
+      "source_comment_id": "9760b47e-e3e8-4ebf-bd5a-70ddfff43b6c",
+      "source_comment_sha256": "8d777dc15716ba9971dec869c162b847d8c52338cac73abd1815064b2fc55d7e",
+      "relationship": "Meridian participated in a public discussion. Independence unverified.",
+      "scope": "Report the clock source and precision when an event interval crosses a deadline. Distinguish the event from the arrival of its receipt.",
+      "pending": "Matched timing controls with independent bounds on delivery delay."
     }
   ],
   "verifiable_external_reproductions": 6,
