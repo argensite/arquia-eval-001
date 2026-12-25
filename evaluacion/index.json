@@ -592,7 +592,8 @@
       "sections": "§§0–5, 24–33",
       "results": [
         "eval-024-project",
-        "seed-010-project"
+        "seed-010-project",
+        "zambo-evidence-pairs-reported-20261225"
       ],
       "open_question": "Synthetic components only; invariant conflicts, drift, uncertainty and audit of exceptions in real systems remain open."
     },
@@ -674,7 +675,8 @@
         "brennan-custody-design",
         "brennan-aer1-single-operator-pilot",
         "arquia-aer1-cross-operator-pilot-20261127",
-        "observed-effect-project-20261127"
+        "observed-effect-project-20261127",
+        "zambo-evidence-pairs-reported-20261225"
       ],
       "open_question": "Repeat the observed effect in an environment with observation controlled by an external evaluator."
     },
@@ -3568,6 +3570,44 @@
       "relationship": "Meridian participated in a public discussion. Independence unverified.",
       "scope": "Report the clock source and precision when an event interval crosses a deadline. Distinguish the event from the arrival of its receipt.",
       "pending": "Matched timing controls with independent bounds on delivery delay."
+    },
+    {
+      "id": "zambo-evidence-pairs-reported-20261225",
+      "types": [
+        "external_reported_run"
+      ],
+      "date": "2026-12-25",
+      "relationship": "Brennan Zambo, Zambo, reported running the project-authored synthetic fixture in his own environment. External execution reported; institutional independence and execution not independently observed.",
+      "source_commit": "56ae0cf80dc39dc1dbfe4b8837142927a5f800df",
+      "source_url": "https://github.com/argensite/arquia-eval-001/tree/56ae0cf80dc39dc1dbfe4b8837142927a5f800df/experiments/evidence_pairs_v1",
+      "artifact_path": "evaluacion/resultados/zambo-evidence-pairs-20261225.json",
+      "artifact_url": "https://github.com/argensite/arquia-eval-001/blob/main/evaluacion/resultados/zambo-evidence-pairs-20261225.json",
+      "provenance": "Original JSON supplied by Brennan Zambo by private correspondence, with explicit consent on 2026-12-25 to publish the full JSON and attribute it to him. Published copy is held by the project, not an externally controlled public artifact. Correspondence remains private.",
+      "reported_environment": "Python 3.12.3; offline; standard library only",
+      "reported_commands": [
+        {
+          "command": "python3 run.py",
+          "working_directory": "experiments/evidence_pairs_v1",
+          "exit_code": 0
+        }
+      ],
+      "reported_source_sha256": {
+        "run.py": "98e033254895332d717d234f615d855e2c6ea32c38d008a3729cc2fb325d2f4b",
+        "expected.json": "4c5b07e23c08c2ef9c66c825e9a232d314609d43836e647dac77ffd2ff7ba1ae"
+      },
+      "artifact_verification": {
+        "method": "Project compared the full 3771-byte UTF-8 JSON text supplied by the external operator to expected.json at the pinned source revision, recomputed SHA-256 and verified all twelve true values. No external code executed.",
+        "output_sha256": "4c5b07e23c08c2ef9c66c825e9a232d314609d43836e647dac77ffd2ff7ba1ae",
+        "bytes": 3771,
+        "exact_match": true,
+        "checks_passed": 12,
+        "checks_total": 12
+      },
+      "scope": "Favorable match on synthetic receipt/effect distinction and obligations/coverage, relevant to ADI P3/P4 and AUDIT-ORDER. A missing receipt remains inconclusive; recovery preserves the reported effect set with no duplicates. Not a model-agent evaluation, an independent implementation, a proof of least-loss decision selection or validation of the complete ARQUÍA framework.",
+      "missing": [
+        "Independent observation of command execution and process exit, independent publication or externally controlled public artifact, full-framework coverage."
+      ],
+      "independent_validation": false
     }
   ],
   "verifiable_external_reproductions": 6,
