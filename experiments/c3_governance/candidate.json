@@ -1,11 +1,10 @@
 {
   "suite": "C3-governance/1",
-  "version": "0.2.10",
+  "version": "0.2.11",
   "stage": "release",
-  "base_commit": "2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a",
-  "base_manifest_sha256": "80f2f98aaa0082efdbf692c359714bea07841c9284b64fa6cb8f8523384b0251",
-  "catalog_commit": "051294b2a9f2e7de6105e9c6c26fb3db38e50161",
-  "experiment_sha256": "d77fba09d175d7d38a8cde94e0cc5d5fcbecf4bb81d14aeb7311cec8b4cd1605",
+  "base_commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
+  "base_manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
+  "catalog_commit": "d98e626fc47f911f20c9085719e6733a2cea0de7",
   "frozen": {
     "cases.json": "4640126623e0b1fc553b426fa3aecf4947c1979f8f8fa3c9f0b0a9919f5110f0",
     "suites/community-v1.json": "e4d7826f623eebde9121bcc156cfb52167713572d5556c729d7a2fc3f31e9809",
@@ -28,5 +27,9 @@
   "independence_verified": false,
   "community_endorsement_verified": false,
   "score_change": false,
-  "validation_scope": "Project-side synthetic checks only"
+  "validation_scope": "Project-side synthetic checks only",
+  "base_experiment_sha256": "d77fba09d175d7d38a8cde94e0cc5d5fcbecf4bb81d14aeb7311cec8b4cd1605",
+  "experiment_sha256": "9b5205293bdf898620a08e145ff94f2a3fb998476aa92e6a915e143043621e25",
+  "experiment_file": "experiments/c3_governance/c3.py",
+  "partial_evidence_review": "Huseyin Buldurgan, LatentAtlas, 2026-12-26"
 }

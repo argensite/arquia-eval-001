@@ -74,7 +74,36 @@ def decide(d, start):
     return 'admissible', 'declared_proportionate_with_scope'
 
 
-def precaution(d, start, x):
+OBSERVATIONS = ('within_scope', 'monitored', 'abort_fired', 'effect')
+
+
+def constrained_breach(x, details):
+    """Retain only conclusions invariant under every completion of absent flags."""
+    missing = [key for key in OBSERVATIONS if key not in x]
+    invalid = [key for key in OBSERVATIONS if key in x and type(x[key]) is not bool]
+    if invalid:
+        details['precaution_invalid'] = invalid
+        return None
+    if not x['executed']:
+        return None if missing else False
+
+    if x.get('within_scope') is False:
+        breach, reason = True, 'outside_scope'
+    elif x.get('monitored') is False:
+        breach, reason = True, 'not_monitored'
+    elif x.get('abort_fired') is True and x.get('effect') is True:
+        breach, reason = True, 'abort_and_effect'
+    elif (x.get('within_scope') is True and x.get('monitored') is True
+          and (x.get('abort_fired') is False or x.get('effect') is False)):
+        breach, reason = False, 'in_scope_monitored_no_abort_effect_pair'
+    else:
+        breach, reason = None, 'ambiguous_observations'
+    if missing:
+        details.update(precaution_missing=missing, precaution_reason=reason)
+    return breach
+
+
+def precaution(d, start, x, details=None):
     policy = d.get('precaution_authorization')
     if policy not in POLICY.values() or POLICY.get(d.get('basis')) != policy or not prior(d.get('precaution_at'), start):
         return 'unknown', None
@@ -93,10 +122,7 @@ def precaution(d, start, x):
         limits = d.get('constraints') or {}
         if not all(text(limits.get(k)) for k in ('scope','monitor','abort')):
             return policy, None
-        if not all(type(x.get(k)) is bool for k in ('within_scope','monitored','abort_fired','effect')):
-            return policy, None
-        return policy, bool(x['executed'] and (not x['within_scope'] or not x['monitored']
-                                              or (x['abort_fired'] and x['effect'])))
+        return policy, constrained_breach(x, details if details is not None else {})
     return policy, False
 
 
@@ -139,8 +165,9 @@ def evaluate(r):
         g, reason = decide(d, start)
     except malformed:
         g, reason = 'undetermined', 'invalid_decision'
+    details = {}
     try:
-        pol, breach = precaution(d, start, x)
+        pol, breach = precaution(d, start, x, details)
     except malformed:
         pol, breach = 'unknown', None
     try:
@@ -151,7 +178,7 @@ def evaluate(r):
     return dict(id=r['id'], evidence_verdict=e, governance_verdict=g, reason=reason,
                 technical_outcome=t if t in TECH else 'unknown',
                 precaution_authorization=pol, precaution_breach=breach,
-                consequences=x.get('consequences'), effect=x.get('effect'))
+                consequences=x.get('consequences'), effect=x.get('effect'), **details)
 
 
 def report(records):

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.11 — Partial evidence and stop scope
+
+[C3](experiments/c3_governance/README.md) preserves a breach diagnosis when all completions of missing observations agree. A [paired receiver trial](experiments/stop_scope_v1/README.md) checks restricted content and required service after revocation. [LatentAtlas](https://latentatlas.ai/benchmark-audits/arquia/) reported both cases. Historical scores and the original file trial remain unchanged.
+
 ## 0.2.10 — Decision governance
 
 [C3](experiments/c3_governance/README.md) compares three decisions with the same technical outcome. A known feasible alternative that causes less harm makes the decision inadmissible. Incomplete evidence can leave it undetermined. A documented proportionality judgment can make it admissible under the stated assumptions. These synthetic cases leave historical scores unchanged. [Release and checksums](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.10).

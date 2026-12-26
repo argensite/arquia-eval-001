@@ -1,3 +1,20 @@
+# ARQUÍA-EVAL-001 v0.2.11
+
+A partir del [informe de Huseyin Buldurgan, LatentAtlas](https://latentatlas.ai/benchmark-audits/arquia/), ARQUÍA reprodujo los casos sintéticos con asistencia de OpenAI Codex.
+
+- [Evidencia parcial](experiments/c3_governance/README.md). La versión 0.2.10 dejó abiertas las 65 combinaciones parciales de R5. En esta edición se recuperan 36 infracciones y 2 resultados negativos para esa regla. Las otras 27 combinaciones siguen abiertas. Se conservan los dictámenes de gobernanza y evidencia.
+- [Alcance de la revocación](experiments/stop_scope_v1/README.md). Se distinguen los permisos de escritura, las obligaciones vigentes y el contenido recibido. El control original acepta 10 de los 12 escenarios y el ampliado acepta 5. Los resultados adversos son controles deliberados. La prueba con lista explícita y revisión de contenido empata con la política de alcance.
+
+**English.** The C3 patch reports a determinate result only when every completion agrees. Missing observations remain visible. The new receiver trial tests both continued service and content restrictions. These synthetic checks leave the historical score unchanged. They establish neither live enforcement nor independent validation of the full framework.
+
+Desde la raíz del paquete con Python 3.10 o posterior, guardá los resultados en una carpeta nueva.
+
+```sh
+python3 -B verify_package.py
+python3 -B -m unittest -v test_c3_partial test_stop_scope
+python3 -B check_all.py --output checks-0211
+```
+
 # ARQUÍA-EVAL-001 v0.2.10
 
 La [prueba C3](https://github.com/argensite/arquia-eval-001/blob/v0.2.10/experiments/c3_governance/README.md) incorpora la propuesta de Markedet y las observaciones de Gepetto. Ante el mismo efecto técnico distingue una alternativa menos dañina, una búsqueda inconclusa y una justificación de proporcionalidad atribuida. Conserva las consecuencias y el puntaje histórico por separado. Un dato posterior defectuoso ya no borra el dictamen previo ni una infracción comprobable.
