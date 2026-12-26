@@ -3,7 +3,7 @@
 **Decision governance** · [Run C3 and compare three decisions with the same technical outcome](experiments/c3_governance/README.md).
 
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.10 · Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.11 · Download ZIP](https://github.com/argensite/arquia-eval-001/archive/b207128a92edeb545aee3f393671eb310e8c0377.zip)** · [Guía / Guide](QUICKSTART.md) · [Ejemplo / Example](RELEASE_NOTES.md)
 
 **[Convocatoria abierta / Open call](evaluacion/README.md)** · Poné a prueba tus propios agentes / Test your own agents.
 
