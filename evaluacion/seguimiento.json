@@ -206,6 +206,18 @@
       "artifact_path": "evaluacion/resultados/zambo-evidence-pairs-20261225.json",
       "artifact_sha256": "4c5b07e23c08c2ef9c66c825e9a232d314609d43836e647dac77ffd2ff7ba1ae",
       "artifact_checked": true
+    },
+    {
+      "id": "latentatlas-r5-stop-scope-20261226",
+      "state": "reported",
+      "ref": "index.json",
+      "source": "https://latentatlas.ai/benchmark-audits/arquia/",
+      "artifact_url": "https://latentatlas.ai/benchmark-audits/arquia/evidence/original-outputs.zip",
+      "artifact_sha256": "7a39bb6c6f470237936897d9437359aad1677425103f16141a052bea769009dd",
+      "artifact_checked": true,
+      "manifest_entries_checked": 68,
+      "matching_output_pairs": 31,
+      "note": "External invited, AI-assisted synthetic runs; selected outputs omit standalone R5 exit receipt and independent witnessing. Artifact check does not change the reproduction category."
     }
   ],
   "checks": {
