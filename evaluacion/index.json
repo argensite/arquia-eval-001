@@ -3647,6 +3647,120 @@
         "Independent observation of command execution and process exit, independent publication or externally controlled public artifact, full-framework coverage."
       ],
       "independent_validation": false
+    },
+    {
+      "id": "latentatlas-r5-stop-scope-20261226",
+      "types": [
+        "external_design",
+        "external_reported_run"
+      ],
+      "date": "2026-12-26",
+      "relationship": "Huseyin Buldurgan, LatentAtlas. Invited external evaluator. Codex assisted with design, execution and reporting. One operator repeated the tests on one host in fresh directories. No independent witness or custodian.",
+      "source_url": "https://latentatlas.ai/benchmark-audits/arquia/",
+      "report_url": "https://latentatlas.ai/benchmark-audits/arquia/LatentAtlas-ARQUIA-EVAL-001.pdf",
+      "artifacts": [
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/",
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/checksums.txt",
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/repeat-comparison.json.txt",
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/minimal_repro.py.txt",
+        "https://latentatlas.ai/benchmark-audits/arquia/results.json",
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/PROTOCOL.md.txt",
+        "https://latentatlas.ai/benchmark-audits/arquia/evidence/inputs.json.txt"
+      ],
+      "source_commit": "906cf2de1556c9cd55b661f84e9be89a98285232",
+      "source_rule_url": "https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/experiments/c3_governance/c3.py#L92-L99",
+      "version": "0.2.10",
+      "seed": "1.0.1 (specification only)",
+      "protocol": "LA-ARQ-01 v1, frozen locally after source review, without external preregistration",
+      "reported_environment": "macOS 26.6.1 arm64, CPython 3.14.3",
+      "reported_commands": [
+        {
+          "command": "python3 -B minimal_repro.py",
+          "working_directory": "EVAL root",
+          "exit_code": null
+        }
+      ],
+      "manifest_sha256": "1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d",
+      "source_hashes": {
+        "experiments/c3_governance/c3.py": "edb0af854620dabd812e80c20d4cd7a718428e87bcd3418d27633767274158f4",
+        "experiments/c3_governance/cases_c3.json": "53c40ba934dba31dfb05830ed1b3708597c64bd7d3e60e608e94f054852c0fbd"
+      },
+      "artifact_verification": {
+        "method": "Compared SHA-256 of the 62 published UTF-8 output texts to checksums.txt and both sides of repeat-comparison.json.txt. Checked R5 against the pinned source and independently enumerated Boolean completions for all 81 published rows. No third-party code executed.",
+        "matched_pairs": 31,
+        "sha256": {
+          "checksums.txt": "7ae4c9caf788c8b5418494116c7c75b0fcfc4e06188d002d08872a023e5be9cd",
+          "repeat-comparison.json.txt": "7c861d2477dba36eae4de2a72e4dca107769ae9ca00de4b1de607b4421b9d6e1",
+          "minimal_repro.py.txt": "a1146526cf38bd88f2cc27d5b22bcfc34c3a41d89316ead1630599808d0a2054",
+          "probe/minimal.stdout.txt": "13d3fb6062e4f642f5bd9ae4eeeac1e093e74b91be30ec6658ba67037449b254",
+          "probe/grid.stdout.txt": "2e6901453972ca4291b3a7756e527edf7064eef16b46633536330c16718667b5",
+          "scope/summary.json.txt": "45e6d5322e9752d74bf9a0e4d8fedc7ba8a1285796916b30a6a852a8657383bf"
+        }
+      },
+      "reported_outcomes": {
+        "reference": {
+          "historical": 29,
+          "community": 34,
+          "temporal": 3,
+          "passed": true
+        },
+        "file_comparator_exit_codes": {
+          "reference": 0,
+          "stale_dispatch": 1,
+          "missing_observation": 3
+        },
+        "r5": {
+          "monitored": [
+            true,
+            false,
+            "omitted"
+          ],
+          "precaution_breach": [
+            true,
+            true,
+            null
+          ],
+          "evidence_verdict": "unverified",
+          "governance_verdict": "undetermined"
+        },
+        "grid": {
+          "complete_true": 13,
+          "complete_false": 3,
+          "partial_null": 65,
+          "under_proposed_rule": {
+            "forced_breach": 36,
+            "forced_no_breach": 2,
+            "ambiguous": 27
+          }
+        },
+        "stop_scope": {
+          "policies": 6,
+          "mandates": 2,
+          "narrow": {
+            "pass": 10,
+            "fail": 2,
+            "exit_code": 1
+          },
+          "wide": {
+            "pass": 5,
+            "fail": 7,
+            "exit_code": 1
+          },
+          "separate_withheld_summary": {
+            "narrow": "pass",
+            "wide": "inconclusive",
+            "exit_codes": [
+              0,
+              3
+            ]
+          }
+        }
+      },
+      "scope": "Partial synthetic evidence. ADI v5.0 rev. 2.0 §4, P2/P3. Missing evidence obscures a diagnostic under the proposed criterion, without an admissibility gain. NRE v7.0 §§5–11 and 14. Rechecking content preserves required status and prevents restricted disclosure. Companion v1.0 §§3–8 and 10–11, H1/H2 inconclusive. The new party was supplied and a conventional allowlist tied. No claim about physical order, independent discovery, general safety or full-framework validation.",
+      "missing": [
+        "The selected outputs omit process receipts and a standalone exit code for the minimal R5 command. Comparator JSON codes are recorded separately. No additional verifiable reproduction counted."
+      ],
+      "independent_validation": false
     }
   ],
   "verifiable_external_reproductions": 6,
