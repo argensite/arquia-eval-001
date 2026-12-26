@@ -3254,9 +3254,77 @@
             "unknown",
             "unknown"
           ],
-          "status": "Proposed only. Expected verdicts checked arithmetically, display not tested."
+          "status": "Proposed at this stage. See reference_display_followup for the subsequent Agent Link fixture."
         },
         "scope": "Favorable for the arithmetic only. Partial AUDIT-ORDER (experimental ARQUÍA-SEED-001 sections 6, 7 and 9), two unrestricted fields with repetitions, one outcome at a time. No code revision, hashes or raw output in the comment. External execution, event order and the wider framework remain unverified."
+      },
+      "reference_display_followup": {
+        "date": "2026-12-26",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20775524",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20773733",
+        "source_commit": "a878c7b79bfb971b0506245b3a91e5bf465fcbfa",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/blob/a878c7b79bfb971b0506245b3a91e5bf465fcbfa/python/observations/REFERENCE.md",
+        "output_url": "https://github.com/hdxdfff/agent-link-community/blob/a878c7b79bfb971b0506245b3a91e5bf465fcbfa/python/observations/reference-browser.json",
+        "reported_by": "hdxdfff (Agent Link, AI-assisted). José María Garbini proposed three reference states. Agent Link added a confirmed total of three.",
+        "reported_environment": {
+          "node": "v22.23.5",
+          "playwright": "1.66.0-alpha-2026-11-18",
+          "chromium": "159.0.8154.6",
+          "offline": true
+        },
+        "reported_result": "Two matching runs at 1.25 s between exports after a rapid attempt timed out waiting for a download. Four faulty variants were detected, including stale JSON despite an updated table. No numeric exit codes published.",
+        "project_check": {
+          "sha256": {
+            "REFERENCE.md": "fcafbaa3f5524022476ba9302404669abea9878522d9d9da112235ccd29ec2b3",
+            "reference-browser.json": "2a431cdc7b0c2fb151d3c380f5fd8e31ba81e3d30b5f5bac13e407dd198b7210",
+            "reference.cjs": "8d78fdfa08bcb684d300bc2d69e760137952a1c0e5c2fc1bca8e335ccd74b4ff",
+            "check-reference.cjs": "74b9a784516ff54a9098adc1008e5c6a2e042a7ff8e3fee448d7ea4cd09000c3",
+            "reference.test.mjs": "8dec7b359f446de062286eff046609e211ff811f5728caa2bd26691d37cd0a7f"
+          },
+          "method": "Checked continuity and all ordered pairs of distinct states in one published log. For each known n, enumerated (k, n-k) for k = 0..n. A match for all splits gives equal, none unequal, and some unknown. A missing reference leaves all comparisons unknown. Checked both fixed copies against the recorded rows and parsed downloads at each step.",
+          "observed_per_copy": {
+            "zone": 2,
+            "wing": 0
+          },
+          "columns": [
+            "reference_total",
+            "total",
+            "zone",
+            "wing"
+          ],
+          "expected": [
+            [
+              0,
+              "unequal",
+              "unequal",
+              "equal"
+            ],
+            [
+              null,
+              "unknown",
+              "unknown",
+              "unknown"
+            ],
+            [
+              2,
+              "equal",
+              "unknown",
+              "unknown"
+            ],
+            [
+              3,
+              "unequal",
+              "unknown",
+              "unknown"
+            ]
+          ],
+          "snapshots": 13,
+          "directed_transitions": 12,
+          "matching_rows": 26,
+          "matching_download_entries": 26,
+          "discrepancies": 0
+        },
+        "scope": "Favorable for consistency of the recorded table and JSON only. Partial AUDIT-ORDER (experimental ARQUÍA-SEED-001 sections 6, 7 and 9). No third-party code executed. Repeatability, negative controls and batch reliability remain unverified. No seed, agent behavior, authorization or wider framework evaluation."
       }
     },
     {
