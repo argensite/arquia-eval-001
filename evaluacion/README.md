@@ -1,7 +1,7 @@
 # Poné a prueba ARQUÍA · Put ARQUÍA to the test
 
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.10 · Descargar / Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.11 · Descargar / Download ZIP](https://github.com/argensite/arquia-eval-001/archive/b207128a92edeb545aee3f393671eb310e8c0377.zip)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
 
 [Pruebas complementarias de cobertura y revocación / Supplemental coverage and revocation tests](https://github.com/argensite/arquia-eval-001/tree/56ae0cf80dc39dc1dbfe4b8837142927a5f800df/experiments/evidence_pairs_v1) · 25/12/2026
 

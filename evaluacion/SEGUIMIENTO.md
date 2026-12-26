@@ -36,6 +36,10 @@ En un [modelo aparte de 18 casos](../experiments/c29_trace_v1/README.md#scope) i
 
 **Control de los registros R2.** El verificador de DSG ONE pasó en cuatro versiones de Python y rechazó los siete cambios de prueba en cada una. Los resultados corresponden al control de los archivos. La ejecución del Broker sigue pendiente. / The offline R2 verifier passed on four Python versions and rejected all seven altered records on each. Broker execution remains pending. [Método y límites / Method and limits](RESULTADOS.md)
 
+## Repetición del proyecto · 26 de diciembre de 2026
+
+[ARQUÍA-EVAL 0.2.11](https://github.com/argensite/arquia-eval-001/tree/b207128a92edeb545aee3f393671eb310e8c0377) incorpora la corrección de C3 y una [prueba adicional del receptor](../experiments/stop_scope_v1/README.md). ARQUÍA, con asistencia de OpenAI Codex, comparó esta revisión con [la versión 0.2.10](https://github.com/argensite/arquia-eval-001/tree/906cf2de1556c9cd55b661f84e9be89a98285232) en Linux con Python 3.12.16. En 81 patrones de R5 las discrepancias bajaron de 38 a 0. Los 25 casos C3 originales conservaron la misma salida y se mantuvieron los 29 casos históricos, 34 comunitarios y 3 temporales. El ensayo de alcance reproduce el contraste de 10/12 y 5/12 con casos locales reconstruidos. El informe externo sigue asociado a la 0.2.10. Falta una repetición externa de la corrección.
+
 ## Dos experimentos abiertos del proyecto
 
 - [Decisiones con y sin la Semilla](../experiments/paired_effects_v1/README.md). El resultado inicial fue desfavorable a la hipótesis de mejora.

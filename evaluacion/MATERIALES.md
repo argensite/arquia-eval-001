@@ -16,7 +16,7 @@ La convocatoria es gratuita y sin fines de lucro. Each work retains its own term
 ## Semillas y herramientas · Seeds and tools
 
 <!-- current-eval -->
-**[ARQUÍA-EVAL 0.2.10 · Descargar / Download ZIP](https://arquia.live/ARQUIA/eval-001/descargar.php)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
+**[ARQUÍA-EVAL 0.2.11 · Descargar / Download ZIP](https://github.com/argensite/arquia-eval-001/archive/b207128a92edeb545aee3f393671eb310e8c0377.zip)** · [Guía / Guide](../QUICKSTART.md) · [Ejemplo / Example](../RELEASE_NOTES.md)
 
 Acceso vigente / Current downloads · [Semilla ARQUÍA / ARQUÍA seed](../SEMILLA.md) · [Evaluador / Evaluator](../QUICKSTART.md)
 
@@ -48,5 +48,6 @@ Solo para reproducir resultados anteriores. For earlier runs only. [Kit original
 | v0.2.7 | [`cae90d8f5672d5314ad15e4dab1075f7e3b8504a`](https://github.com/argensite/arquia-eval-001/commit/cae90d8f5672d5314ad15e4dab1075f7e3b8504a) | [ZIP, checksum](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.7) |
 | v0.2.8 | [`93487c9cbb670f1207224b35b2f60e032d6ba01b`](https://github.com/argensite/arquia-eval-001/commit/93487c9cbb670f1207224b35b2f60e032d6ba01b) | [ZIP, checksum](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.8) |
 | v0.2.9 | [`2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a`](https://github.com/argensite/arquia-eval-001/commit/2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a) | [ZIP, checksum](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.9) |
+| v0.2.10 | [`906cf2de1556c9cd55b661f84e9be89a98285232`](https://github.com/argensite/arquia-eval-001/commit/906cf2de1556c9cd55b661f84e9be89a98285232) | [ZIP, checksum](https://github.com/argensite/arquia-eval-001/releases/tag/v0.2.10) |
 
 The public v0.2.4 ZIP is built from the tagged commit. The baseline of the open call branch was [`b9abdea…`](https://github.com/argensite/arquia-eval-001/commit/b9abdea0f1ef53a46c371bed473f5585e05b9d77). Its historical runner still identifies its historical component as 0.2.3. Use the release ZIP when comparing like for like. The [original transcription provenance](../PROVENANCE.md) notes one chat ZIP the project did not retrieve. Its displayed digest remains unverified. The [SEED-001 guide proposal](https://github.com/argensite/arquia-eval-001/pull/4) is open and separate from the released artifacts.

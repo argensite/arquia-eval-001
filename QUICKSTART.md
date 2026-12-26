@@ -1,20 +1,24 @@
 # Quickstart / Primera ejecución
 
-Para empezar una corrida nueva, usá la [descarga vigente / current download](https://arquia.live/ARQUIA/eval-001/descargar.php). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
+Para empezar una corrida nueva, usá la [descarga vigente / current download](https://github.com/argensite/arquia-eval-001/archive/b207128a92edeb545aee3f393671eb310e8c0377.zip). For automated downloads, resolve `current.evaluator` in the [live JSON index](https://raw.githubusercontent.com/argensite/arquia-eval-001/main/evaluacion/index.json) for each run. Record the resolved commit with your results.
 
-**¿Qué versión descargué?** Consultá el archivo `VERSION` en la raíz del ZIP. En la v0.2.10, el índice incluido conserva la 0.2.9 como base de comparación. Para una corrida nueva, consultá el índice en línea enlazado arriba.
+**¿Qué versión descargué?** Consultá el archivo `VERSION` en la raíz del ZIP. En la v0.2.11, el índice incluido conserva la 0.2.10 como base de comparación. Para una corrida nueva, consultá el índice en línea enlazado arriba.
 
-**Which version did I download?** Read `VERSION` at the top of the extracted folder. The index bundled with v0.2.10 records 0.2.9 as the comparison baseline. Use the live index above for a new run.
+**Which version did I download?** Read `VERSION` at the top of the extracted folder. The index bundled with v0.2.11 records 0.2.10 as the comparison baseline. Use the live index above for a new run.
 
 ## Descarga vigente · Current download
 
-**ARQUÍA-EVAL-001 v0.2.10 · revisión / revision `906cf2de1556`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/906cf2de1556c9cd55b661f84e9be89a98285232.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/906cf2de1556c9cd55b661f84e9be89a98285232/CHECKSUMS.sha256)
+**ARQUÍA-EVAL-001 v0.2.11 · revisión / revision `b207128a92ed`** · [Descargar código ZIP / Download source ZIP](https://github.com/argensite/arquia-eval-001/archive/b207128a92edeb545aee3f393671eb310e8c0377.zip) · [Manifiesto SHA-256 / SHA-256 manifest](https://github.com/argensite/arquia-eval-001/blob/b207128a92edeb545aee3f393671eb310e8c0377/CHECKSUMS.sha256)
 
 Descomprimí el ZIP y ejecutá `python3 verify_package.py` para comprobar sus archivos. Los cambios de esta edición están en `RELEASE_NOTES.md`.
 
 Extract the ZIP and run `python3 verify_package.py` to check the files. See `RELEASE_NOTES.md` for the changes in this edition. Python 3.10+.
 
 Para repetir la corrida, guardá el commit completo del ZIP o de tu copia de Git. Citá la guía por separado. Record the full ZIP or checkout commit with your results. Cite the guide separately.
+
+## Comprobar la corrección de C3 y el alcance de la revocación
+
+Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la raíz. La [nota de versión](RELEASE_NOTES.md) explica los 81 patrones de evidencia y los 12 casos de revocación. The package preserves the original fixture outputs and historical scores.
 
 ## Ejemplo / Example
 

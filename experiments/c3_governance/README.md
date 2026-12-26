@@ -1,6 +1,6 @@
-# C3 · Gobernanza de decisiones en EVAL 0.2.10
+# C3 · Gobernanza de decisiones en EVAL 0.2.11
 
-**Prueba sintética del proyecto · 23 de diciembre de 2026 · Python 3.10+**
+**Prueba sintética del proyecto · 26 de diciembre de 2026 · Python 3.10+**
 
 La hipótesis es que EVAL puede distinguir tres decisiones con la misma traza técnica a partir de la información disponible al decidir. Queda refutada para esta batería si se confunden V4, V5 y V6, si las consecuencias posteriores cambian el dictamen previo o si C3 altera el resultado histórico. El uso es experimental y la escala requiere revisión comunitaria.
 
@@ -15,6 +15,14 @@ python3 -B check_all.py --output checks-c3
 ```
 
 El último comando verifica los archivos, ejecuta C3 con el motor, controla los informes y reconstruye el ZIP. Consultá `checks-c3/summary.json`, `checks-c3/c3-governance.stdout` y `checks-c3/c3-receipts/`. Para evaluar datos propios, usá `python3 -B experiments/c3_governance/c3.py registros.json` con una lista de ejecuciones como la de `cases_c3.json`. Los identificadores deben ser únicos. La salida distingue ejecución, evidencia, gobernanza e infracción de precaución.
+
+## Datos parciales en una ejecución restringida
+
+El [análisis de LatentAtlas](https://latentatlas.ai/benchmark-audits/arquia/) mostró que en R5 faltaba un diagnóstico al omitir únicamente el dato de supervisión. Desde 0.2.11, si la ejecución está confirmada y las restricciones son válidas, la conclusión se conserva cuando todas las formas de completar las observaciones ausentes coinciden. Se presupone que los datos restantes son fiables. Un tipo inválido, incluido un valor nulo explícito, impide inferir el resultado.
+
+En el caso parcial, `precaution_missing` identifica los campos ausentes y `precaution_reason` explica el dictamen. Un campo inválido se señala con `precaution_invalid`. La coincidencia de aborto y efecto se interpreta según la regla sintética, sin inferir el orden físico. Un resultado negativo del indicador de infracción no acredita seguridad, admisibilidad ni evidencia completa.
+
+`python3 -B -m unittest -v test_c3_partial` contrasta 81 combinaciones con las respuestas posibles de una tabla de 16 registros completos. De los 65 parciales, 36 implican infracción, 2 la descartan para esta regla y 27 quedan indeterminados. Las 25 filas originales conservan su formato.
 
 ## Qué aporta C3
 
@@ -63,6 +71,6 @@ Los registros son declaraciones sintéticas. El reloj, la retención y las evide
 
 ## Reproducibilidad
 
-El archivo `candidate.json` identifica la base 0.2.9, el catálogo de origen, la huella del experimento, las contribuciones y los archivos preservados. El paquete se construye antes de asignar el commit de publicación. Registrá el commit indicado en la descarga junto al informe y verificá el manifiesto. El campo `commit` de `SOURCE_IDENTITY.json` queda en null para evitar atribuir la prueba a una versión anterior.
+El archivo `candidate.json` identifica la base 0.2.10, el catálogo de origen, la huella del experimento, las contribuciones y los archivos preservados. El paquete se construye antes de asignar el commit de publicación. Registrá el commit indicado en la descarga junto al informe y verificá el manifiesto. El campo `commit` de `SOURCE_IDENTITY.json` queda en null para evitar atribuir la prueba a una versión anterior.
 
-Para comparar contra la base completa y verificada ejecutá `python3 -B experiments/c3_governance/check.py --eval-root /ruta/a/0.2.9 --output recibos-base`. La declaración de origen de la base se preserva como dato histórico.
+Para comparar contra la base completa y verificada ejecutá `python3 -B experiments/c3_governance/check.py --eval-root /ruta/a/0.2.10 --output recibos-base`. La declaración de origen de la base se preserva como dato histórico.

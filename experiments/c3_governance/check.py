@@ -14,8 +14,8 @@ else:
     from c3 import evaluate, report, LEVELS, TECH, GOV, EVIDENCE
 
 HERE = Path(__file__).resolve().parent
-COMMIT = '2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a'
-MANIFEST = '80f2f98aaa0082efdbf692c359714bea07841c9284b64fa6cb8f8523384b0251'
+COMMIT = '906cf2de1556c9cd55b661f84e9be89a98285232'
+MANIFEST = '1dbce095fd53f251785ed6dcbc23958c8fe021fbbb3f486437825042ff0f507d'
 
 
 def require(ok, note):
@@ -126,7 +126,7 @@ def integration(root, cases, output, evaluator, relationship):
     manifest = root/'CHECKSUMS.sha256'
     fingerprint = digest(manifest)
     version = (root/'VERSION').read_text(encoding='utf-8').strip()
-    candidate = (root/'experiments/c3_governance/candidate.json').is_file()
+    candidate = (root/'experiments/c3_governance/candidate.json').is_file() and root == HERE.parent.parent
     if candidate:
         require(HERE == root/'experiments/c3_governance', 'use the packaged C3 checker')
         binding = json.loads((HERE/'candidate.json').read_text(encoding='utf-8'))
@@ -140,7 +140,7 @@ def integration(root, cases, output, evaluator, relationship):
         for path, expected in binding['frozen'].items():
             require(digest(root/path) == expected, 'frozen file changed: '+path)
     else:
-        require(version == '0.2.9' and fingerprint == MANIFEST, 'expected EVAL 0.2.9 or C3 RC1')
+        require(version == '0.2.10' and fingerprint == MANIFEST, 'expected pinned EVAL 0.2.10')
     require(not output.exists() or not any(output.iterdir()), 'use a fresh receipt directory')
     output.mkdir(exist_ok=True,parents=True)
     def run(args, exitcode=0):
@@ -159,6 +159,7 @@ def integration(root, cases, output, evaluator, relationship):
             repo = parsed['measurement']['repository']
             if repo.get('origin') == 'archive metadata declaration':
                 require(repo.get('commit') not in (COMMIT, binding['catalog_commit'],
+                        '2ec14e5dbe7e910ab1dc2c36da0b6193c61fc67a',
                         '93487c9cbb670f1207224b35b2f60e032d6ba01b'),
                         'inherited commit misattributed to candidate')
         require(parsed['total']==total and parsed['exit_code']==code and
