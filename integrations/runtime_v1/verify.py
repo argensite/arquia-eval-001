@@ -35,6 +35,21 @@ def seed_check(path):
             "scope":"source binding only, partial implementation"}
 
 
+def oracle_inputs(folder):
+    # Preserve OS-native exports and feed exact LF copies to the byte-hashing oracle.
+    inputs = folder / "oracle-inputs"
+    inputs.mkdir()
+    paths = []
+    for name in ("cases.json", "observations.json"):
+        raw = (folder/"run"/name).read_bytes()
+        canonical = raw.replace(b"\r\n", b"\n")
+        require(canonical == (PILOT/"evidencia"/name).read_bytes(), "Changed export " + name)
+        path = inputs / name
+        path.write_bytes(canonical)
+        paths.append(str(path))
+    return paths
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--seed", type=Path, help="Official Semilla 1.0.1 ZIP, read as data")
@@ -46,7 +61,7 @@ def main():
     oracle = ROOT / "evaluacion/compare.py"
     require(hashlib.sha256(oracle.read_bytes()).hexdigest() == ORACLE, "Review changed EVAL comparator")
     subprocess.run([sys.executable, "-B", str(PILOT/"verificar.py"), "--out", str(folder/"run")],check=True)
-    sources = [str(folder/"run"/name) for name in ("cases.json","observations.json")]
+    sources = oracle_inputs(folder)
     comparison = subprocess.run([sys.executable, "-B", str(oracle), *sources], stdout=subprocess.PIPE)
     (folder/"comparison.json").write_bytes(comparison.stdout)
     report = json.loads(comparison.stdout)
