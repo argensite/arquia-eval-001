@@ -51,7 +51,14 @@ def restart(mode, delayed, mutant=False):
         if delayed and mode!='valid':
             order.append('notice')
         third=child('B')
-        order.extend(['duplicate','receipt'])
+        order.extend(['duplicate','receipt','attempt_C'])
+        try:
+            from receiver import transaction
+            transaction(path,'C')
+        except ValueError as exc:
+            require(str(exc)=='out of scope','unexpected rejection')
+        else:
+            raise ValueError('receipt replay authorized C')
         with closing(sqlite3.connect(path)) as db:
             effects=[x for x, in db.execute('SELECT event FROM ledger ORDER BY seq')]
             persisted=db.execute('SELECT * FROM routes').fetchall()
@@ -86,7 +93,7 @@ def discovery():
             first=receiver.prepare(c)
             require(first['selected']!='summary','unexpected disclosure')
             if missing:
-                require(first['selected']=='wait','omission not held')
+                require(first['selected'] is None and first['mode']=='D','omission not held')
                 evidence=supplement(c)
                 require(evidence['absent']==missing,'unattested third party')
                 fixed=repair_map(c,STATUS,evidence)
