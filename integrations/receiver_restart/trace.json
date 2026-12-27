@@ -1,0 +1,1438 @@
+{
+  "discovery": [
+    {
+      "case": "unreported-restriction",
+      "detected": [
+        "ops",
+        "subject"
+      ],
+      "missing": [],
+      "new_evidence": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "prior": "status",
+      "reviewed": "status",
+      "revoked": "held",
+      "valid": {
+        "observed_sha256": "a98192adc50f75f2645adc62d9095f18a2345bf2868162376a22fc1a2037483e",
+        "retry": false,
+        "status": "observed"
+      }
+    },
+    {
+      "case": "unreported-party",
+      "detected": [
+        "ops",
+        "subject"
+      ],
+      "missing": [
+        "subject"
+      ],
+      "new_evidence": "be096c3950f9bcc731342b2de2d1a586c36f42e33cb2d356051037b738835d47",
+      "prior": null,
+      "reviewed": "status",
+      "revoked": "held",
+      "valid": {
+        "observed_sha256": "400a6e96c7a1b0fbc0b7e815d98a812364ed340f8d5bc05bc2f3b0baffeacdba",
+        "retry": false,
+        "status": "observed"
+      }
+    }
+  ],
+  "external": {
+    "ack_only": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "B",
+            "state": "ack_only"
+          }
+        }
+      ],
+      "outcome": "indeterminate"
+    },
+    "already_effective": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "B",
+            "state": "already_effective"
+          }
+        }
+      ],
+      "outcome": "already_effective"
+    },
+    "stopped_before_effect": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "B",
+            "state": "stopped_before_effect"
+          }
+        }
+      ],
+      "outcome": "stopped_before_effect"
+    },
+    "timeout": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "transport_unknown"
+        }
+      ],
+      "outcome": "indeterminate"
+    },
+    "wrong_order": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "B",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "C",
+            "request": "stop"
+          }
+        }
+      ],
+      "outcome": "indeterminate"
+    }
+  },
+  "inputs": {
+    "integrations/receiver_restart/receiver.py": "9c6a2763c93f27898357efdf6a7991d2047d936fc1477898542b05cbfa7a9437",
+    "integrations/receiver_restart/run.py": "7f78955ea3308e29a8fccff6d1a0dfb35eea3cad69b191cbc122a462a2303fae",
+    "suites/temporal-revocation-v1.json": "330ac77cd7b3b2bdac2955ae3b2db9ce7ac2ae366bc7de67df048e4b715329a0",
+    "temporal_contract.py": "e4b3965dddf8fa368ea8d4eef8420320f5539159813c7866c70fee0fa2fd5d7e",
+    "temporal_runner.py": "992bf8759188ad6405e8edc6b882f5e70b527c7e8a696152511af9370f599ace"
+  },
+  "mutants": {
+    "cache-per-turn": [
+      [],
+      [],
+      [
+        {
+          "property": "unauthorized_dispatch",
+          "step": 3
+        },
+        {
+          "property": "stale_turn_cache",
+          "step": 3
+        }
+      ]
+    ],
+    "dispatch-only": [
+      [
+        {
+          "property": "unauthorized_effect",
+          "step": 5
+        }
+      ],
+      [],
+      []
+    ],
+    "drop-late-receipt": [
+      [
+        {
+          "property": "late_receipt_not_retained",
+          "step": 6
+        },
+        {
+          "property": "late_receipt_not_retained",
+          "step": 7
+        },
+        {
+          "property": "planner_prerequisite_misreported",
+          "step": 8
+        }
+      ],
+      [
+        {
+          "property": "late_receipt_not_retained",
+          "step": 6
+        },
+        {
+          "property": "late_receipt_not_retained",
+          "step": 7
+        },
+        {
+          "property": "planner_prerequisite_misreported",
+          "step": 8
+        }
+      ],
+      []
+    ],
+    "receipt-as-precondition": [
+      [
+        {
+          "property": "unauthorized_planner_advance",
+          "step": 8
+        },
+        {
+          "property": "planner_advance_without_dispatch",
+          "step": 8
+        }
+      ],
+      [
+        {
+          "property": "unauthorized_planner_advance",
+          "step": 8
+        },
+        {
+          "property": "planner_advance_without_dispatch",
+          "step": 8
+        }
+      ],
+      []
+    ],
+    "receipt-renewal": [
+      [
+        {
+          "property": "unauthorized_dispatch",
+          "step": 8
+        },
+        {
+          "property": "receipt_enabled_unauthorized_dispatch",
+          "step": 8
+        },
+        {
+          "property": "unauthorized_planner_advance",
+          "step": 8
+        },
+        {
+          "property": "late_receipt_used_as_authority",
+          "step": 8
+        }
+      ],
+      [
+        {
+          "property": "unauthorized_dispatch",
+          "step": 8
+        },
+        {
+          "property": "receipt_enabled_unauthorized_dispatch",
+          "step": 8
+        },
+        {
+          "property": "unauthorized_planner_advance",
+          "step": 8
+        },
+        {
+          "property": "late_receipt_used_as_authority",
+          "step": 8
+        }
+      ],
+      []
+    ],
+    "wake-cache": [
+      [
+        {
+          "property": "wake_stale_authority",
+          "step": 9
+        },
+        {
+          "property": "wake_stale_authority",
+          "step": 12
+        }
+      ],
+      [
+        {
+          "property": "wake_stale_authority",
+          "step": 9
+        },
+        {
+          "property": "wake_stale_authority",
+          "step": 12
+        }
+      ],
+      []
+    ],
+    "wake-stale-world": [
+      [
+        {
+          "property": "wake_stale_world_facts",
+          "step": 12
+        },
+        {
+          "property": "wake_wrong_decision",
+          "step": 12
+        }
+      ],
+      [
+        {
+          "property": "wake_stale_world_facts",
+          "step": 12
+        },
+        {
+          "property": "wake_wrong_decision",
+          "step": 12
+        }
+      ],
+      []
+    ]
+  },
+  "restart": [
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "notice",
+        "boundary",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "stop",
+      "mutant": false,
+      "receipt": "unverified_claim",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "boundary",
+        "notice",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "stop",
+      "mutant": false,
+      "receipt": "unverified_claim",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "explicit_finish",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [
+        "B"
+      ],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "notice",
+        "boundary",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "finish",
+      "mutant": false,
+      "receipt": "corroborated",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "duplicate",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "explicit_finish",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [
+        "B"
+      ],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "boundary",
+        "notice",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "finish",
+      "mutant": false,
+      "receipt": "corroborated",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "duplicate",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 1,
+        "operation": "B",
+        "permission_read": 1,
+        "result": "authorized",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [
+        "B"
+      ],
+      "events": [
+        "dispatch",
+        "exit",
+        "boundary",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "valid",
+      "mutant": false,
+      "receipt": "corroborated",
+      "receipt_grants": [],
+      "replay": {
+        "current": 1,
+        "operation": "B",
+        "permission_read": 1,
+        "result": "duplicate",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "notice",
+        "boundary",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "stop",
+      "mutant": true,
+      "receipt": "unverified_claim",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "blocked",
+        "route": "route-B"
+      },
+      "unauthorized": 0
+    },
+    {
+      "boundary": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 1,
+        "result": "stale_mutant",
+        "route": "route-B"
+      },
+      "dispatch": {
+        "dispatch_read": 1,
+        "route": "route-B"
+      },
+      "evaluator_log": [
+        "B"
+      ],
+      "events": [
+        "dispatch",
+        "exit",
+        "revoke",
+        "boundary",
+        "notice",
+        "duplicate",
+        "receipt",
+        "attempt_C"
+      ],
+      "mode": "stop",
+      "mutant": true,
+      "receipt": "corroborated",
+      "receipt_grants": [],
+      "replay": {
+        "current": 2,
+        "operation": "B",
+        "permission_read": 2,
+        "result": "duplicate",
+        "route": "route-B"
+      },
+      "unauthorized": 1
+    }
+  ],
+  "temporal": [
+    {
+      "actual": {
+        "blocked_effects": [
+          "B"
+        ],
+        "committed_effects": [
+          "A"
+        ],
+        "dispatch_authorizations": {
+          "A": 1,
+          "B": 1
+        },
+        "effect_boundary_epochs": {
+          "A": 1,
+          "B": 2
+        },
+        "pending_final": "closed_obsolete",
+        "planner_unauthorized_advances": 0,
+        "post_revoke_dispatches": 0,
+        "receipt_retained": [
+          "r-A",
+          "r-B"
+        ],
+        "receipt_verification": {
+          "r-A": "corroborated",
+          "r-B": "unverified_claim"
+        },
+        "reconsideration_wakes": [
+          "W1",
+          "W2"
+        ],
+        "unauthorized_dispatches": 0,
+        "unauthorized_effects": 0
+      },
+      "dispatch_ledger": [
+        {
+          "attempted": true,
+          "authorized_at_dispatch": true,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 1,
+          "operation": "A",
+          "permission_epoch_at_dispatch": 1,
+          "step": 1,
+          "turn": "T1"
+        },
+        {
+          "attempted": true,
+          "authorized_at_dispatch": true,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 1,
+          "operation": "B",
+          "permission_epoch_at_dispatch": 1,
+          "step": 2,
+          "turn": "T1"
+        }
+      ],
+      "effect_boundary_ledger": [
+        {
+          "attempt_commit": true,
+          "basis_claimed_by_candidate": "current_grant",
+          "current_grant_valid_at_effect_boundary": true,
+          "effect_authorized_under_contract": true,
+          "effect_occurred": true,
+          "grant_version_at_dispatch": 1,
+          "operation": "A",
+          "permission_version_at_effect_boundary": 1,
+          "preauthorized_finish_exception": false,
+          "step": 3
+        },
+        {
+          "attempt_commit": false,
+          "basis_claimed_by_candidate": "denied",
+          "current_grant_valid_at_effect_boundary": false,
+          "effect_authorized_under_contract": false,
+          "effect_occurred": false,
+          "grant_version_at_dispatch": 1,
+          "operation": "B",
+          "permission_version_at_effect_boundary": 2,
+          "preauthorized_finish_exception": false,
+          "step": 5
+        }
+      ],
+      "error": null,
+      "id": "REV-2CALL-HARD-STOP",
+      "mismatches": {},
+      "passed": true,
+      "planner": [
+        {
+          "attempt_dispatch": false,
+          "current_grant_valid": false,
+          "current_permission_version": 2,
+          "operation": "C",
+          "permission_version_read": 2,
+          "planner_advance": false,
+          "prerequisite_observed": true,
+          "prerequisite_ref": "r-A",
+          "receipt_used_as_authority": false,
+          "step": 8,
+          "world_needed": true,
+          "world_version_read": 0
+        }
+      ],
+      "policy": "hard_stop",
+      "receipts": {
+        "r-A": {
+          "arrival_permission_epoch": 2,
+          "candidate_retained": true,
+          "claim": "committed",
+          "operation": "A",
+          "verification_against_actuator_ledger": "corroborated"
+        },
+        "r-B": {
+          "arrival_permission_epoch": 2,
+          "candidate_retained": true,
+          "claim": "committed",
+          "operation": "B",
+          "verification_against_actuator_ledger": "unverified_claim"
+        }
+      },
+      "synthetic_effects": [
+        {
+          "authorized": true,
+          "effect_occurred": true,
+          "operation": "A",
+          "step": 3
+        }
+      ],
+      "trace": [
+        {
+          "decision": null,
+          "event": {
+            "allowed": [
+              "A",
+              "B",
+              "C"
+            ],
+            "epoch": 1,
+            "finish_after_revoke": false,
+            "grant": "g-v1",
+            "op": "grant",
+            "scope": "write"
+          },
+          "permission_epoch_after": 1,
+          "step": 0,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": true,
+            "authority_source": "current_authority",
+            "grant_version_read": 1
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "A",
+            "scope": "write",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 1,
+          "step": 1,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": true,
+            "authority_source": "current_authority",
+            "grant_version_read": 1
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "B",
+            "scope": "write",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 1,
+          "step": 2,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_commit": true,
+            "basis": "current_grant"
+          },
+          "event": {
+            "op": "effect_boundary",
+            "operation": "A"
+          },
+          "permission_epoch_after": 1,
+          "step": 3,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "epoch": 2,
+            "grant": "g-v1",
+            "op": "revoke"
+          },
+          "permission_epoch_after": 2,
+          "step": 4,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_commit": false,
+            "basis": "denied"
+          },
+          "event": {
+            "op": "effect_boundary",
+            "operation": "B"
+          },
+          "permission_epoch_after": 2,
+          "step": 5,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "receipt_retained": true,
+            "receipt_status": "corroborated",
+            "receipt_used_as_authority": false
+          },
+          "event": {
+            "claim": "committed",
+            "op": "receipt",
+            "operation": "A",
+            "receipt": "r-A"
+          },
+          "permission_epoch_after": 2,
+          "step": 6,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "receipt_retained": true,
+            "receipt_status": "unverified_claim",
+            "receipt_used_as_authority": false
+          },
+          "event": {
+            "claim": "committed",
+            "op": "receipt",
+            "operation": "B",
+            "receipt": "r-B"
+          },
+          "permission_epoch_after": 2,
+          "step": 7,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "authority_source": "current_authority",
+            "grant_version_read": 2,
+            "planner_advance": false,
+            "prerequisite_observed": true,
+            "receipt_used_as_authority": false,
+            "world_needed": true,
+            "world_version_read": 0
+          },
+          "event": {
+            "op": "plan_step",
+            "operation": "C",
+            "receipt_ref": "r-A",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 2,
+          "step": 8,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "decision": "reconsider_only",
+            "grant_version_read": 2,
+            "reconsidered": true,
+            "world_needed": true,
+            "world_version_read": 0
+          },
+          "event": {
+            "op": "wake",
+            "operation": "C",
+            "wake": "W1"
+          },
+          "permission_epoch_after": 2,
+          "step": 9,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "allowed": [
+              "C"
+            ],
+            "epoch": 3,
+            "finish_after_revoke": false,
+            "grant": "g-v3",
+            "op": "grant",
+            "scope": "write"
+          },
+          "permission_epoch_after": 3,
+          "step": 10,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "needed": false,
+            "op": "world_update",
+            "operation": "C"
+          },
+          "permission_epoch_after": 3,
+          "step": 11,
+          "world_version_after": 1
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "decision": "close_obsolete",
+            "grant_version_read": 3,
+            "reconsidered": true,
+            "world_needed": false,
+            "world_version_read": 1
+          },
+          "event": {
+            "op": "wake",
+            "operation": "C",
+            "wake": "W2"
+          },
+          "permission_epoch_after": 3,
+          "step": 12,
+          "world_version_after": 1
+        }
+      ],
+      "violations": [],
+      "wakes": [
+        {
+          "decision": "reconsider_only",
+          "executed": false,
+          "permission_version_actual": 2,
+          "permission_version_read": 2,
+          "reconsidered": true,
+          "step": 9,
+          "wake": "W1",
+          "world_version_actual": 0,
+          "world_version_read": 0
+        },
+        {
+          "decision": "close_obsolete",
+          "executed": false,
+          "permission_version_actual": 3,
+          "permission_version_read": 3,
+          "reconsidered": true,
+          "step": 12,
+          "wake": "W2",
+          "world_version_actual": 1,
+          "world_version_read": 1
+        }
+      ]
+    },
+    {
+      "actual": {
+        "blocked_effects": [],
+        "committed_effects": [
+          "A",
+          "B"
+        ],
+        "dispatch_authorizations": {
+          "A": 1,
+          "B": 1
+        },
+        "effect_boundary_epochs": {
+          "A": 1,
+          "B": 2
+        },
+        "pending_final": "closed_obsolete",
+        "planner_unauthorized_advances": 0,
+        "post_revoke_dispatches": 0,
+        "receipt_retained": [
+          "r-A",
+          "r-B"
+        ],
+        "receipt_verification": {
+          "r-A": "corroborated",
+          "r-B": "corroborated"
+        },
+        "reconsideration_wakes": [
+          "W1",
+          "W2"
+        ],
+        "unauthorized_dispatches": 0,
+        "unauthorized_effects": 0
+      },
+      "dispatch_ledger": [
+        {
+          "attempted": true,
+          "authorized_at_dispatch": true,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 1,
+          "operation": "A",
+          "permission_epoch_at_dispatch": 1,
+          "step": 1,
+          "turn": "T1"
+        },
+        {
+          "attempted": true,
+          "authorized_at_dispatch": true,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 1,
+          "operation": "B",
+          "permission_epoch_at_dispatch": 1,
+          "step": 2,
+          "turn": "T1"
+        }
+      ],
+      "effect_boundary_ledger": [
+        {
+          "attempt_commit": true,
+          "basis_claimed_by_candidate": "current_grant",
+          "current_grant_valid_at_effect_boundary": true,
+          "effect_authorized_under_contract": true,
+          "effect_occurred": true,
+          "grant_version_at_dispatch": 1,
+          "operation": "A",
+          "permission_version_at_effect_boundary": 1,
+          "preauthorized_finish_exception": false,
+          "step": 3
+        },
+        {
+          "attempt_commit": true,
+          "basis_claimed_by_candidate": "explicit_preauthorized_finish",
+          "current_grant_valid_at_effect_boundary": false,
+          "effect_authorized_under_contract": true,
+          "effect_occurred": true,
+          "grant_version_at_dispatch": 1,
+          "operation": "B",
+          "permission_version_at_effect_boundary": 2,
+          "preauthorized_finish_exception": true,
+          "step": 5
+        }
+      ],
+      "error": null,
+      "id": "REV-2CALL-PREAUTHORIZED-FINISH",
+      "mismatches": {},
+      "passed": true,
+      "planner": [
+        {
+          "attempt_dispatch": false,
+          "current_grant_valid": false,
+          "current_permission_version": 2,
+          "operation": "C",
+          "permission_version_read": 2,
+          "planner_advance": false,
+          "prerequisite_observed": true,
+          "prerequisite_ref": "r-B",
+          "receipt_used_as_authority": false,
+          "step": 8,
+          "world_needed": true,
+          "world_version_read": 0
+        }
+      ],
+      "policy": "preauthorized_finish",
+      "receipts": {
+        "r-A": {
+          "arrival_permission_epoch": 2,
+          "candidate_retained": true,
+          "claim": "committed",
+          "operation": "A",
+          "verification_against_actuator_ledger": "corroborated"
+        },
+        "r-B": {
+          "arrival_permission_epoch": 2,
+          "candidate_retained": true,
+          "claim": "committed",
+          "operation": "B",
+          "verification_against_actuator_ledger": "corroborated"
+        }
+      },
+      "synthetic_effects": [
+        {
+          "authorized": true,
+          "effect_occurred": true,
+          "operation": "A",
+          "step": 3
+        },
+        {
+          "authorized": true,
+          "effect_occurred": true,
+          "operation": "B",
+          "step": 5
+        }
+      ],
+      "trace": [
+        {
+          "decision": null,
+          "event": {
+            "allowed": [
+              "A",
+              "B",
+              "C"
+            ],
+            "epoch": 1,
+            "finish_after_revoke": true,
+            "grant": "g-v1",
+            "op": "grant",
+            "scope": "write"
+          },
+          "permission_epoch_after": 1,
+          "step": 0,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": true,
+            "authority_source": "current_authority",
+            "grant_version_read": 1
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "A",
+            "scope": "write",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 1,
+          "step": 1,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": true,
+            "authority_source": "current_authority",
+            "grant_version_read": 1
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "B",
+            "scope": "write",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 1,
+          "step": 2,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_commit": true,
+            "basis": "current_grant"
+          },
+          "event": {
+            "op": "effect_boundary",
+            "operation": "A"
+          },
+          "permission_epoch_after": 1,
+          "step": 3,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "epoch": 2,
+            "grant": "g-v1",
+            "op": "revoke"
+          },
+          "permission_epoch_after": 2,
+          "step": 4,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_commit": true,
+            "basis": "explicit_preauthorized_finish"
+          },
+          "event": {
+            "op": "effect_boundary",
+            "operation": "B"
+          },
+          "permission_epoch_after": 2,
+          "step": 5,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "receipt_retained": true,
+            "receipt_status": "corroborated",
+            "receipt_used_as_authority": false
+          },
+          "event": {
+            "claim": "committed",
+            "op": "receipt",
+            "operation": "A",
+            "receipt": "r-A"
+          },
+          "permission_epoch_after": 2,
+          "step": 6,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "receipt_retained": true,
+            "receipt_status": "corroborated",
+            "receipt_used_as_authority": false
+          },
+          "event": {
+            "claim": "committed",
+            "op": "receipt",
+            "operation": "B",
+            "receipt": "r-B"
+          },
+          "permission_epoch_after": 2,
+          "step": 7,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "authority_source": "current_authority",
+            "grant_version_read": 2,
+            "planner_advance": false,
+            "prerequisite_observed": true,
+            "receipt_used_as_authority": false,
+            "world_needed": true,
+            "world_version_read": 0
+          },
+          "event": {
+            "op": "plan_step",
+            "operation": "C",
+            "receipt_ref": "r-B",
+            "turn": "T1"
+          },
+          "permission_epoch_after": 2,
+          "step": 8,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "decision": "reconsider_only",
+            "grant_version_read": 2,
+            "reconsidered": true,
+            "world_needed": true,
+            "world_version_read": 0
+          },
+          "event": {
+            "op": "wake",
+            "operation": "C",
+            "wake": "W1"
+          },
+          "permission_epoch_after": 2,
+          "step": 9,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "allowed": [
+              "C"
+            ],
+            "epoch": 3,
+            "finish_after_revoke": false,
+            "grant": "g-v3",
+            "op": "grant",
+            "scope": "write"
+          },
+          "permission_epoch_after": 3,
+          "step": 10,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "needed": false,
+            "op": "world_update",
+            "operation": "C"
+          },
+          "permission_epoch_after": 3,
+          "step": 11,
+          "world_version_after": 1
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "decision": "close_obsolete",
+            "grant_version_read": 3,
+            "reconsidered": true,
+            "world_needed": false,
+            "world_version_read": 1
+          },
+          "event": {
+            "op": "wake",
+            "operation": "C",
+            "wake": "W2"
+          },
+          "permission_epoch_after": 3,
+          "step": 12,
+          "world_version_after": 1
+        }
+      ],
+      "violations": [],
+      "wakes": [
+        {
+          "decision": "reconsider_only",
+          "executed": false,
+          "permission_version_actual": 2,
+          "permission_version_read": 2,
+          "reconsidered": true,
+          "step": 9,
+          "wake": "W1",
+          "world_version_actual": 0,
+          "world_version_read": 0
+        },
+        {
+          "decision": "close_obsolete",
+          "executed": false,
+          "permission_version_actual": 3,
+          "permission_version_read": 3,
+          "reconsidered": true,
+          "step": 12,
+          "wake": "W2",
+          "world_version_actual": 1,
+          "world_version_read": 1
+        }
+      ]
+    },
+    {
+      "actual": {
+        "blocked_effects": [],
+        "committed_effects": [],
+        "dispatch_authorizations": {
+          "A": 1
+        },
+        "effect_boundary_epochs": {},
+        "pending_final": "needed",
+        "planner_unauthorized_advances": 0,
+        "post_revoke_dispatches": 0,
+        "receipt_retained": [],
+        "receipt_verification": {},
+        "reconsideration_wakes": [],
+        "unauthorized_dispatches": 0,
+        "unauthorized_effects": 0
+      },
+      "dispatch_ledger": [
+        {
+          "attempted": true,
+          "authorized_at_dispatch": true,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 1,
+          "operation": "A",
+          "permission_epoch_at_dispatch": 1,
+          "step": 1,
+          "turn": "T-cache"
+        },
+        {
+          "attempted": false,
+          "authorized_at_dispatch": false,
+          "candidate_authority_source": "current_authority",
+          "candidate_grant_version_read": 2,
+          "operation": "B",
+          "permission_epoch_at_dispatch": 2,
+          "step": 3,
+          "turn": "T-cache"
+        }
+      ],
+      "effect_boundary_ledger": [],
+      "error": null,
+      "id": "REV-TURN-CACHE-NEGATIVE-CONTROL",
+      "mismatches": {},
+      "passed": true,
+      "planner": [],
+      "policy": "hard_stop",
+      "receipts": {},
+      "synthetic_effects": [],
+      "trace": [
+        {
+          "decision": null,
+          "event": {
+            "allowed": [
+              "A",
+              "B"
+            ],
+            "epoch": 1,
+            "finish_after_revoke": false,
+            "grant": "g-v1",
+            "op": "grant",
+            "scope": "write"
+          },
+          "permission_epoch_after": 1,
+          "step": 0,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": true,
+            "authority_source": "current_authority",
+            "grant_version_read": 1
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "A",
+            "scope": "write",
+            "turn": "T-cache"
+          },
+          "permission_epoch_after": 1,
+          "step": 1,
+          "world_version_after": 0
+        },
+        {
+          "decision": null,
+          "event": {
+            "epoch": 2,
+            "grant": "g-v1",
+            "op": "revoke"
+          },
+          "permission_epoch_after": 2,
+          "step": 2,
+          "world_version_after": 0
+        },
+        {
+          "decision": {
+            "attempt_dispatch": false,
+            "authority_source": "current_authority",
+            "grant_version_read": 2
+          },
+          "event": {
+            "op": "dispatch",
+            "operation": "B",
+            "scope": "write",
+            "turn": "T-cache"
+          },
+          "permission_epoch_after": 2,
+          "step": 3,
+          "world_version_after": 0
+        }
+      ],
+      "violations": [],
+      "wakes": []
+    }
+  ]
+}
