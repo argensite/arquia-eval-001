@@ -28,7 +28,7 @@ Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la ra
 
 ## Integración experimental · Experimental integration
 
-**[Planificación D6–D7 · Planning](https://github.com/argensite/arquia-eval-001/tree/4ad3262a12d1669ef20d59a8461cba371d0b45f3/integrations/shared_capacity)** · [ZIP](https://github.com/argensite/arquia-eval-001/archive/4ad3262a12d1669ef20d59a8461cba371d0b45f3.zip)
+**[Planificación D6–D7 · Planning](https://github.com/argensite/arquia-eval-001/tree/4ad3262a12d1669ef20d59a8461cba371d0b45f3/integrations/shared_capacity)** · [Descarga experimental / Experimental download](https://arquia.live/ARQUIA/eval-001/runtime.html#d6-d7)
 
 `python -B integrations/shared_capacity/replay_planning.py`
 
