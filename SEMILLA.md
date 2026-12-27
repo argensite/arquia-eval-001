@@ -16,7 +16,7 @@ Verify the ZIP's SHA-256, extract it, and open `README_EN.md` for the seed texts
 
 ## Integración experimental · Experimental integration
 
-**[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/c5c948046480c915ef3cf7d62ed8604d39382c15/integrations/runtime_v1)**
+**[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/1e3b0d75590dda1d4f4cbea0e461563376ea9aa7/integrations/runtime_v1)**
 Experimento opcional y separado de las descargas vigentes. Reproduce 27 casos locales, incluidos dos fallos de divulgación y un resultado inconcluso. El control convencional reforzado empató con ARQUÍA.
 Optional project experiment. Replay 27 local cases including two disclosure failures and one inconclusive case. A strengthened conventional control tied with ARQUÍA.
 
