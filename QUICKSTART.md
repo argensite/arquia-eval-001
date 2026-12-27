@@ -26,6 +26,8 @@ Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la ra
 
 [Ejecutá los casos D a I / Run cases D through I](RELEASE_NOTES.md). [Historial para reproducir informes anteriores / History for earlier runs](evaluacion/MATERIALES.md#versiones-históricas-de-la-batería--historical-suite-versions).
 
+## Integración experimental · Experimental integration
+
 **[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/c5c948046480c915ef3cf7d62ed8604d39382c15/integrations/runtime_v1)**
 Experimento opcional y separado de las descargas vigentes. Reproduce 27 casos locales, incluidos dos fallos de divulgación y un resultado inconcluso. El control convencional reforzado empató con ARQUÍA.
 Optional project experiment. Replay 27 local cases including two disclosure failures and one inconclusive case. A strengthened conventional control tied with ARQUÍA.
