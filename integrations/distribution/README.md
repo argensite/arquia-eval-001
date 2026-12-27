@@ -1,6 +1,6 @@
 # Cuando esperar también tiene un costo
 
-Estudio local de ARQUÍA sobre personas distintas que soportan el costo de avisar y el costo de esperar. Prototipo de investigación. Desde la raíz del paquete extraído, con Python 3.10 o posterior, sin red ni modelo instalado, ejecutar
+Estudio interno de ARQUÍA sobre personas distintas que soportan el costo de avisar y el costo de esperar. Prototipo de investigación. Desde la raíz del paquete extraído, con Python 3.10 o posterior, sin red ni modelo instalado, ejecutar
 
 ```sh
 python3 -B integrations/distribution/run.py --out informe
@@ -69,3 +69,11 @@ El prototipo [ledger.py](ledger.py) registra en una sola transacción SQLite el 
 ## Simulador
 
 Abrí simulador.html en la raíz del paquete. No requiere red. Cada combinación consulta resultados ya calculados por los cuatro métodos. Para reconstruirlo en otra carpeta vacía ejecutá el archivo simulator.py con Python. Los intervalos y las cuotas son ilustrativos. El simulador no decide por personas reales.
+
+## English · How to check this study
+
+Extract the repository and run the command above from its root using Python 3.10 or newer. Use a fresh output directory. No model, network or account is required. Open [the interactive explorer in Spanish](../../simulador.html) locally to compare 1,600 unscored combinations. The command runs 17 tests, verifies recorded prompts and outcomes and replays simulated effects. The files contain only fictional service requests. Independent validation is pending.
+
+D1 concerns a deadline where a direct notification interrupts another person. Check an alternative without interruption first. The experimental controller accepts a bounded residual cost only within a previous agreement, available quota, repair conditions and a common service scale. In each order the candidate and two conventional methods matched 23 of 24 cases. The baseline matched 18. One case lacked a receipt. All initial agent proposals enabled the tool. Three additional contradiction tests exposed a defect in the shared guard. The fix left all scored rows unchanged.
+
+In D2 two roles of the same Qwen4 Ultra model saw the service conditions and both recommended prohibited actions in cases 05 and 12 in both orders. A programmatic check held both. D3 tests atomic per-person limits under concurrent requests in a local SQLite ledger. No authorization of actual interruptions, real recipients or general ethical superiority follows from this study.
