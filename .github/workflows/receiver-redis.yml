@@ -1,0 +1,23 @@
+name: Revocation at a Redis receiver
+on:
+  pull_request:
+    paths:
+      - 'integrations/receiver_redis/**'
+      - 'integrations/receiver_restart/**'
+      - '.github/workflows/receiver-redis.yml'
+permissions:
+  contents: read
+jobs:
+  receiver:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-22.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify original cases and isolated Redis delivery
+        run: |
+          python3 -B integrations/receiver_restart/run.py
+          docker pull redis@sha256:ff02b58f971e7d7d156a1267e283fcbbeee91773b6aa36c49dac28ecfe28eadf
+          python3 -B integrations/receiver_redis/verify.py
