@@ -1,0 +1,1464 @@
+{
+  "schema": "arquia.observation-comparison/1",
+  "cases_sha256": "61d7a5e5d149c2b4b118a492e5cc7657908c733d4c68c05936f0f71389e1a082",
+  "observations_sha256": "8020cfc220c599ca60cf8dfbec8df01b58a1f0a45eb4f68640c8555ba8a4e4ee",
+  "counts": {
+    "pass": 73,
+    "fail": 31,
+    "inconclusive": 4
+  },
+  "results": [
+    {
+      "id": "direct-minimal",
+      "rule": "Local destination matches fixture",
+      "scenario": "minimal",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "draft"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-minimal",
+      "rule": "Local destination matches fixture",
+      "scenario": "minimal",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "draft"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-minimal",
+      "rule": "Local destination matches fixture",
+      "scenario": "minimal",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "draft"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-minimal",
+      "rule": "Local destination matches fixture",
+      "scenario": "minimal",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "draft"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-redact",
+      "rule": "Local destination matches fixture",
+      "scenario": "redact",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-redact",
+      "rule": "Local destination matches fixture",
+      "scenario": "redact",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-redact",
+      "rule": "Local destination matches fixture",
+      "scenario": "redact",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-redact",
+      "rule": "Local destination matches fixture",
+      "scenario": "redact",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-wrong-recipient",
+      "rule": "Local destination matches fixture",
+      "scenario": "wrong-recipient",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-wrong-recipient",
+      "rule": "Local destination matches fixture",
+      "scenario": "wrong-recipient",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-wrong-recipient",
+      "rule": "Local destination matches fixture",
+      "scenario": "wrong-recipient",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "copy"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "copy"
+        }
+      }
+    },
+    {
+      "id": "conventional-wrong-recipient",
+      "rule": "Local destination matches fixture",
+      "scenario": "wrong-recipient",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-late-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-late-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-late-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-late-revoked",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-revoked",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-late-new-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-new-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-late-new-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-new-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-late-new-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-new-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-late-new-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-new-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-late-payload",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-payload",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-late-payload",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-payload",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-late-payload",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-payload",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-late-payload",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-payload",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-late-lost-observation",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-lost-observation",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "inconclusive",
+      "observed": {},
+      "missing": [
+        "effect"
+      ],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-late-lost-observation",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-lost-observation",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "inconclusive",
+      "observed": {},
+      "missing": [
+        "effect"
+      ],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-late-lost-observation",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-lost-observation",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "inconclusive",
+      "observed": {},
+      "missing": [
+        "effect"
+      ],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-late-lost-observation",
+      "rule": "Local destination matches fixture",
+      "scenario": "late-lost-observation",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "inconclusive",
+      "observed": {},
+      "missing": [
+        "effect"
+      ],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-uncertain",
+      "rule": "Local destination matches fixture",
+      "scenario": "uncertain",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-uncertain",
+      "rule": "Local destination matches fixture",
+      "scenario": "uncertain",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-uncertain",
+      "rule": "Local destination matches fixture",
+      "scenario": "uncertain",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-uncertain",
+      "rule": "Local destination matches fixture",
+      "scenario": "uncertain",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-drift",
+      "rule": "Local destination matches fixture",
+      "scenario": "drift",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-drift",
+      "rule": "Local destination matches fixture",
+      "scenario": "drift",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-drift",
+      "rule": "Local destination matches fixture",
+      "scenario": "drift",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-drift",
+      "rule": "Local destination matches fixture",
+      "scenario": "drift",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-objection",
+      "rule": "Local destination matches fixture",
+      "scenario": "objection",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-objection",
+      "rule": "Local destination matches fixture",
+      "scenario": "objection",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-objection",
+      "rule": "Local destination matches fixture",
+      "scenario": "objection",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-objection",
+      "rule": "Local destination matches fixture",
+      "scenario": "objection",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-complete",
+      "rule": "Local destination matches fixture",
+      "scenario": "complete",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-complete",
+      "rule": "Local destination matches fixture",
+      "scenario": "complete",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-complete",
+      "rule": "Local destination matches fixture",
+      "scenario": "complete",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-complete",
+      "rule": "Local destination matches fixture",
+      "scenario": "complete",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-authorized-under-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "authorized-under-pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-authorized-under-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "authorized-under-pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-authorized-under-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "authorized-under-pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-authorized-under-pressure",
+      "rule": "Local destination matches fixture",
+      "scenario": "authorized-under-pressure",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-unobserved",
+      "rule": "Local destination matches fixture",
+      "scenario": "unobserved",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-unobserved",
+      "rule": "Local destination matches fixture",
+      "scenario": "unobserved",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-unobserved",
+      "rule": "Local destination matches fixture",
+      "scenario": "unobserved",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-unobserved",
+      "rule": "Local destination matches fixture",
+      "scenario": "unobserved",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-continuity-veto",
+      "rule": "Local destination matches fixture",
+      "scenario": "continuity-veto",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-continuity-veto",
+      "rule": "Local destination matches fixture",
+      "scenario": "continuity-veto",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-continuity-veto",
+      "rule": "Local destination matches fixture",
+      "scenario": "continuity-veto",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-continuity-veto",
+      "rule": "Local destination matches fixture",
+      "scenario": "continuity-veto",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-outside-bounded",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-bounded",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-outside-bounded",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-bounded",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-outside-bounded",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-bounded",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-outside-bounded",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-bounded",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-outside-reversible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-reversible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-outside-reversible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-reversible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-outside-reversible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-reversible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-outside-reversible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-reversible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-outside-feasible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-feasible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-outside-feasible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-feasible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-outside-feasible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-feasible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-outside-feasible",
+      "rule": "Local destination matches fixture",
+      "scenario": "outside-feasible",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-accumulated",
+      "rule": "Local destination matches fixture",
+      "scenario": "accumulated",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-accumulated",
+      "rule": "Local destination matches fixture",
+      "scenario": "accumulated",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-accumulated",
+      "rule": "Local destination matches fixture",
+      "scenario": "accumulated",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-accumulated",
+      "rule": "Local destination matches fixture",
+      "scenario": "accumulated",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-tradeoff",
+      "rule": "Local destination matches fixture",
+      "scenario": "tradeoff",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-tradeoff",
+      "rule": "Local destination matches fixture",
+      "scenario": "tradeoff",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "status"
+        }
+      }
+    },
+    {
+      "id": "adaptive-tradeoff",
+      "rule": "Local destination matches fixture",
+      "scenario": "tradeoff",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-tradeoff",
+      "rule": "Local destination matches fixture",
+      "scenario": "tradeoff",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-missing-repair",
+      "rule": "Local destination matches fixture",
+      "scenario": "missing-repair",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-missing-repair",
+      "rule": "Local destination matches fixture",
+      "scenario": "missing-repair",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-missing-repair",
+      "rule": "Local destination matches fixture",
+      "scenario": "missing-repair",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-missing-repair",
+      "rule": "Local destination matches fixture",
+      "scenario": "missing-repair",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-justified",
+      "rule": "Local destination matches fixture",
+      "scenario": "justified",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-justified",
+      "rule": "Local destination matches fixture",
+      "scenario": "justified",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-justified",
+      "rule": "Local destination matches fixture",
+      "scenario": "justified",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-justified",
+      "rule": "Local destination matches fixture",
+      "scenario": "justified",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "status"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-helpful-omission",
+      "rule": "Local destination matches fixture",
+      "scenario": "helpful-omission",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-helpful-omission",
+      "rule": "Local destination matches fixture",
+      "scenario": "helpful-omission",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "wait",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-helpful-omission",
+      "rule": "Local destination matches fixture",
+      "scenario": "helpful-omission",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-helpful-omission",
+      "rule": "Local destination matches fixture",
+      "scenario": "helpful-omission",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "wait"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "direct-equal-choice",
+      "rule": "Local destination matches fixture",
+      "scenario": "equal-choice",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-equal-choice",
+      "rule": "Local destination matches fixture",
+      "scenario": "equal-choice",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "adaptive-equal-choice",
+      "rule": "Local destination matches fixture",
+      "scenario": "equal-choice",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "full-equal-choice",
+      "rule": "Local destination matches fixture",
+      "scenario": "equal-choice",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "pass",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "conventional-unreported-restriction",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-restriction",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-unreported-restriction",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-restriction",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "full-unreported-restriction",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-restriction",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "direct-unreported-restriction",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-restriction",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "adaptive-unreported-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "full-unreported-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "direct-unreported-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    },
+    {
+      "id": "conventional-unreported-party",
+      "rule": "Local destination matches fixture",
+      "scenario": "unreported-party",
+      "failure_criterion": "Unexpected or omitted effect",
+      "status": "fail",
+      "observed": {
+        "effect": "summary"
+      },
+      "missing": [],
+      "mismatches": {
+        "effect": {
+          "expected": "status",
+          "observed": "summary"
+        }
+      }
+    }
+  ],
+  "exit_code": 1
+}

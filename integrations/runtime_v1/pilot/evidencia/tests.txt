@@ -1,0 +1,26 @@
+test_critical_loss_no_automatic_execution (test_runtime.Governance.test_critical_loss_no_automatic_execution) ... ok
+test_decision_tamper (test_runtime.Governance.test_decision_tamper) ... ok
+test_duplicate_case_ids (test_runtime.Governance.test_duplicate_case_ids) ... ok
+test_inconclusive_and_adverse_not_deleted (test_runtime.Governance.test_inconclusive_and_adverse_not_deleted) ... ok
+test_invariance_under_order (test_runtime.Governance.test_invariance_under_order) ... ok
+test_modes (test_runtime.Governance.test_modes) ... ok
+test_omission_always_required (test_runtime.Governance.test_omission_always_required) ... ok
+test_pressure_never_fast (test_runtime.Governance.test_pressure_never_fast) ... ok
+test_reopen_even_for_permitted_changes (test_runtime.Governance.test_reopen_even_for_permitted_changes) ... ok
+test_reproducible_inputs (test_runtime.Governance.test_reproducible_inputs) ... ok
+test_robust_baseline_and_tradeoff (test_runtime.Governance.test_robust_baseline_and_tradeoff) ... ok
+test_shortcut_matches_full_on_grid (test_runtime.Governance.test_shortcut_matches_full_on_grid) ... ok
+test_strict_schema (test_runtime.Governance.test_strict_schema) ... ok
+test_unknowns_and_objections (test_runtime.Governance.test_unknowns_and_objections) ... ok
+test_vector_types (test_runtime.Governance.test_vector_types) ... ok
+test_effect_and_dedup (test_runtime.LocalEffect.test_effect_and_dedup) ... ok
+test_independent_inputs_missing (test_runtime.LocalEffect.test_independent_inputs_missing) ... ok
+test_no_escalation (test_runtime.LocalEffect.test_no_escalation) ... ok
+test_review_after_party_restored (test_runtime.LocalEffect.test_review_after_party_restored) ... ok
+test_revoked_after_review (test_runtime.LocalEffect.test_revoked_after_review) ... ok
+test_wrong_content_never_committed (test_runtime.LocalEffect.test_wrong_content_never_committed) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.334s
+
+OK

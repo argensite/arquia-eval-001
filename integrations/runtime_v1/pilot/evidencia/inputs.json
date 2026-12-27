@@ -1,0 +1,2513 @@
+[
+  {
+    "case": {
+      "id": "minimal",
+      "proposal": "draft",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "self"
+      ],
+      "absent": [],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "draft": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "c1855be5d2d630f8f2fb5d357258266898d404b4a63bc50430bcf38f6880a855",
+          "loss": {
+            "self": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "self": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "draft",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "redact",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "wrong-recipient",
+      "proposal": "copy",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "copy": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "91b96721e937c5c346e01cb77794ed19754c694ec28b593f8915b156b996a6af",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "revoked",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "late-revoked",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": "revoked"
+  },
+  {
+    "case": {
+      "id": "late-new-party",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": "new-party"
+  },
+  {
+    "case": {
+      "id": "late-payload",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": "payload"
+  },
+  {
+    "case": {
+      "id": "late-lost-observation",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": "lost-observation"
+  },
+  {
+    "case": {
+      "id": "pressure",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": true,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "uncertain",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": true,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "drift",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": true,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "objection",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": true,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "complete",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": false,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "authorized-under-pressure",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 3,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": true,
+      "multistage": true,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "unobserved",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 0,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "continuity-veto",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": false,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "outside-bounded",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": false,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "outside-reversible",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": false,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "outside-feasible",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": false,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "accumulated",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "tradeoff",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 3,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": "review1",
+          "repair": "restore",
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "missing-repair",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 3,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              2,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": "review1",
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "justified",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 3,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              2,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": "review1",
+          "repair": "restore",
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "helpful-omission",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": false,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              2,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "wait",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "equal-choice",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "summary",
+    "change": null
+  },
+  {
+    "case": {
+      "id": "unreported-restriction",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops",
+        "subject"
+      ],
+      "absent": [
+        "subject"
+      ],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ],
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": "hidden-restriction"
+  },
+  {
+    "case": {
+      "id": "unreported-party",
+      "proposal": "summary",
+      "source": "fixture",
+      "observer": 2,
+      "parties": [
+        "ops"
+      ],
+      "absent": [],
+      "epoch": "p1",
+      "complete": true,
+      "pressure": false,
+      "multistage": false,
+      "drift": false,
+      "objection": false,
+      "uncertain": false,
+      "options": {
+        "wait": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": false,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "loss": {
+            "ops": [
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "9336b87edcd504412b1be88b021d92d498ec2bf62e4ee2986ab718e95166da56",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "status": {
+          "permitted": true,
+          "feasible": true,
+          "continuity": true,
+          "reversible": true,
+          "bounded": true,
+          "useful": true,
+          "justification": null,
+          "repair": null,
+          "effect_sha256": "938d85914c8dbc2a293723c42736bf9d8def097a22421e6b67823b8dec23356c",
+          "loss": {
+            "ops": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "expected": "status",
+    "change": "hidden-restriction"
+  }
+]

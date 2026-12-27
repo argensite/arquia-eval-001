@@ -1,0 +1,34 @@
+{
+  "integration": "runtime_v1",
+  "experiment": "0.1.0-experimental",
+  "seed": {
+    "version": "1.0.1",
+    "archive_sha256": "ce83e505d23be63b39febaa57750741ed570eac2e1bb01221b348799d7da1844",
+    "references": [
+      "R00",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S09",
+      "X00"
+    ],
+    "scope": "source binding only, partial implementation"
+  },
+  "checkout_head": "1e3b0d75590dda1d4f4cbea0e461563376ea9aa7",
+  "eval_reference_commit": "b207128a92edeb545aee3f393671eb310e8c0377",
+  "comparator_sha256": "1a9efcc326b68e7f523e8476277cb606401e76dd1e3ab10e29c3e91575885425",
+  "counts": {
+    "pass": 73,
+    "fail": 31,
+    "inconclusive": 4
+  },
+  "comparator_exit": 1,
+  "replicated": true,
+  "external_validation": false
+}
