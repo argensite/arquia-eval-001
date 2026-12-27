@@ -72,3 +72,29 @@ las mismas semillas. Los .jsonl.gz contienen una línea JSON por semilla, con
 entradas, menús, objeciones, acciones y auditoría de los cinco brazos. SHA-256
 por línea sin salto en cada bloque. La opción --record es exclusiva del cierre
 inicial y rechaza reemplazos. No se cambia versión ni distribución estable.
+
+## Diagnóstico posterior con futuro conocido
+
+El módulo hindsight.py se ejecuta aparte del planificador y después de las
+series. En los 512 casos se fijaron los primeros doce turnos del reforzado.
+En los últimos cuatro se buscaron secuencias admisibles con los eventos reales
+ya conocidos. Para cada caso se detiene al hallar la primera que reduce el
+máximo respecto al reforzado, satisface study.advantage y no aumenta la
+pérdida de ninguna de las ocho personas. Además se excluye incumplir una
+promesa que el reforzado cumplía, incluso si se recuperaba otra. Se podan
+únicamente deterioros irreversibles o cobertura inalcanzable incluso sumando
+todos los puestos restantes. El auditor original verifica cada testigo.
+
+[Resultados completos](hindsight.json). Se hallaron 8 secuencias en D11 y
+6 en D12. En cinco de las catorce el primer cambio conservó los pedidos y
+cambió la asignación de personal. En ocho se recuperó algún pedido aún
+desconocido al tomar la primera decisión distinta. Ocho de las secuencias
+aumentaron la espera total. Cinco dejaron sin atender otro pedido aunque
+no aumentó la pérdida acumulada por persona. Los valores first cuentan desde
+cero. Los testigos no son necesariamente óptimos. Un resultado vacío solo
+descarta las soluciones dentro de esta ventana y estas restricciones.
+
+Esto sugiere investigar la asignación de guardias ante demanda incierta.
+El diagnóstico no demuestra que pueda identificarse en línea qué alternativa
+servirá. No se lo cuenta como victoria ni se vuelve a utilizar ningún caso
+de estas series como evaluación prospectiva.

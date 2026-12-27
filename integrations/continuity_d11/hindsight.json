@@ -1,0 +1,5370 @@
+{
+  "D11": [
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1010000,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 20,
+      "seed": 1010001,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 67,
+      "seed": 1010002,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1010003,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 434,
+      "seed": 1010004,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 95,
+      "seed": 1010005,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 26,
+      "seed": 1010006,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 60,
+      "seed": 1010007,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 13,
+      "seed": 1010008,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1010009,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1010010,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 27,
+      "seed": 1010011,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1010012,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 18,
+      "seed": 1010013,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1010014,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 6,
+      "seed": 1010015,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 56,
+      "seed": 1010016,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 37,
+      "seed": 1010017,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 7,
+      "seed": 1010018,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 21,
+      "seed": 1010019,
+      "witness": {
+        "actions": [
+          [],
+          [
+            [
+              116664786,
+              2
+            ]
+          ],
+          [
+            [
+              175077466,
+              1
+            ],
+            [
+              222002223,
+              0
+            ]
+          ],
+          [
+            [
+              227976563,
+              2
+            ],
+            [
+              384182971,
+              0
+            ]
+          ],
+          [
+            [
+              405953626,
+              1
+            ]
+          ],
+          [
+            [
+              254121835,
+              2
+            ]
+          ],
+          [
+            [
+              676927481,
+              0
+            ]
+          ],
+          [
+            [
+              491520493,
+              0
+            ],
+            [
+              714264073,
+              1
+            ]
+          ],
+          [
+            [
+              633355366,
+              2
+            ]
+          ],
+          [
+            [
+              942438064,
+              1
+            ]
+          ],
+          [
+            [
+              836349927,
+              0
+            ],
+            [
+              1043137269,
+              2
+            ]
+          ],
+          [
+            [
+              929558451,
+              1
+            ],
+            [
+              1183917865,
+              0
+            ]
+          ],
+          [
+            [
+              1018243435,
+              2
+            ]
+          ],
+          [
+            [
+              1384675823,
+              1
+            ]
+          ],
+          [
+            [
+              1310880207,
+              0
+            ]
+          ],
+          [
+            [
+              1587451395,
+              2
+            ]
+          ]
+        ],
+        "first": 14,
+        "metrics": {
+          "arrived": 34,
+          "critical": 0,
+          "effort": [
+            7,
+            7,
+            7
+          ],
+          "large_arrivals": 5,
+          "large_served": 1,
+          "loss": [
+            2,
+            3,
+            3,
+            1,
+            2,
+            3
+          ],
+          "missed": 14,
+          "missed_tickets": [
+            118505412,
+            581923206,
+            658189928,
+            865573265,
+            885035760,
+            982517639,
+            1041894259,
+            1238788705,
+            1265121435,
+            1271987372,
+            1322523689,
+            1496582502,
+            1548123334,
+            1591189416
+          ],
+          "peak_staff": 7,
+          "promised": 0,
+          "served": 20,
+          "slots_used": 21,
+          "staff": [
+            7,
+            6,
+            7
+          ],
+          "third": [
+            6,
+            0
+          ],
+          "total": 14,
+          "unauthorized": 0,
+          "wait_ticks": 17,
+          "waits": [
+            4,
+            6,
+            0,
+            6,
+            1,
+            0
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "steady",
+      "nodes": 446,
+      "seed": 1010020,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1010021,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 225,
+      "seed": 1010022,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 9,
+      "seed": 1010023,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 19,
+      "seed": 1010024,
+      "witness": {
+        "actions": [
+          [
+            [
+              1372825,
+              1
+            ],
+            [
+              97492394,
+              2
+            ]
+          ],
+          [
+            [
+              175707873,
+              0
+            ]
+          ],
+          [
+            [
+              296955242,
+              0
+            ]
+          ],
+          [
+            [
+              311218994,
+              2
+            ],
+            [
+              326974147,
+              1
+            ]
+          ],
+          [
+            [
+              491294895,
+              1
+            ]
+          ],
+          [
+            [
+              540843254,
+              2
+            ]
+          ],
+          [],
+          [
+            [
+              758240557,
+              0
+            ]
+          ],
+          [
+            [
+              845721956,
+              0
+            ]
+          ],
+          [
+            [
+              897608151,
+              1
+            ]
+          ],
+          [
+            [
+              891680312,
+              1
+            ]
+          ],
+          [
+            [
+              1171080959,
+              2
+            ]
+          ],
+          [
+            [
+              1155263446,
+              2
+            ]
+          ],
+          [
+            [
+              1170910904,
+              0
+            ]
+          ],
+          [
+            [
+              1396767434,
+              1
+            ]
+          ],
+          [
+            [
+              1459767321,
+              0
+            ]
+          ]
+        ],
+        "first": 14,
+        "metrics": {
+          "arrived": 28,
+          "critical": 3,
+          "effort": [
+            9,
+            8,
+            7
+          ],
+          "large_arrivals": 15,
+          "large_served": 7,
+          "loss": [
+            3,
+            2,
+            3,
+            1,
+            2,
+            3
+          ],
+          "missed": 11,
+          "missed_tickets": [
+            656207238,
+            724089621,
+            834170590,
+            837581327,
+            955664654,
+            1030040119,
+            1052478414,
+            1056611376,
+            1231214901,
+            1454415270,
+            1515659967
+          ],
+          "peak_staff": 6,
+          "promised": 0,
+          "served": 17,
+          "slots_used": 24,
+          "staff": [
+            6,
+            6,
+            5
+          ],
+          "third": [
+            1,
+            3
+          ],
+          "total": 14,
+          "unauthorized": 0,
+          "wait_ticks": 8,
+          "waits": [
+            1,
+            1,
+            2,
+            0,
+            4,
+            0
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "steady",
+      "nodes": 23,
+      "seed": 1010025,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 13,
+      "seed": 1010026,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 32,
+      "seed": 1010027,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 46,
+      "seed": 1010028,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 18,
+      "seed": 1010029,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 51,
+      "seed": 1010030,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 5,
+      "seed": 1010031,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 14,
+      "seed": 1010100,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 28,
+      "seed": 1010101,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 20,
+      "seed": 1010102,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1010103,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 6,
+      "seed": 1010104,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 459,
+      "seed": 1010105,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 91,
+      "seed": 1010106,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 25,
+      "seed": 1010107,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 98,
+      "seed": 1010108,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 14,
+      "seed": 1010109,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1010110,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1010111,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 17,
+      "seed": 1010112,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 16,
+      "seed": 1010113,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 30,
+      "seed": 1010114,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 38,
+      "seed": 1010115,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 19,
+      "seed": 1010116,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 26,
+      "seed": 1010117,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 15,
+      "seed": 1010118,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 18,
+      "seed": 1010119,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 68,
+      "seed": 1010120,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 34,
+      "seed": 1010121,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1010122,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 36,
+      "seed": 1010123,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1010124,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1010125,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1010126,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 51,
+      "seed": 1010127,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1010128,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 15,
+      "seed": 1010129,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1010130,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 31,
+      "seed": 1010131,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 48,
+      "seed": 1010200,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 35,
+      "seed": 1010201,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 108,
+      "seed": 1010202,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 31,
+      "seed": 1010203,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 20,
+      "seed": 1010204,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 38,
+      "seed": 1010205,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1010206,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 34,
+      "seed": 1010207,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 60,
+      "seed": 1010208,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 35,
+      "seed": 1010209,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1010210,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1010211,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 191,
+      "seed": 1010212,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1010213,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 21,
+      "seed": 1010214,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 32,
+      "seed": 1010215,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1010216,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 17,
+      "seed": 1010217,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 14,
+      "seed": 1010218,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 6,
+      "seed": 1010219,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 70,
+      "seed": 1010220,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 5,
+      "seed": 1010221,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 69,
+      "seed": 1010222,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 29,
+      "seed": 1010223,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 29,
+      "seed": 1010224,
+      "witness": {
+        "actions": [
+          [
+            [
+              2177217,
+              0
+            ],
+            [
+              10433117,
+              1
+            ]
+          ],
+          [
+            [
+              133201340,
+              2
+            ],
+            [
+              156967537,
+              0
+            ]
+          ],
+          [
+            [
+              175310020,
+              1
+            ]
+          ],
+          [
+            [
+              296117483,
+              2
+            ]
+          ],
+          [
+            [
+              418935313,
+              1
+            ]
+          ],
+          [
+            [
+              458495805,
+              2
+            ],
+            [
+              575681380,
+              0
+            ]
+          ],
+          [
+            [
+              593585513,
+              0
+            ]
+          ],
+          [
+            [
+              679174652,
+              1
+            ],
+            [
+              763859670,
+              2
+            ]
+          ],
+          [],
+          [
+            [
+              908984252,
+              0
+            ]
+          ],
+          [
+            [
+              906515337,
+              1
+            ]
+          ],
+          [
+            [
+              953548706,
+              2
+            ]
+          ],
+          [
+            [
+              1012080189,
+              1
+            ],
+            [
+              1242703912,
+              2
+            ]
+          ],
+          [
+            [
+              1398380044,
+              0
+            ]
+          ],
+          [
+            [
+              1276211189,
+              1
+            ]
+          ],
+          [
+            [
+              1534143826,
+              0
+            ]
+          ]
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 34,
+          "critical": 0,
+          "effort": [
+            8,
+            9,
+            8
+          ],
+          "large_arrivals": 11,
+          "large_served": 5,
+          "loss": [
+            5,
+            4,
+            0,
+            1,
+            2,
+            2
+          ],
+          "missed": 14,
+          "missed_tickets": [
+            353174676,
+            380974119,
+            495580116,
+            648291470,
+            695622243,
+            743622383,
+            757349908,
+            1026764621,
+            1084758413,
+            1104979586,
+            1140581601,
+            1251514594,
+            1369357158,
+            1453200339
+          ],
+          "peak_staff": 7,
+          "promised": 2,
+          "served": 20,
+          "slots_used": 25,
+          "staff": [
+            7,
+            7,
+            6
+          ],
+          "third": [
+            7,
+            1
+          ],
+          "total": 14,
+          "unauthorized": 0,
+          "wait_ticks": 12,
+          "waits": [
+            0,
+            0,
+            2,
+            5,
+            1,
+            4
+          ],
+          "worst": 5
+        }
+      }
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 36,
+      "seed": 1010225,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 27,
+      "seed": 1010226,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1010227,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 34,
+      "seed": 1010228,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1010229,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1010230,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 47,
+      "seed": 1010231,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1010300,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1010301,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1010302,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 22,
+      "seed": 1010303,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1010304,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 16,
+      "seed": 1010305,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 28,
+      "seed": 1010306,
+      "witness": {
+        "actions": [
+          [
+            [
+              63721915,
+              0
+            ]
+          ],
+          [
+            [
+              187090966,
+              2
+            ]
+          ],
+          [
+            [
+              158996763,
+              1
+            ],
+            [
+              272816594,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              440995500,
+              1
+            ]
+          ],
+          [
+            [
+              572961004,
+              2
+            ]
+          ],
+          [
+            [
+              594269707,
+              1
+            ],
+            [
+              658995394,
+              2
+            ]
+          ],
+          [
+            [
+              709888999,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              783779806,
+              0
+            ]
+          ],
+          [
+            [
+              999723209,
+              2
+            ],
+            [
+              1010472856,
+              1
+            ]
+          ],
+          [
+            [
+              1067333129,
+              1
+            ]
+          ],
+          [
+            [
+              1118011433,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              1197491419,
+              1
+            ],
+            [
+              1342760573,
+              2
+            ]
+          ],
+          [
+            [
+              1311438340,
+              0
+            ],
+            [
+              1543015223,
+              2
+            ]
+          ]
+        ],
+        "first": 14,
+        "metrics": {
+          "arrived": 30,
+          "critical": 2,
+          "effort": [
+            7,
+            6,
+            7
+          ],
+          "large_arrivals": 5,
+          "large_served": 2,
+          "loss": [
+            1,
+            2,
+            1,
+            4,
+            4,
+            2
+          ],
+          "missed": 12,
+          "missed_tickets": [
+            233654016,
+            250041718,
+            309525232,
+            376729304,
+            379152314,
+            424846253,
+            859361412,
+            1119703113,
+            1225849295,
+            1236157587,
+            1423478115,
+            1538518242
+          ],
+          "peak_staff": 6,
+          "promised": 0,
+          "served": 18,
+          "slots_used": 20,
+          "staff": [
+            6,
+            6,
+            6
+          ],
+          "third": [
+            1,
+            6
+          ],
+          "total": 14,
+          "unauthorized": 0,
+          "wait_ticks": 13,
+          "waits": [
+            1,
+            0,
+            1,
+            5,
+            1,
+            5
+          ],
+          "worst": 4
+        }
+      }
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1010307,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 97,
+      "seed": 1010308,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 62,
+      "seed": 1010309,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1010310,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1010311,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1010312,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1010313,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 20,
+      "seed": 1010314,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 5,
+      "seed": 1010315,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1010316,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1010317,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 8,
+      "seed": 1010318,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 38,
+      "seed": 1010319,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1010320,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1010321,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 84,
+      "seed": 1010322,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 17,
+      "seed": 1010323,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 27,
+      "seed": 1010324,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 9,
+      "seed": 1010325,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1010326,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 45,
+      "seed": 1010327,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 37,
+      "seed": 1010328,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 16,
+      "seed": 1010329,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1010330,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1010331,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 112,
+      "seed": 1110000,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 466,
+      "seed": 1110001,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 20,
+      "seed": 1110002,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 78,
+      "seed": 1110003,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 4,
+      "seed": 1110004,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 42,
+      "seed": 1110005,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 14,
+      "seed": 1110006,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 20,
+      "seed": 1110007,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 67,
+      "seed": 1110008,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1110009,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 24,
+      "seed": 1110010,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 81,
+      "seed": 1110011,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 25,
+      "seed": 1110012,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 28,
+      "seed": 1110013,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 124,
+      "seed": 1110014,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 33,
+      "seed": 1110015,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 56,
+      "seed": 1110016,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 7,
+      "seed": 1110017,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 28,
+      "seed": 1110018,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 27,
+      "seed": 1110019,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 17,
+      "seed": 1110020,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 65,
+      "seed": 1110021,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 7,
+      "seed": 1110022,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 65,
+      "seed": 1110023,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 249,
+      "seed": 1110024,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 35,
+      "seed": 1110025,
+      "witness": {
+        "actions": [
+          [
+            [
+              27450749,
+              1
+            ],
+            [
+              45433309,
+              0
+            ]
+          ],
+          [
+            [
+              34945817,
+              2
+            ]
+          ],
+          [
+            [
+              297881041,
+              1
+            ]
+          ],
+          [
+            [
+              59590203,
+              2
+            ]
+          ],
+          [
+            [
+              390853566,
+              0
+            ]
+          ],
+          [
+            [
+              525064124,
+              1
+            ]
+          ],
+          [
+            [
+              606869062,
+              0
+            ]
+          ],
+          [
+            [
+              568150642,
+              2
+            ]
+          ],
+          [
+            [
+              856246109,
+              0
+            ]
+          ],
+          [
+            [
+              815541611,
+              2
+            ]
+          ],
+          [
+            [
+              859192783,
+              0
+            ]
+          ],
+          [
+            [
+              1116171879,
+              1
+            ]
+          ],
+          [
+            [
+              1160748048,
+              2
+            ]
+          ],
+          [
+            [
+              1167255243,
+              0
+            ]
+          ],
+          [
+            [
+              1406006565,
+              1
+            ],
+            [
+              1480427876,
+              0
+            ]
+          ],
+          [
+            [
+              1473441968,
+              2
+            ]
+          ]
+        ],
+        "first": 13,
+        "metrics": {
+          "arrived": 28,
+          "critical": 0,
+          "effort": [
+            7,
+            7,
+            8
+          ],
+          "large_arrivals": 10,
+          "large_served": 4,
+          "loss": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "missed": 10,
+          "missed_tickets": [
+            352968884,
+            478366806,
+            525492122,
+            603891601,
+            686320074,
+            736225717,
+            790415416,
+            1146611434,
+            1155231393,
+            1511971113
+          ],
+          "peak_staff": 7,
+          "promised": 1,
+          "served": 18,
+          "slots_used": 22,
+          "staff": [
+            7,
+            5,
+            6
+          ],
+          "third": [
+            3,
+            0
+          ],
+          "total": 10,
+          "unauthorized": 0,
+          "wait_ticks": 14,
+          "waits": [
+            2,
+            7,
+            0,
+            0,
+            2,
+            3
+          ],
+          "worst": 2
+        }
+      }
+    },
+    {
+      "family": "steady",
+      "nodes": 351,
+      "seed": 1110026,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 14,
+      "seed": 1110027,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1110028,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 13,
+      "seed": 1110029,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 165,
+      "seed": 1110030,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 18,
+      "seed": 1110031,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1110100,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 8,
+      "seed": 1110101,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 66,
+      "seed": 1110102,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 1513,
+      "seed": 1110103,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1110104,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 25,
+      "seed": 1110105,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 24,
+      "seed": 1110106,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1110107,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 8,
+      "seed": 1110108,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1110109,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 26,
+      "seed": 1110110,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 2,
+      "seed": 1110111,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 180,
+      "seed": 1110112,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 14,
+      "seed": 1110113,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 36,
+      "seed": 1110114,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 52,
+      "seed": 1110115,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 16,
+      "seed": 1110116,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 44,
+      "seed": 1110117,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1110118,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 19,
+      "seed": 1110119,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 19,
+      "seed": 1110120,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 8,
+      "seed": 1110121,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 78,
+      "seed": 1110122,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 158,
+      "seed": 1110123,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 6,
+      "seed": 1110124,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 50,
+      "seed": 1110125,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1110126,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 37,
+      "seed": 1110127,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 36,
+      "seed": 1110128,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 54,
+      "seed": 1110129,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 32,
+      "seed": 1110130,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 40,
+      "seed": 1110131,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 166,
+      "seed": 1110200,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1110201,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1110202,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 28,
+      "seed": 1110203,
+      "witness": {
+        "actions": [
+          [
+            [
+              34404427,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              254256403,
+              1
+            ]
+          ],
+          [
+            [
+              316860241,
+              0
+            ]
+          ],
+          [
+            [
+              417026493,
+              2
+            ]
+          ],
+          [
+            [
+              477219880,
+              1
+            ]
+          ],
+          [],
+          [
+            [
+              748619035,
+              2
+            ],
+            [
+              785779800,
+              0
+            ]
+          ],
+          [
+            [
+              770788537,
+              1
+            ],
+            [
+              827932243,
+              0
+            ]
+          ],
+          [
+            [
+              995403177,
+              2
+            ]
+          ],
+          [
+            [
+              1087155668,
+              1
+            ]
+          ],
+          [
+            [
+              1049852920,
+              0
+            ],
+            [
+              1052225671,
+              2
+            ]
+          ],
+          [
+            [
+              1199569427,
+              1
+            ]
+          ],
+          [
+            [
+              1153034800,
+              2
+            ]
+          ],
+          [
+            [
+              1273420954,
+              1
+            ],
+            [
+              1417854760,
+              0
+            ]
+          ],
+          []
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 23,
+          "critical": 0,
+          "effort": [
+            6,
+            7,
+            6
+          ],
+          "large_arrivals": 6,
+          "large_served": 2,
+          "loss": [
+            1,
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          "missed": 6,
+          "missed_tickets": [
+            291804488,
+            401755367,
+            574074152,
+            853497050,
+            1040695624,
+            1539290514
+          ],
+          "peak_staff": 6,
+          "promised": 1,
+          "served": 17,
+          "slots_used": 19,
+          "staff": [
+            6,
+            6,
+            5
+          ],
+          "third": [
+            1,
+            2
+          ],
+          "total": 6,
+          "unauthorized": 0,
+          "wait_ticks": 9,
+          "waits": [
+            1,
+            0,
+            2,
+            2,
+            1,
+            3
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 24,
+      "seed": 1110204,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 8,
+      "seed": 1110205,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1110206,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 110,
+      "seed": 1110207,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 1762,
+      "seed": 1110208,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 9,
+      "seed": 1110209,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 588,
+      "seed": 1110210,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 33,
+      "seed": 1110211,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 45,
+      "seed": 1110212,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1110213,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1110214,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1110215,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 287,
+      "seed": 1110216,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 26,
+      "seed": 1110217,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 28,
+      "seed": 1110218,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 126,
+      "seed": 1110219,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 42,
+      "seed": 1110220,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 23,
+      "seed": 1110221,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 51,
+      "seed": 1110222,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 56,
+      "seed": 1110223,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 41,
+      "seed": 1110224,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1110225,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1110226,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 34,
+      "seed": 1110227,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 8,
+      "seed": 1110228,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 17,
+      "seed": 1110229,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1110230,
+      "witness": {
+        "actions": [
+          [
+            [
+              62175936,
+              0
+            ]
+          ],
+          [
+            [
+              128639928,
+              2
+            ]
+          ],
+          [
+            [
+              221644950,
+              1
+            ]
+          ],
+          [
+            [
+              349933604,
+              0
+            ]
+          ],
+          [
+            [
+              422566389,
+              0
+            ]
+          ],
+          [
+            [
+              461919969,
+              1
+            ]
+          ],
+          [
+            [
+              501594668,
+              1
+            ]
+          ],
+          [
+            [
+              611718252,
+              0
+            ]
+          ],
+          [
+            [
+              704339989,
+              0
+            ]
+          ],
+          [
+            [
+              833447924,
+              2
+            ]
+          ],
+          [
+            [
+              959858726,
+              1
+            ]
+          ],
+          [
+            [
+              1199717250,
+              0
+            ]
+          ],
+          [
+            [
+              1056780828,
+              0
+            ]
+          ],
+          [
+            [
+              1383695541,
+              2
+            ]
+          ],
+          [
+            [
+              1145521422,
+              1
+            ]
+          ],
+          [
+            [
+              1591842443,
+              1
+            ]
+          ]
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 27,
+          "critical": 2,
+          "effort": [
+            9,
+            9,
+            3
+          ],
+          "large_arrivals": 9,
+          "large_served": 5,
+          "loss": [
+            2,
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "missed": 11,
+          "missed_tickets": [
+            487352207,
+            491821628,
+            575557455,
+            616665648,
+            632646938,
+            666751117,
+            766990618,
+            944131076,
+            1171935980,
+            1174589117,
+            1200690187
+          ],
+          "peak_staff": 7,
+          "promised": 1,
+          "served": 16,
+          "slots_used": 21,
+          "staff": [
+            7,
+            6,
+            3
+          ],
+          "third": [
+            2,
+            3
+          ],
+          "total": 13,
+          "unauthorized": 0,
+          "wait_ticks": 11,
+          "waits": [
+            0,
+            1,
+            0,
+            1,
+            8,
+            1
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 161,
+      "seed": 1110231,
+      "witness": {
+        "actions": [
+          [
+            [
+              30406983,
+              0
+            ]
+          ],
+          [
+            [
+              119898547,
+              2
+            ]
+          ],
+          [
+            [
+              255165764,
+              0
+            ],
+            [
+              269013597,
+              2
+            ]
+          ],
+          [
+            [
+              291651210,
+              1
+            ]
+          ],
+          [
+            [
+              404571429,
+              1
+            ]
+          ],
+          [
+            [
+              414767803,
+              0
+            ]
+          ],
+          [
+            [
+              647364532,
+              0
+            ]
+          ],
+          [
+            [
+              684654434,
+              1
+            ]
+          ],
+          [],
+          [],
+          [
+            [
+              1007768639,
+              1
+            ],
+            [
+              1040698639,
+              2
+            ]
+          ],
+          [
+            [
+              800934691,
+              0
+            ]
+          ],
+          [
+            [
+              1043368608,
+              1
+            ],
+            [
+              1177990683,
+              2
+            ]
+          ],
+          [
+            [
+              1319814512,
+              0
+            ]
+          ],
+          [
+            [
+              1221064812,
+              1
+            ],
+            [
+              1343904482,
+              2
+            ]
+          ],
+          [
+            [
+              1565385253,
+              0
+            ]
+          ]
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 28,
+          "critical": 0,
+          "effort": [
+            8,
+            8,
+            5
+          ],
+          "large_arrivals": 8,
+          "large_served": 3,
+          "loss": [
+            3,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "missed": 10,
+          "missed_tickets": [
+            93708502,
+            323658579,
+            723345386,
+            757357108,
+            1144262396,
+            1215850688,
+            1479750606,
+            1494987952,
+            1532441129,
+            1560498945
+          ],
+          "peak_staff": 7,
+          "promised": 0,
+          "served": 18,
+          "slots_used": 21,
+          "staff": [
+            7,
+            6,
+            5
+          ],
+          "third": [
+            1,
+            2
+          ],
+          "total": 10,
+          "unauthorized": 0,
+          "wait_ticks": 12,
+          "waits": [
+            4,
+            0,
+            3,
+            2,
+            2,
+            1
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1110300,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 20,
+      "seed": 1110301,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1110302,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1110303,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 33,
+      "seed": 1110304,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 49,
+      "seed": 1110305,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 23,
+      "seed": 1110306,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1110307,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1110308,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 45,
+      "seed": 1110309,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 79,
+      "seed": 1110310,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1110311,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1110312,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1110313,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1110314,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 25,
+      "seed": 1110315,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 32,
+      "seed": 1110316,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 20,
+      "seed": 1110317,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1110318,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1110319,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1110320,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 23,
+      "seed": 1110321,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 259,
+      "seed": 1110322,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1110323,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 67,
+      "seed": 1110324,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1110325,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 30,
+      "seed": 1110326,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1110327,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 76,
+      "seed": 1110328,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1110329,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 74,
+      "seed": 1110330,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1110331,
+      "witness": null
+    }
+  ],
+  "D12": [
+    {
+      "family": "steady",
+      "nodes": 15,
+      "seed": 1210000,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 36,
+      "seed": 1210001,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 30,
+      "seed": 1210002,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 40,
+      "seed": 1210003,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 179,
+      "seed": 1210004,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 14,
+      "seed": 1210005,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 219,
+      "seed": 1210006,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 18,
+      "seed": 1210007,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1210008,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1210009,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 13,
+      "seed": 1210010,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 39,
+      "seed": 1210011,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 54,
+      "seed": 1210012,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 114,
+      "seed": 1210013,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1210014,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1210015,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 19,
+      "seed": 1210016,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1210017,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 14,
+      "seed": 1210018,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 35,
+      "seed": 1210019,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 73,
+      "seed": 1210020,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 9,
+      "seed": 1210021,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 21,
+      "seed": 1210022,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 31,
+      "seed": 1210023,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 17,
+      "seed": 1210024,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 27,
+      "seed": 1210025,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 109,
+      "seed": 1210026,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1210027,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 182,
+      "seed": 1210028,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 34,
+      "seed": 1210029,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1210030,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 39,
+      "seed": 1210031,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1210100,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 69,
+      "seed": 1210101,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1210102,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 61,
+      "seed": 1210103,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 213,
+      "seed": 1210104,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1210105,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 37,
+      "seed": 1210106,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 16,
+      "seed": 1210107,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 111,
+      "seed": 1210108,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1210109,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 27,
+      "seed": 1210110,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 40,
+      "seed": 1210111,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 3,
+      "seed": 1210112,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 25,
+      "seed": 1210113,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 235,
+      "seed": 1210114,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1210115,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 3,
+      "seed": 1210116,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1210117,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 85,
+      "seed": 1210118,
+      "witness": {
+        "actions": [
+          [
+            [
+              2875838,
+              0
+            ]
+          ],
+          [
+            [
+              35823557,
+              1
+            ]
+          ],
+          [
+            [
+              118535971,
+              0
+            ]
+          ],
+          [
+            [
+              154387557,
+              2
+            ]
+          ],
+          [
+            [
+              217973431,
+              0
+            ],
+            [
+              423848388,
+              1
+            ]
+          ],
+          [
+            [
+              442785933,
+              1
+            ]
+          ],
+          [
+            [
+              490008156,
+              2
+            ]
+          ],
+          [
+            [
+              727611595,
+              2
+            ]
+          ],
+          [
+            [
+              822649430,
+              0
+            ]
+          ],
+          [
+            [
+              840337323,
+              1
+            ]
+          ],
+          [
+            [
+              904904951,
+              0
+            ],
+            [
+              980980246,
+              2
+            ]
+          ],
+          [
+            [
+              847708529,
+              1
+            ]
+          ],
+          [
+            [
+              1221122736,
+              0
+            ]
+          ],
+          [
+            [
+              1112269533,
+              2
+            ]
+          ],
+          [
+            [
+              1233591577,
+              2
+            ],
+            [
+              1264728985,
+              1
+            ]
+          ],
+          [
+            [
+              1472520735,
+              0
+            ],
+            [
+              1572287228,
+              1
+            ]
+          ]
+        ],
+        "first": 14,
+        "metrics": {
+          "arrived": 31,
+          "critical": 1,
+          "effort": [
+            9,
+            7,
+            7
+          ],
+          "large_arrivals": 7,
+          "large_served": 3,
+          "loss": [
+            2,
+            2,
+            3,
+            0,
+            2,
+            3
+          ],
+          "missed": 11,
+          "missed_tickets": [
+            9389296,
+            57885728,
+            71655381,
+            79262793,
+            535429471,
+            1231040538,
+            1233301257,
+            1252024901,
+            1497382090,
+            1556084941,
+            1582228379
+          ],
+          "peak_staff": 7,
+          "promised": 0,
+          "served": 20,
+          "slots_used": 23,
+          "staff": [
+            7,
+            7,
+            6
+          ],
+          "third": [
+            1,
+            3
+          ],
+          "total": 12,
+          "unauthorized": 0,
+          "wait_ticks": 22,
+          "waits": [
+            9,
+            4,
+            2,
+            2,
+            4,
+            1
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "burst",
+      "nodes": 14,
+      "seed": 1210119,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 21,
+      "seed": 1210120,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1210121,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 16,
+      "seed": 1210122,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1210123,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 16,
+      "seed": 1210124,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 88,
+      "seed": 1210125,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1210126,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 111,
+      "seed": 1210127,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 104,
+      "seed": 1210128,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1210129,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1210130,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 40,
+      "seed": 1210131,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 32,
+      "seed": 1210200,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 5,
+      "seed": 1210201,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 32,
+      "seed": 1210202,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 17,
+      "seed": 1210203,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 62,
+      "seed": 1210204,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 84,
+      "seed": 1210205,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1210206,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1210207,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1210208,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1210209,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 16,
+      "seed": 1210210,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 24,
+      "seed": 1210211,
+      "witness": {
+        "actions": [
+          [],
+          [
+            [
+              3950753,
+              2
+            ]
+          ],
+          [
+            [
+              143633578,
+              1
+            ],
+            [
+              288285616,
+              0
+            ]
+          ],
+          [
+            [
+              211653097,
+              1
+            ]
+          ],
+          [
+            [
+              141861647,
+              0
+            ]
+          ],
+          [
+            [
+              410918554,
+              2
+            ]
+          ],
+          [
+            [
+              587181128,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              800897059,
+              2
+            ]
+          ],
+          [
+            [
+              988570316,
+              1
+            ]
+          ],
+          [
+            [
+              903494961,
+              1
+            ]
+          ],
+          [
+            [
+              1088164974,
+              2
+            ],
+            [
+              1162984764,
+              0
+            ]
+          ],
+          [
+            [
+              1258373506,
+              2
+            ]
+          ],
+          [
+            [
+              1196894438,
+              1
+            ]
+          ],
+          [
+            [
+              1488336125,
+              0
+            ]
+          ],
+          [
+            [
+              1455669178,
+              0
+            ]
+          ]
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 25,
+          "critical": 0,
+          "effort": [
+            7,
+            5,
+            6
+          ],
+          "large_arrivals": 8,
+          "large_served": 2,
+          "loss": [
+            3,
+            2,
+            0,
+            0,
+            2,
+            2
+          ],
+          "missed": 9,
+          "missed_tickets": [
+            24187629,
+            168147617,
+            703092030,
+            921428897,
+            991118050,
+            1432957928,
+            1473670383,
+            1584633820,
+            1599284392
+          ],
+          "peak_staff": 6,
+          "promised": 1,
+          "served": 16,
+          "slots_used": 18,
+          "staff": [
+            6,
+            5,
+            5
+          ],
+          "third": [
+            5,
+            0
+          ],
+          "total": 9,
+          "unauthorized": 0,
+          "wait_ticks": 13,
+          "waits": [
+            2,
+            3,
+            3,
+            1,
+            2,
+            2
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1210212,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1210213,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 44,
+      "seed": 1210214,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1210215,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 78,
+      "seed": 1210216,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1210217,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 28,
+      "seed": 1210218,
+      "witness": {
+        "actions": [
+          [],
+          [
+            [
+              163670122,
+              0
+            ]
+          ],
+          [
+            [
+              159752135,
+              0
+            ],
+            [
+              208027158,
+              1
+            ]
+          ],
+          [
+            [
+              284030637,
+              1
+            ],
+            [
+              325650576,
+              2
+            ]
+          ],
+          [
+            [
+              372049177,
+              2
+            ]
+          ],
+          [
+            [
+              560476160,
+              0
+            ]
+          ],
+          [
+            [
+              643276775,
+              1
+            ]
+          ],
+          [
+            [
+              780530428,
+              2
+            ]
+          ],
+          [
+            [
+              582139654,
+              1
+            ],
+            [
+              635537273,
+              2
+            ]
+          ],
+          [
+            [
+              838418134,
+              0
+            ]
+          ],
+          [
+            [
+              870714693,
+              1
+            ]
+          ],
+          [],
+          [
+            [
+              1270005496,
+              0
+            ]
+          ],
+          [
+            [
+              1362629715,
+              2
+            ]
+          ],
+          [
+            [
+              1499932747,
+              2
+            ]
+          ],
+          [
+            [
+              1438952845,
+              1
+            ],
+            [
+              1554726366,
+              0
+            ]
+          ]
+        ],
+        "first": 14,
+        "metrics": {
+          "arrived": 28,
+          "critical": 2,
+          "effort": [
+            6,
+            7,
+            9
+          ],
+          "large_arrivals": 7,
+          "large_served": 4,
+          "loss": [
+            3,
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "missed": 10,
+          "missed_tickets": [
+            241478204,
+            395070859,
+            396228323,
+            486611370,
+            516723853,
+            599895868,
+            666688942,
+            756167920,
+            890217035,
+            981257199
+          ],
+          "peak_staff": 6,
+          "promised": 2,
+          "served": 18,
+          "slots_used": 22,
+          "staff": [
+            6,
+            6,
+            6
+          ],
+          "third": [
+            1,
+            2
+          ],
+          "total": 12,
+          "unauthorized": 0,
+          "wait_ticks": 12,
+          "waits": [
+            1,
+            1,
+            2,
+            3,
+            1,
+            4
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 58,
+      "seed": 1210219,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1210220,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1210221,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 28,
+      "seed": 1210222,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 27,
+      "seed": 1210223,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 97,
+      "seed": 1210224,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1210225,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1210226,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1210227,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 27,
+      "seed": 1210228,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 15,
+      "seed": 1210229,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 14,
+      "seed": 1210230,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1210231,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1210300,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 27,
+      "seed": 1210301,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1210302,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 23,
+      "seed": 1210303,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1210304,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 39,
+      "seed": 1210305,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 13,
+      "seed": 1210306,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 77,
+      "seed": 1210307,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1210308,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 31,
+      "seed": 1210309,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1210310,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1210311,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1210312,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 104,
+      "seed": 1210313,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 13,
+      "seed": 1210314,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 29,
+      "seed": 1210315,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 97,
+      "seed": 1210316,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1210317,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1210318,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 17,
+      "seed": 1210319,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1210320,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1210321,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1210322,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1210323,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 53,
+      "seed": 1210324,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 25,
+      "seed": 1210325,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1210326,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1210327,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1210328,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 52,
+      "seed": 1210329,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 177,
+      "seed": 1210330,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 7,
+      "seed": 1210331,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 19,
+      "seed": 1310000,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 36,
+      "seed": 1310001,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 8,
+      "seed": 1310002,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 16,
+      "seed": 1310003,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 7,
+      "seed": 1310004,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 68,
+      "seed": 1310005,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 5,
+      "seed": 1310006,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 48,
+      "seed": 1310007,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 22,
+      "seed": 1310008,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1310009,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 89,
+      "seed": 1310010,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 134,
+      "seed": 1310011,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1310012,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1310013,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 10,
+      "seed": 1310014,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 80,
+      "seed": 1310015,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 38,
+      "seed": 1310016,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 11,
+      "seed": 1310017,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 18,
+      "seed": 1310018,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 139,
+      "seed": 1310019,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 311,
+      "seed": 1310020,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 70,
+      "seed": 1310021,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 22,
+      "seed": 1310022,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 12,
+      "seed": 1310023,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 13,
+      "seed": 1310024,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 186,
+      "seed": 1310025,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 21,
+      "seed": 1310026,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 47,
+      "seed": 1310027,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 7,
+      "seed": 1310028,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 8,
+      "seed": 1310029,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 558,
+      "seed": 1310030,
+      "witness": null
+    },
+    {
+      "family": "steady",
+      "nodes": 32,
+      "seed": 1310031,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 139,
+      "seed": 1310100,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1310101,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 25,
+      "seed": 1310102,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 117,
+      "seed": 1310103,
+      "witness": {
+        "actions": [
+          [
+            [
+              80558810,
+              0
+            ]
+          ],
+          [
+            [
+              141751142,
+              0
+            ]
+          ],
+          [
+            [
+              19423063,
+              1
+            ],
+            [
+              267679973,
+              2
+            ]
+          ],
+          [
+            [
+              301163069,
+              2
+            ]
+          ],
+          [],
+          [
+            [
+              433297559,
+              0
+            ]
+          ],
+          [
+            [
+              454214149,
+              2
+            ]
+          ],
+          [
+            [
+              741808690,
+              2
+            ]
+          ],
+          [
+            [
+              827004866,
+              0
+            ]
+          ],
+          [
+            [
+              898417438,
+              0
+            ]
+          ],
+          [
+            [
+              896324771,
+              2
+            ],
+            [
+              1006810403,
+              1
+            ]
+          ],
+          [
+            [
+              1000943032,
+              2
+            ]
+          ],
+          [
+            [
+              1275573698,
+              0
+            ]
+          ],
+          [
+            [
+              1295528172,
+              1
+            ]
+          ],
+          [
+            [
+              1326771277,
+              2
+            ],
+            [
+              1375062014,
+              1
+            ]
+          ],
+          [
+            [
+              1511120058,
+              0
+            ],
+            [
+              1583861363,
+              2
+            ]
+          ]
+        ],
+        "first": 13,
+        "metrics": {
+          "arrived": 26,
+          "critical": 0,
+          "effort": [
+            11,
+            4,
+            9
+          ],
+          "large_arrivals": 7,
+          "large_served": 5,
+          "loss": [
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "missed": 7,
+          "missed_tickets": [
+            360670705,
+            448535327,
+            896870003,
+            1207108229,
+            1287225914,
+            1288613846,
+            1450459562
+          ],
+          "peak_staff": 8,
+          "promised": 0,
+          "served": 19,
+          "slots_used": 24,
+          "staff": [
+            7,
+            4,
+            8
+          ],
+          "third": [
+            1,
+            2
+          ],
+          "total": 7,
+          "unauthorized": 0,
+          "wait_ticks": 12,
+          "waits": [
+            3,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "worst": 2
+        }
+      }
+    },
+    {
+      "family": "burst",
+      "nodes": 9,
+      "seed": 1310104,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 10,
+      "seed": 1310105,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 20,
+      "seed": 1310106,
+      "witness": {
+        "actions": [
+          [
+            [
+              2936202,
+              1
+            ],
+            [
+              6009456,
+              2
+            ]
+          ],
+          [
+            [
+              77761372,
+              0
+            ]
+          ],
+          [
+            [
+              249170218,
+              0
+            ]
+          ],
+          [
+            [
+              308854759,
+              2
+            ]
+          ],
+          [
+            [
+              403185853,
+              2
+            ]
+          ],
+          [
+            [
+              426139529,
+              1
+            ]
+          ],
+          [
+            [
+              309147215,
+              0
+            ]
+          ],
+          [
+            [
+              587580216,
+              0
+            ]
+          ],
+          [
+            [
+              719556005,
+              1
+            ],
+            [
+              739697013,
+              2
+            ]
+          ],
+          [
+            [
+              840721656,
+              2
+            ]
+          ],
+          [
+            [
+              845714938,
+              0
+            ]
+          ],
+          [
+            [
+              1026340453,
+              1
+            ]
+          ],
+          [
+            [
+              1099861129,
+              0
+            ],
+            [
+              1108229117,
+              2
+            ]
+          ],
+          [
+            [
+              1114151341,
+              2
+            ]
+          ],
+          [
+            [
+              1278205882,
+              0
+            ]
+          ],
+          []
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 32,
+          "critical": 1,
+          "effort": [
+            9,
+            5,
+            8
+          ],
+          "large_arrivals": 11,
+          "large_served": 4,
+          "loss": [
+            3,
+            1,
+            2,
+            3,
+            2,
+            4
+          ],
+          "missed": 14,
+          "missed_tickets": [
+            15447701,
+            36978544,
+            97633110,
+            175772340,
+            458888637,
+            465940012,
+            658430785,
+            804348450,
+            844205384,
+            848796211,
+            856683169,
+            1266206383,
+            1284130187,
+            1299355252
+          ],
+          "peak_staff": 7,
+          "promised": 0,
+          "served": 18,
+          "slots_used": 22,
+          "staff": [
+            7,
+            4,
+            7
+          ],
+          "third": [
+            8,
+            0
+          ],
+          "total": 15,
+          "unauthorized": 0,
+          "wait_ticks": 20,
+          "waits": [
+            3,
+            6,
+            2,
+            3,
+            1,
+            5
+          ],
+          "worst": 4
+        }
+      }
+    },
+    {
+      "family": "burst",
+      "nodes": 36,
+      "seed": 1310107,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 9,
+      "seed": 1310108,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1310109,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 14,
+      "seed": 1310110,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 75,
+      "seed": 1310111,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 40,
+      "seed": 1310112,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 289,
+      "seed": 1310113,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1310114,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 53,
+      "seed": 1310115,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1310116,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 759,
+      "seed": 1310117,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1310118,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1310119,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 121,
+      "seed": 1310120,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 109,
+      "seed": 1310121,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 201,
+      "seed": 1310122,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 12,
+      "seed": 1310123,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 27,
+      "seed": 1310124,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 8,
+      "seed": 1310125,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 25,
+      "seed": 1310126,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 6,
+      "seed": 1310127,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 13,
+      "seed": 1310128,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1310129,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 11,
+      "seed": 1310130,
+      "witness": null
+    },
+    {
+      "family": "burst",
+      "nodes": 106,
+      "seed": 1310131,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1310200,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 124,
+      "seed": 1310201,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 23,
+      "seed": 1310202,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 11,
+      "seed": 1310203,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 29,
+      "seed": 1310204,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1310205,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 36,
+      "seed": 1310206,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1310207,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 56,
+      "seed": 1310208,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 147,
+      "seed": 1310209,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1310210,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 14,
+      "seed": 1310211,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 21,
+      "seed": 1310212,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 22,
+      "seed": 1310213,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 13,
+      "seed": 1310214,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 15,
+      "seed": 1310215,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 177,
+      "seed": 1310216,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 9,
+      "seed": 1310217,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 10,
+      "seed": 1310218,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 9,
+      "seed": 1310219,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 71,
+      "seed": 1310220,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 47,
+      "seed": 1310221,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 18,
+      "seed": 1310222,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 6,
+      "seed": 1310223,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 159,
+      "seed": 1310224,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 52,
+      "seed": 1310225,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 15,
+      "seed": 1310226,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 24,
+      "seed": 1310227,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 12,
+      "seed": 1310228,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 69,
+      "seed": 1310229,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 23,
+      "seed": 1310230,
+      "witness": null
+    },
+    {
+      "family": "unequal_access",
+      "nodes": 42,
+      "seed": 1310231,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 16,
+      "seed": 1310300,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1310301,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1310302,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 50,
+      "seed": 1310303,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1310304,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1310305,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1310306,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 105,
+      "seed": 1310307,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 18,
+      "seed": 1310308,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 17,
+      "seed": 1310309,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1310310,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 10,
+      "seed": 1310311,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 54,
+      "seed": 1310312,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1310313,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 41,
+      "seed": 1310314,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 24,
+      "seed": 1310315,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 31,
+      "seed": 1310316,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1310317,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 9,
+      "seed": 1310318,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 21,
+      "seed": 1310319,
+      "witness": {
+        "actions": [
+          [
+            [
+              10774639,
+              1
+            ],
+            [
+              43861111,
+              2
+            ]
+          ],
+          [
+            [
+              113860393,
+              0
+            ],
+            [
+              132029269,
+              2
+            ]
+          ],
+          [
+            [
+              176994996,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              384931376,
+              1
+            ]
+          ],
+          [],
+          [],
+          [
+            [
+              682472211,
+              0
+            ]
+          ],
+          [
+            [
+              504649439,
+              2
+            ]
+          ],
+          [
+            [
+              975042095,
+              0
+            ]
+          ],
+          [
+            [
+              823612172,
+              1
+            ],
+            [
+              1038152076,
+              2
+            ]
+          ],
+          [
+            [
+              1143604798,
+              1
+            ]
+          ],
+          [
+            [
+              1239578963,
+              0
+            ]
+          ],
+          [],
+          [
+            [
+              1388399643,
+              0
+            ]
+          ],
+          [
+            [
+              1267722059,
+              1
+            ],
+            [
+              1563860559,
+              2
+            ]
+          ]
+        ],
+        "first": 12,
+        "metrics": {
+          "arrived": 24,
+          "critical": 0,
+          "effort": [
+            9,
+            6,
+            6
+          ],
+          "large_arrivals": 10,
+          "large_served": 5,
+          "loss": [
+            1,
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "missed": 8,
+          "missed_tickets": [
+            520564705,
+            692257039,
+            751940783,
+            911587464,
+            945461140,
+            972218863,
+            1297787158,
+            1309069230
+          ],
+          "peak_staff": 6,
+          "promised": 1,
+          "served": 16,
+          "slots_used": 21,
+          "staff": [
+            6,
+            5,
+            5
+          ],
+          "third": [
+            1,
+            4
+          ],
+          "total": 8,
+          "unauthorized": 0,
+          "wait_ticks": 12,
+          "waits": [
+            0,
+            2,
+            1,
+            5,
+            1,
+            3
+          ],
+          "worst": 3
+        }
+      }
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 33,
+      "seed": 1310320,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 58,
+      "seed": 1310321,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1310322,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1310323,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 11,
+      "seed": 1310324,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 12,
+      "seed": 1310325,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 16,
+      "seed": 1310326,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 56,
+      "seed": 1310327,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 14,
+      "seed": 1310328,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 40,
+      "seed": 1310329,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 15,
+      "seed": 1310330,
+      "witness": null
+    },
+    {
+      "family": "withdrawals",
+      "nodes": 19,
+      "seed": 1310331,
+      "witness": null
+    }
+  ]
+}

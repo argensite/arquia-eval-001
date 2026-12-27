@@ -67,6 +67,6 @@ if __name__=='__main__':
             raise ValueError(name)
     if sys.argv[1:]!=['--only-new']:
         run('../causal_capacity/verify.py')
-    for script in ('run.py','run12.py','review.py'):
+    for script in ('run.py','run12.py','review.py','hindsight.py'):
         run(script)
     unittest.main(argv=[sys.argv[0]])
