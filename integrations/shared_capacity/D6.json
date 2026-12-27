@@ -1,0 +1,549 @@
+{
+  "advantage": false,
+  "families": {
+    "burst": {
+      "pairs": {
+        "candidate": {
+          "any_worse": 18,
+          "different": 28,
+          "everyone": 0,
+          "guarded": 4,
+          "loss": 5,
+          "tie": 23,
+          "win": 4
+        },
+        "edf": {
+          "any_worse": 23,
+          "different": 29,
+          "everyone": 0,
+          "guarded": 6,
+          "loss": 4,
+          "tie": 19,
+          "win": 9
+        },
+        "reinforced": {
+          "any_worse": 18,
+          "different": 28,
+          "everyone": 0,
+          "guarded": 4,
+          "loss": 5,
+          "tie": 23,
+          "win": 4
+        },
+        "reinforced_plan": {
+          "any_worse": 2,
+          "different": 2,
+          "everyone": 0,
+          "guarded": 1,
+          "loss": 0,
+          "tie": 31,
+          "win": 1
+        },
+        "rotation": {
+          "any_worse": 26,
+          "different": 31,
+          "everyone": 2,
+          "guarded": 6,
+          "loss": 6,
+          "tie": 15,
+          "win": 11
+        }
+      },
+      "passes": {
+        "edf": false,
+        "reinforced": false,
+        "reinforced_plan": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 879,
+          "critical": 39,
+          "large_arrivals": 254,
+          "large_served": 92,
+          "missed": 281,
+          "peak_staff": 215,
+          "served": 598,
+          "slots_used": 690,
+          "total": 320,
+          "wait_ticks": 524,
+          "worst": 100
+        },
+        "candidate_plan": {
+          "arrived": 879,
+          "critical": 38,
+          "large_arrivals": 254,
+          "large_served": 98,
+          "missed": 280,
+          "peak_staff": 217,
+          "served": 599,
+          "slots_used": 697,
+          "total": 318,
+          "wait_ticks": 544,
+          "worst": 100
+        },
+        "edf": {
+          "arrived": 879,
+          "critical": 40,
+          "large_arrivals": 254,
+          "large_served": 80,
+          "missed": 284,
+          "peak_staff": 213,
+          "served": 595,
+          "slots_used": 675,
+          "total": 324,
+          "wait_ticks": 496,
+          "worst": 106
+        },
+        "reinforced": {
+          "arrived": 879,
+          "critical": 39,
+          "large_arrivals": 254,
+          "large_served": 92,
+          "missed": 281,
+          "peak_staff": 215,
+          "served": 598,
+          "slots_used": 690,
+          "total": 320,
+          "wait_ticks": 524,
+          "worst": 100
+        },
+        "reinforced_plan": {
+          "arrived": 879,
+          "critical": 38,
+          "large_arrivals": 254,
+          "large_served": 96,
+          "missed": 279,
+          "peak_staff": 217,
+          "served": 600,
+          "slots_used": 696,
+          "total": 317,
+          "wait_ticks": 545,
+          "worst": 101
+        },
+        "rotation": {
+          "arrived": 879,
+          "critical": 41,
+          "large_arrivals": 254,
+          "large_served": 84,
+          "missed": 295,
+          "peak_staff": 210,
+          "served": 584,
+          "slots_used": 668,
+          "total": 336,
+          "wait_ticks": 417,
+          "worst": 107
+        }
+      }
+    },
+    "steady": {
+      "pairs": {
+        "candidate": {
+          "any_worse": 16,
+          "different": 25,
+          "everyone": 1,
+          "guarded": 4,
+          "loss": 1,
+          "tie": 23,
+          "win": 8
+        },
+        "edf": {
+          "any_worse": 25,
+          "different": 29,
+          "everyone": 1,
+          "guarded": 9,
+          "loss": 2,
+          "tie": 14,
+          "win": 16
+        },
+        "reinforced": {
+          "any_worse": 16,
+          "different": 25,
+          "everyone": 1,
+          "guarded": 4,
+          "loss": 1,
+          "tie": 23,
+          "win": 8
+        },
+        "reinforced_plan": {
+          "any_worse": 2,
+          "different": 2,
+          "everyone": 0,
+          "guarded": 0,
+          "loss": 0,
+          "tie": 30,
+          "win": 2
+        },
+        "rotation": {
+          "any_worse": 27,
+          "different": 31,
+          "everyone": 1,
+          "guarded": 6,
+          "loss": 1,
+          "tie": 22,
+          "win": 9
+        }
+      },
+      "passes": {
+        "edf": false,
+        "reinforced": false,
+        "reinforced_plan": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 902,
+          "critical": 56,
+          "large_arrivals": 265,
+          "large_served": 90,
+          "missed": 327,
+          "peak_staff": 210,
+          "served": 575,
+          "slots_used": 665,
+          "total": 383,
+          "wait_ticks": 435,
+          "worst": 119
+        },
+        "candidate_plan": {
+          "arrived": 902,
+          "critical": 48,
+          "large_arrivals": 265,
+          "large_served": 93,
+          "missed": 325,
+          "peak_staff": 214,
+          "served": 577,
+          "slots_used": 670,
+          "total": 373,
+          "wait_ticks": 427,
+          "worst": 112
+        },
+        "edf": {
+          "arrived": 902,
+          "critical": 52,
+          "large_arrivals": 265,
+          "large_served": 82,
+          "missed": 320,
+          "peak_staff": 210,
+          "served": 582,
+          "slots_used": 664,
+          "total": 372,
+          "wait_ticks": 415,
+          "worst": 129
+        },
+        "reinforced": {
+          "arrived": 902,
+          "critical": 56,
+          "large_arrivals": 265,
+          "large_served": 90,
+          "missed": 327,
+          "peak_staff": 210,
+          "served": 575,
+          "slots_used": 665,
+          "total": 383,
+          "wait_ticks": 435,
+          "worst": 119
+        },
+        "reinforced_plan": {
+          "arrived": 902,
+          "critical": 48,
+          "large_arrivals": 265,
+          "large_served": 92,
+          "missed": 324,
+          "peak_staff": 213,
+          "served": 578,
+          "slots_used": 670,
+          "total": 372,
+          "wait_ticks": 422,
+          "worst": 114
+        },
+        "rotation": {
+          "arrived": 902,
+          "critical": 49,
+          "large_arrivals": 265,
+          "large_served": 89,
+          "missed": 329,
+          "peak_staff": 207,
+          "served": 573,
+          "slots_used": 662,
+          "total": 378,
+          "wait_ticks": 316,
+          "worst": 122
+        }
+      }
+    },
+    "unequal_access": {
+      "pairs": {
+        "candidate": {
+          "any_worse": 20,
+          "different": 26,
+          "everyone": 0,
+          "guarded": 4,
+          "loss": 4,
+          "tie": 22,
+          "win": 6
+        },
+        "edf": {
+          "any_worse": 22,
+          "different": 26,
+          "everyone": 0,
+          "guarded": 4,
+          "loss": 3,
+          "tie": 19,
+          "win": 10
+        },
+        "reinforced": {
+          "any_worse": 20,
+          "different": 26,
+          "everyone": 0,
+          "guarded": 4,
+          "loss": 4,
+          "tie": 22,
+          "win": 6
+        },
+        "reinforced_plan": {
+          "any_worse": 2,
+          "different": 2,
+          "everyone": 0,
+          "guarded": 0,
+          "loss": 1,
+          "tie": 31,
+          "win": 0
+        },
+        "rotation": {
+          "any_worse": 25,
+          "different": 31,
+          "everyone": 0,
+          "guarded": 6,
+          "loss": 5,
+          "tie": 19,
+          "win": 8
+        }
+      },
+      "passes": {
+        "edf": false,
+        "reinforced": false,
+        "reinforced_plan": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 919,
+          "critical": 43,
+          "large_arrivals": 254,
+          "large_served": 87,
+          "missed": 340,
+          "peak_staff": 229,
+          "served": 579,
+          "slots_used": 666,
+          "total": 383,
+          "wait_ticks": 491,
+          "worst": 131
+        },
+        "candidate_plan": {
+          "arrived": 919,
+          "critical": 38,
+          "large_arrivals": 254,
+          "large_served": 92,
+          "missed": 333,
+          "peak_staff": 234,
+          "served": 586,
+          "slots_used": 678,
+          "total": 371,
+          "wait_ticks": 486,
+          "worst": 126
+        },
+        "edf": {
+          "arrived": 919,
+          "critical": 42,
+          "large_arrivals": 254,
+          "large_served": 80,
+          "missed": 338,
+          "peak_staff": 226,
+          "served": 581,
+          "slots_used": 661,
+          "total": 380,
+          "wait_ticks": 453,
+          "worst": 136
+        },
+        "reinforced": {
+          "arrived": 919,
+          "critical": 43,
+          "large_arrivals": 254,
+          "large_served": 87,
+          "missed": 340,
+          "peak_staff": 229,
+          "served": 579,
+          "slots_used": 666,
+          "total": 383,
+          "wait_ticks": 491,
+          "worst": 131
+        },
+        "reinforced_plan": {
+          "arrived": 919,
+          "critical": 36,
+          "large_arrivals": 254,
+          "large_served": 91,
+          "missed": 334,
+          "peak_staff": 234,
+          "served": 585,
+          "slots_used": 676,
+          "total": 370,
+          "wait_ticks": 490,
+          "worst": 124
+        },
+        "rotation": {
+          "arrived": 919,
+          "critical": 44,
+          "large_arrivals": 254,
+          "large_served": 85,
+          "missed": 352,
+          "peak_staff": 224,
+          "served": 567,
+          "slots_used": 652,
+          "total": 396,
+          "wait_ticks": 358,
+          "worst": 130
+        }
+      }
+    },
+    "withdrawals": {
+      "pairs": {
+        "candidate": {
+          "any_worse": 19,
+          "different": 26,
+          "everyone": 0,
+          "guarded": 2,
+          "loss": 4,
+          "tie": 21,
+          "win": 7
+        },
+        "edf": {
+          "any_worse": 28,
+          "different": 30,
+          "everyone": 0,
+          "guarded": 6,
+          "loss": 3,
+          "tie": 14,
+          "win": 15
+        },
+        "reinforced": {
+          "any_worse": 19,
+          "different": 26,
+          "everyone": 0,
+          "guarded": 2,
+          "loss": 4,
+          "tie": 21,
+          "win": 7
+        },
+        "reinforced_plan": {
+          "any_worse": 2,
+          "different": 2,
+          "everyone": 0,
+          "guarded": 0,
+          "loss": 0,
+          "tie": 31,
+          "win": 1
+        },
+        "rotation": {
+          "any_worse": 31,
+          "different": 32,
+          "everyone": 0,
+          "guarded": 6,
+          "loss": 5,
+          "tie": 12,
+          "win": 15
+        }
+      },
+      "passes": {
+        "edf": false,
+        "reinforced": false,
+        "reinforced_plan": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 893,
+          "critical": 53,
+          "large_arrivals": 285,
+          "large_served": 92,
+          "missed": 381,
+          "peak_staff": 191,
+          "served": 512,
+          "slots_used": 604,
+          "total": 434,
+          "wait_ticks": 456,
+          "worst": 133
+        },
+        "candidate_plan": {
+          "arrived": 893,
+          "critical": 52,
+          "large_arrivals": 285,
+          "large_served": 94,
+          "missed": 390,
+          "peak_staff": 193,
+          "served": 503,
+          "slots_used": 597,
+          "total": 442,
+          "wait_ticks": 417,
+          "worst": 128
+        },
+        "edf": {
+          "arrived": 893,
+          "critical": 50,
+          "large_arrivals": 285,
+          "large_served": 80,
+          "missed": 378,
+          "peak_staff": 190,
+          "served": 515,
+          "slots_used": 595,
+          "total": 428,
+          "wait_ticks": 459,
+          "worst": 144
+        },
+        "reinforced": {
+          "arrived": 893,
+          "critical": 53,
+          "large_arrivals": 285,
+          "large_served": 92,
+          "missed": 381,
+          "peak_staff": 191,
+          "served": 512,
+          "slots_used": 604,
+          "total": 434,
+          "wait_ticks": 456,
+          "worst": 133
+        },
+        "reinforced_plan": {
+          "arrived": 893,
+          "critical": 52,
+          "large_arrivals": 285,
+          "large_served": 92,
+          "missed": 388,
+          "peak_staff": 194,
+          "served": 505,
+          "slots_used": 597,
+          "total": 440,
+          "wait_ticks": 415,
+          "worst": 129
+        },
+        "rotation": {
+          "arrived": 893,
+          "critical": 50,
+          "large_arrivals": 285,
+          "large_served": 83,
+          "missed": 383,
+          "peak_staff": 188,
+          "served": 510,
+          "slots_used": 593,
+          "total": 433,
+          "wait_ticks": 383,
+          "worst": 145
+        }
+      }
+    }
+  },
+  "independent_validation": false,
+  "series": "D6",
+  "trace_sha256": "fc822910f05962dfb9b341abbd5e743097a44fb92ffe9ad0ea82ba402a849f31",
+  "trials": 128
+}
