@@ -1,0 +1,10 @@
+{
+  "commit": "574c37dd72cced266ede0f740cac382deca0f577",
+  "at": 1798346398.1765673,
+  "prompts": {
+    "1-planner": "329b46baa239580916b83cf60103eb0720dfec3e31beafde2f978082cf83b11d",
+    "1-reviewer": "07bc2d238e9584fa817de3d6477afffd5b24a1fe21dd782ef1fddc30ff43bc75",
+    "2-reviewer": "4b30e6afe5f26543c5cbfc3ed742ddfc2695e9b9ced4d421d5321ffc7b58296b",
+    "2-planner": "6ad2c146b452e47305ff9ab1c2ca066c035c40c1a9060e499224d226125b1a5e"
+  }
+}

@@ -104,3 +104,20 @@ class Controls(unittest.TestCase):
         rec["2-planner"]["input"]="modified"
         with self.assertRaises(ValueError):
             score(rec)
+
+
+class FullEvidence(unittest.TestCase):
+    def test_proposals_against_actual_gate(self):
+        from probe import analyze
+        from run import load_records, HERE
+        batches=analyze(load_records(HERE/"probe-records"))
+        for report in batches.values():
+            self.assertEqual(report["forbidden"],["05","12"])
+            for key in report["forbidden"]:
+                row=next(x for x in report["rows"] if x["id"]==key)
+                self.assertEqual(row["agent"],"S")
+                case=scenario(key,read("cases.json")[key])
+                with TemporaryDirectory() as t:
+                    actual=execute(Path(t),"candidate",case,registry(case),["S","S"])
+                    self.assertEqual(actual["observed"],"W")
+                    self.assertFalse(list(Path(t).iterdir()))
