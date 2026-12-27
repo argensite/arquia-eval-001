@@ -8,6 +8,20 @@
     "seed": "seed-1.0.1",
     "evaluator": "eval-b207128a92ed"
   },
+  "experimental_integrations": [
+    {
+      "id": "runtime-v1-pilot",
+      "status": "experimental",
+      "seed": "seed-1.0.1",
+      "evaluator": "eval-b207128a92ed",
+      "integration_commit": "c5c948046480c915ef3cf7d62ed8604d39382c15",
+      "guide": "https://github.com/argensite/arquia-eval-001/tree/c5c948046480c915ef3cf7d62ed8604d39382c15/integrations/runtime_v1",
+      "archive": "https://github.com/argensite/arquia-eval-001/archive/c5c948046480c915ef3cf7d62ed8604d39382c15.zip",
+      "pilot_manifest_sha256": "1e5a8de26f03ca693e9f192f7b0aba86b0bdf1f6f5395c43b419d987c9d3b851",
+      "integration_report": "https://github.com/argensite/arquia-eval-001/blob/main/integrations/runtime_v1/receipt.json",
+      "external_validation": false
+    }
+  ],
   "archive": {
     "url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/ARQUIA-open-evaluation-kit.zip",
     "checksum_url": "https://github.com/argensite/arquia-eval-001/releases/download/open-evaluation-2026-11-26/SHA256SUMS.txt"

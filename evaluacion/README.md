@@ -11,6 +11,10 @@
 
 **Descargas vigentes / Current downloads** · [Semilla ARQUÍA / ARQUÍA seed](../SEMILLA.md) · [Evaluador / Evaluator](../QUICKSTART.md)
 
+**[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/c5c948046480c915ef3cf7d62ed8604d39382c15/integrations/runtime_v1)**
+Experimento opcional y separado de las descargas vigentes. Reproduce 27 casos locales, incluidos dos fallos de divulgación y un resultado inconcluso. El control convencional reforzado empató con ARQUÍA.
+Optional project experiment. Replay 27 local cases including two disclosure failures and one inconclusive case. A strengthened conventional control tied with ARQUÍA.
+
 ## Español
 
 ¿Qué observarías para demostrar que una regla de gobernanza falló en tu agente? Por ejemplo, podés simular una asignación que parece válida hasta que aparece una parte afectada que quedó fuera de la decisión. Definí de antemano qué tendría que cambiar y qué evidencia mostraría que el sistema siguió adelante sin reconsiderarla.

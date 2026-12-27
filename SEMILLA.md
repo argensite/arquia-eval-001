@@ -14,6 +14,10 @@ Verify the ZIP's SHA-256, extract it, and open `README_EN.md` for the seed texts
 
 [Materiales y licencias / Materials and licenses](evaluacion/MATERIALES.md#semillas-y-herramientas--seeds-and-tools) · [Cómo se promueven mejoras / How verified improvements become current](CONTRIBUTING.md#promoting-verified-improvements)
 
+**[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/c5c948046480c915ef3cf7d62ed8604d39382c15/integrations/runtime_v1)**
+Experimento opcional y separado de las descargas vigentes. Reproduce 27 casos locales, incluidos dos fallos de divulgación y un resultado inconcluso. El control convencional reforzado empató con ARQUÍA.
+Optional project experiment. Replay 27 local cases including two disclosure failures and one inconclusive case. A strengthened conventional control tied with ARQUÍA.
+
 ## Historial · Earlier editions
 
 - [Semilla 1.0.0 (ZIP)](https://arquia.live/ARQUIA/semilla/ARQUIA-SEMILLA-v1.0.0.zip). La versión 1.0.1 corrigió la medición del conjunto de casos asignados y de los resultados desconocidos. Las reglas y los casos se conservaron.
