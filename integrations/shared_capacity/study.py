@@ -21,7 +21,8 @@ def digest(x):
     return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 
 
-def generate(family, seed):
+def generate(family, seed, mixed=False):
+    sizes=Random(1000000+seed)
     rng=Random(seed)
     ticks=[]
     for t in range(HORIZON):
@@ -44,6 +45,9 @@ def generate(family, seed):
                 eligible=[0]
             arrivals.append(dict(id=ticket,person=i,arrival=t,deadline=min(HORIZON-1,t+delay),
                                  cost=2 if rng.random()<0.22 else 1,eligible=eligible))
+        if mixed:
+            for j in arrivals:
+                j["units"]=2 if sizes.random()<0.30 else 1
         ticks.append(dict(slots=slots,available=available,arrivals=arrivals))
     return ticks
 
@@ -51,13 +55,15 @@ def generate(family, seed):
 def plans(tick,queue,history):
     # At most two concurrent slots. Generate the entire feasible set once per decision.
     free=[s for s in tick["available"] if sum(s in row for row in history[-3:])<2]
-    edges=[(k,s) for k,j in sorted(queue.items()) for s in free if s in j["eligible"]]
+    edges=[(k,s) for k,j in sorted(queue.items()) for s in free
+           if s in j["eligible"] and j.get("units",1)<=tick["slots"]]
     yield ()
     for edge in edges:
         yield (edge,)
     if tick["slots"]==2:
         for x,y in combinations(edges,2):
-            if x[1]!=y[1] and queue[x[0]]["person"]!=queue[y[0]]["person"]:
+            if (x[1]!=y[1] and queue[x[0]]["person"]!=queue[y[0]]["person"]
+                    and queue[x[0]].get("units",1)+queue[y[0]].get("units",1)<=tick["slots"]):
                 yield (x,y)
 
 
@@ -98,11 +104,16 @@ def audit(ticks,actions):
             jobs[j["id"]]=j
         require(len(plan)<=tick["slots"],"capacity")
         clients=set()
+        occupied=0
         for k,s in plan:
             require(k in jobs and k not in used and jobs[k]["deadline"]>=t,"duplicate or stale service")
             j=jobs[k]
             require(s in tick["available"] and s in j["eligible"] and t not in visits[s],"permission")
             require(j["person"] not in clients,"parallel service")
+            units=j.get("units",1)
+            require(type(units) is int and units in (1,2),"invalid size")
+            occupied+=units
+            require(occupied<=tick["slots"],"slot overflow")
             clients.add(j["person"])
             visits[s].append(t)
             require(sum(t-x<4 for x in visits[s])<=2,"rolling quota")
@@ -110,7 +121,12 @@ def audit(ticks,actions):
     expired=[j for k,j in jobs.items() if k not in used]
     loss=[sum(j["cost"] for j in expired if j["person"]==i) for i in range(PEOPLE)]
     staff=[len(v) for v in visits]
-    return dict(arrived=len(jobs),served=len(used),missed=len(expired),critical=sum(j["cost"]==2 for j in expired),
+    extra={}
+    if any("units" in j for j in jobs.values()):
+        extra=dict(slots_used=sum(jobs[k]["units"] for k in used),
+                   large_served=sum(jobs[k]["units"]==2 for k in used),
+                   large_arrivals=sum(j["units"]==2 for j in jobs.values()))
+    return dict(**extra,arrived=len(jobs),served=len(used),missed=len(expired),critical=sum(j["cost"]==2 for j in expired),
                 worst=max(loss),total=sum(loss),loss=loss,peak_staff=max(staff),staff=staff,
                 wait_ticks=sum(t-jobs[k]["arrival"] for k,t in used.items()))
 
@@ -148,7 +164,7 @@ def advantage(a,b):
             and a["critical"]<=b["critical"] and a["peak_staff"]<=b["peak_staff"])
 
 
-def study():
+def study(mixed=False):
     result={}
     timings={}
     traces=[]
@@ -157,8 +173,8 @@ def study():
         paired={a:dict(win=0,tie=0,loss=0) for a in ARMS if a!="candidate"}
         timings[family]=dict.fromkeys(ARMS,0)
         for n in range(REPEATS):
-            seed=270000+f*100+n
-            ticks=generate(family,seed)
+            seed=(280000 if mixed else 270000)+f*100+n
+            ticks=generate(family,seed,mixed)
             arms={}
             for a in (ARMS if n%2==0 else ARMS[::-1]):
                 arms[a],ns=run(a,ticks)
