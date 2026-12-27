@@ -10,6 +10,29 @@
   },
   "experimental_integrations": [
     {
+      "id": "distribution-d1-d3",
+      "status": "experimental",
+      "seed": "seed-1.0.1",
+      "integration_commit": "93ad0966f89b258d90e46bb12dea2ef0028f9bd6",
+      "guide": "https://github.com/argensite/arquia-eval-001/tree/93ad0966f89b258d90e46bb12dea2ef0028f9bd6/integrations/distribution",
+      "archive": "https://github.com/argensite/arquia-eval-001/archive/93ad0966f89b258d90e46bb12dea2ef0028f9bd6.zip",
+      "integration_report": "https://github.com/argensite/arquia-eval-001/blob/93ad0966f89b258d90e46bb12dea2ef0028f9bd6/integrations/distribution/reference.json",
+      "command": "python -B integrations/distribution/run.py",
+      "external_validation": false,
+      "pilot_manifest_sha256": "fd184403c05e41a958757f51156aa5799d76315b0fa87ad4e9d47bbe3a7965e0"
+    },
+    {
+      "id": "shared-capacity-d4-d5",
+      "status": "experimental",
+      "seed": "seed-1.0.1",
+      "integration_commit": "c2fb262ab236a3d068026946878e24fa99e3e6a7",
+      "guide": "https://github.com/argensite/arquia-eval-001/tree/c2fb262ab236a3d068026946878e24fa99e3e6a7/integrations/shared_capacity",
+      "archive": "https://github.com/argensite/arquia-eval-001/archive/c2fb262ab236a3d068026946878e24fa99e3e6a7.zip",
+      "integration_report": "https://github.com/argensite/arquia-eval-001/blob/c2fb262ab236a3d068026946878e24fa99e3e6a7/integrations/shared_capacity/README.md",
+      "command": "python -B integrations/shared_capacity/run.py",
+      "external_validation": false
+    },
+    {
       "id": "runtime-v2-paired",
       "status": "experimental",
       "seed": "seed-1.0.1",
