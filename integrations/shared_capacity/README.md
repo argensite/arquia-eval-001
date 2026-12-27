@@ -1,3 +1,21 @@
+# D6 y D7 · ¿Se puede anticipar el daño? / Can planning prevent harm?
+
+Desde la raíz del ZIP, con Python 3.10 o posterior, sin claves ni conexión. Run offline from the extracted repository root with Python 3.10 or newer.
+
+```sh
+python -B integrations/shared_capacity/replay_planning.py
+```
+
+Para conservar las asignaciones, agregá `--out audit-planning` y usá una carpeta nueva. Add that option to save traces to a new directory. The command checks 18 tests, both complete trajectory hashes, family summaries and the separate hindsight search. Decision timings are measured again and excluded from the comparison.
+
+[Protocolo local previo](REPLANNING.md) · [D6](D6.md) · [Réplica interna D7](D7.md) · [D6 por familia](D6.json) · [D7 por familia](D7.json) · [Alternativas retrospectivas](D6-offline.json)
+
+Ambos métodos simularon un turno adicional sin observar el futuro. En 128 escenarios de D6 el peor daño individual bajó en 4, empató en 123 y subió en 1 frente al reforzado con planificación. En 256 de D7 bajó en 8, empató en 248 y subió en 0. En D7 la candidata atendió 11 solicitudes menos. Tres mejoras entre los dos estudios cumplieron las salvaguardas por escenario. En las tres aumentó la pérdida de otro solicitante. Ninguna serie demostró la ventaja exigida. Con el futuro completo encontramos mejores planes en dos de tres casos históricos. Esa búsqueda adicional surgió después del ensayo y queda fuera del contraste.
+
+Both policies projected one additional round without future observations. Against the strengthened planner the worst individual loss improved, tied or worsened in 4/123/1 schedules in D6 and 8/248/0 in D7. The candidate served 11 fewer requests in D7. Only three improvements across the studies met the per-schedule safeguards. Each increased another applicant’s loss. Neither series met the primary criterion. A separate exploratory search with full hindsight found better schedules in two of three historical cases. These programmed simulations have no external validation.
+
+---
+
 # D4 y D5 · ¿A quién perjudica la escasez?
 
 Desde la raíz del repositorio extraído, con Python 3.10 o posterior, sin red ni claves. From the extracted repository root, using Python 3.10 or newer.

@@ -28,6 +28,14 @@ Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la ra
 
 ## Integración experimental · Experimental integration
 
+**[Planificación D6–D7 · Planning](https://github.com/argensite/arquia-eval-001/tree/4ad3262a12d1669ef20d59a8461cba371d0b45f3/integrations/shared_capacity)** · [Descarga experimental / Experimental download](https://arquia.live/ARQUIA/eval-001/runtime.html#d6-d7)
+
+`python -B integrations/shared_capacity/replay_planning.py`
+
+En 384 escenarios sintéticos, ninguna de las dos series demostró ventaja general frente al control con la misma capacidad de planificación. La búsqueda retrospectiva se informa por separado.
+
+Across 384 synthetic schedules neither study established an overall advantage against the equally equipped planner. Hindsight results are reported separately.
+
 **[Reproducir D1–D3 · Replay D1–D3](https://github.com/argensite/arquia-eval-001/tree/93ad0966f89b258d90e46bb12dea2ef0028f9bd6/integrations/distribution)** · **[Capacidad compartida D4–D5 · Shared capacity](https://github.com/argensite/arquia-eval-001/tree/c2fb262ab236a3d068026946878e24fa99e3e6a7/integrations/shared_capacity)**
 
 La candidata igualó al control reforzado en D1. En los ensayos de capacidad compartida tampoco se demostró una ventaja general. Material experimental sin validación externa.
