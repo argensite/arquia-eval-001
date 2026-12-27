@@ -1,9 +1,9 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import argparse
+from run import execute
 import d11
 import d12
-from run import execute
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
