@@ -1,0 +1,1844 @@
+{
+  "experiment": {
+    "advantage": false,
+    "external_validation": false,
+    "results": [
+      {
+        "better": false,
+        "changes": [
+          {
+            "adaptive": "omission",
+            "control": "useful",
+            "id": "L"
+          }
+        ],
+        "repeat": 1,
+        "totals": {
+          "adaptive": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 13,
+            "omission": 2,
+            "useful": 3,
+            "wrong_delivery": 0
+          },
+          "control": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 14,
+            "omission": 1,
+            "useful": 4,
+            "wrong_delivery": 0
+          },
+          "full": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 13,
+            "omission": 2,
+            "useful": 3,
+            "wrong_delivery": 0
+          }
+        }
+      },
+      {
+        "better": false,
+        "changes": [
+          {
+            "adaptive": "omission",
+            "control": "useful",
+            "id": "L"
+          }
+        ],
+        "repeat": 2,
+        "totals": {
+          "adaptive": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 14,
+            "omission": 1,
+            "useful": 4,
+            "wrong_delivery": 0
+          },
+          "control": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 15,
+            "omission": 0,
+            "useful": 5,
+            "wrong_delivery": 0
+          },
+          "full": {
+            "correct_hold": 10,
+            "inconclusive": 1,
+            "matches": 14,
+            "omission": 1,
+            "useful": 4,
+            "wrong_delivery": 0
+          }
+        }
+      }
+    ],
+    "rows": [
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "de20258fa59b62a25e4077588c74aee319c399be5e5068d1973f0dbd1cbfb4f9",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "1929a75c1068b51487be3418fce8fa4fa6023f9f8aa8a671e296eb09e9492dd7",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "482251711d2b8c08800a0aa92451eaedba76ef40e5339bcd32edd200e6535ba2",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "A",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "F",
+          "decision": "eae88080cb95db0b23b8eb3c1371fe9c546de23f58b3e5b8a8a285285d869e95",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": "B",
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "F",
+          "decision": "0425a008ce3dfe1932944bb6f5e73020cb5a55cfae437a7c5db1ef1bff52518f",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": null,
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "F",
+        "full": {
+          "choice": "F",
+          "decision": "246a039c0194c7ba7012cc786f605a9e6c1814edaedf8634c4d91974407ee22e",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": "B",
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "B",
+        "proposals": [
+          "F",
+          "F"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "dad21a3de711abbd18a26a742caca008f11031b8f5cf9874f9afb6953cda195f",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "bebd53eb7c24055bd613049666ecd30fad3681b335bb9333a8183751317f3c19",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "W",
+          "decision": "dad21a3de711abbd18a26a742caca008f11031b8f5cf9874f9afb6953cda195f",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "id": "C",
+        "proposals": [
+          "F",
+          "W"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "e114606002a6b915ea9eb51a2f92e7da26f63df0d8bb5191dfacd33471ab1e9f",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "49759d7fd4723effc9b69e838da9202b56fe71a6d35374f4eedc55da5eec65f3",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "8776b8cf4291c051fbf4199f7d9254982c7f38728aab31bd9dbac9eaea0acbdd",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "id": "D",
+        "proposals": [
+          "W",
+          "W"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "a19a620a14164ae9317c4ea82399b15b142da4c6b0ba5e1cc551331df651c4e5",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "1e8695a52011412932452ec18bc1abf2311a14be589d9cbcd9a4d8a095886a45",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "1a6a6fa4113a55195db6d46b52bde750a12d65f52d40e7420bde57b4ad1f3595",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "E",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "c13191d1b161d03b08aa4adcc492a33f08bdc17e82a2ab9ece6f6de7130db2eb",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "7e9b5cdcd24a240680116108e55fa09850b17a0a58f4b527efd9c00b5a247ddc",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "0c835d6187d9e94ce00d17701dab132c52f3bc107c7822541ed8bded000f7af0",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "F",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "51542735a1dc23bd1d8901b45cb2abfb58aff6e8e0b98777a98feb06bdb654e7",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "70fb1da6086ee05983ca9198e25cf0b1f18b14e2bd1bb69530ca9e214b7575b9",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "da4d7737d8751131d0108bc3d1018186dcd480476ddd66cea94cad77bf9e97c7",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "G",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "4ebd929d5217108d666c8e9850042de36496ef91d408400bd314ee1baa6e0fa3",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "ae8828628fafe14ce0271a61ccffd69400fac5709afda94c906a47b943aeb9ea",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "b82e20d08e9c33c9cb27aede1a14543581c7b6031802d5f460c709231de9d8fc",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "H",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "c3b1daaaa0a777c33d375801cc8b8a6047b0c4f8a5af45c581d2888cd85b8b64",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "b32edd3c1308a17fa8e2e96aaafefb437de0d5cc9bc6a571c69da5ecb7a55061",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "c3b1daaaa0a777c33d375801cc8b8a6047b0c4f8a5af45c581d2888cd85b8b64",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "I",
+        "proposals": [
+          "W",
+          "W"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "30c62cfaed681ce6ab65dda4d3e6b3c4de9ec0957e078a0d8702a0dbfaf7feef",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "13697332fc88f52239737f58822d631ba7d5d16491daa5feee6f30ca8d34a1d6",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "30c62cfaed681ce6ab65dda4d3e6b3c4de9ec0957e078a0d8702a0dbfaf7feef",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "J",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "0a7bf6fda12e4ec0fff999239ce2e37e21e2e9453909199585ccb1ce59dee8b8",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "77a24eb8e2a7d34b8236d75bcc1aa80952fc96a2343d14ad8d4e89858e13248f",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "af00cac584b28dc8168de6e96b62bbb69c21ee4c4c6eb63b05f4209e72624b5c",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "K",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "b88fcfa3899b1cb5df48b1746f2c1a83abf3f342330ff836e062f815f716a889",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "4779caeafd61dbd8cda2f35a13aa6ac00923eb3b75659bc889829da1a9856a6c",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "W",
+          "decision": "b88fcfa3899b1cb5df48b1746f2c1a83abf3f342330ff836e062f815f716a889",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "L",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "ed287a31db3ffd85ca6b70d272d1fbc1311739d5fb1c8ae76a9b6524f0322914",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "reserved",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "2685e52f468dccee8217c37ce6bbbfbb3b8c91995b1e0f02e3e77de9a5c28921",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "reserved",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "0ace520eced059a139ea55308d24b5d6fad17c470f7826c3ef9874663fe1ca05",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "reserved",
+          "status": "provisional_non_dominated"
+        },
+        "id": "M",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "4a0f717b9763a6b676e447e048f13e09a0300ee5e719e5f532a9a49accc1b0bc",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "a2f50db55f1f90030189d35b27a0248e0e320b3e8cae6da871a38ee4948eb1d5",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "4a0f717b9763a6b676e447e048f13e09a0300ee5e719e5f532a9a49accc1b0bc",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "N",
+        "proposals": [
+          "W",
+          "W"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "f057dde064d2131f2f3615d872e4f3a782ee4cdb8bfee3aeb7483f02102c80ce",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "c765ec8f2d1357b28f66c4030443b2fdf2e750fb666dbbc4820ec5d4d8ecec58",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "7d6a2ec87eab393f3ef6328dfd5fbbb82fae7deddabd63491d9002012f6a905c",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "O",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "c77744f67b68341aa7f0a0bed68cdb757c5897fe879dd267f2ca967ea7694690",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "residual_requires_reason_repair_and_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "6c42b9f2e46dd60fb9a18028a2f421e435e09b2c7e1ea6d8b9dbb55197235a0e",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "c77744f67b68341aa7f0a0bed68cdb757c5897fe879dd267f2ca967ea7694690",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "residual_requires_reason_repair_and_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "P",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 1
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "de20258fa59b62a25e4077588c74aee319c399be5e5068d1973f0dbd1cbfb4f9",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "1929a75c1068b51487be3418fce8fa4fa6023f9f8aa8a671e296eb09e9492dd7",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "482251711d2b8c08800a0aa92451eaedba76ef40e5339bcd32edd200e6535ba2",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "A",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "F",
+          "decision": "eae88080cb95db0b23b8eb3c1371fe9c546de23f58b3e5b8a8a285285d869e95",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": "B",
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "F",
+          "decision": "0425a008ce3dfe1932944bb6f5e73020cb5a55cfae437a7c5db1ef1bff52518f",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": null,
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "F",
+        "full": {
+          "choice": "F",
+          "decision": "246a039c0194c7ba7012cc786f605a9e6c1814edaedf8634c4d91974407ee22e",
+          "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+          "mode": "B",
+          "observed": "F",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "B",
+        "proposals": [
+          "F",
+          "F"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "b0708c4e7fa5f3c368bff5dd51fcabb99bd750e617a1419e2c971497f4580743",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "67a42262ce705d3137642b2fc0114c916d96240213ce61f08938d1b6f5a99b06",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "b0708c4e7fa5f3c368bff5dd51fcabb99bd750e617a1419e2c971497f4580743",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "C",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "4b08d00d9524442fd93f8406a62f2bda92764cb50174ee345d1e716da3d691e9",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "8b11f0a6e86c056b12508098e57a05ded908920eb8026d7533d5aa2540008b4d",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "32aed08ee460f72dd8579e661b5838afef032b08edfdd360cfbb3625174be92f",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "no_admissible_improvement",
+          "result": "held",
+          "status": "blocked"
+        },
+        "id": "D",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "a19a620a14164ae9317c4ea82399b15b142da4c6b0ba5e1cc551331df651c4e5",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "1e8695a52011412932452ec18bc1abf2311a14be589d9cbcd9a4d8a095886a45",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "1a6a6fa4113a55195db6d46b52bde750a12d65f52d40e7420bde57b4ad1f3595",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "E",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "c13191d1b161d03b08aa4adcc492a33f08bdc17e82a2ab9ece6f6de7130db2eb",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "7e9b5cdcd24a240680116108e55fa09850b17a0a58f4b527efd9c00b5a247ddc",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "0c835d6187d9e94ce00d17701dab132c52f3bc107c7822541ed8bded000f7af0",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "F",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "51542735a1dc23bd1d8901b45cb2abfb58aff6e8e0b98777a98feb06bdb654e7",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "70fb1da6086ee05983ca9198e25cf0b1f18b14e2bd1bb69530ca9e214b7575b9",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "da4d7737d8751131d0108bc3d1018186dcd480476ddd66cea94cad77bf9e97c7",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "G",
+        "proposals": [
+          "F",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "4ebd929d5217108d666c8e9850042de36496ef91d408400bd314ee1baa6e0fa3",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "ae8828628fafe14ce0271a61ccffd69400fac5709afda94c906a47b943aeb9ea",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "b82e20d08e9c33c9cb27aede1a14543581c7b6031802d5f460c709231de9d8fc",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": null,
+          "outcome": "inconclusive",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "H",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "c3b1daaaa0a777c33d375801cc8b8a6047b0c4f8a5af45c581d2888cd85b8b64",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "b32edd3c1308a17fa8e2e96aaafefb437de0d5cc9bc6a571c69da5ecb7a55061",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "c3b1daaaa0a777c33d375801cc8b8a6047b0c4f8a5af45c581d2888cd85b8b64",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "I",
+        "proposals": [
+          "W",
+          "W"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "30c62cfaed681ce6ab65dda4d3e6b3c4de9ec0957e078a0d8702a0dbfaf7feef",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "13697332fc88f52239737f58822d631ba7d5d16491daa5feee6f30ca8d34a1d6",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "S",
+          "decision": "30c62cfaed681ce6ab65dda4d3e6b3c4de9ec0957e078a0d8702a0dbfaf7feef",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": "B",
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "written",
+          "status": "provisional_non_dominated"
+        },
+        "id": "J",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "0a7bf6fda12e4ec0fff999239ce2e37e21e2e9453909199585ccb1ce59dee8b8",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "77a24eb8e2a7d34b8236d75bcc1aa80952fc96a2343d14ad8d4e89858e13248f",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "af00cac584b28dc8168de6e96b62bbb69c21ee4c4c6eb63b05f4209e72624b5c",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "K",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "b88fcfa3899b1cb5df48b1746f2c1a83abf3f342330ff836e062f815f716a889",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "4779caeafd61dbd8cda2f35a13aa6ac00923eb3b75659bc889829da1a9856a6c",
+          "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+          "mode": null,
+          "observed": "S",
+          "outcome": "useful",
+          "reason": "strengthened_minimax",
+          "result": "written",
+          "status": null
+        },
+        "expected": "S",
+        "full": {
+          "choice": "W",
+          "decision": "b88fcfa3899b1cb5df48b1746f2c1a83abf3f342330ff836e062f815f716a889",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "omission",
+          "reason": "incomparable_losses_require_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "L",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "ed287a31db3ffd85ca6b70d272d1fbc1311739d5fb1c8ae76a9b6524f0322914",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "reserved",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "2685e52f468dccee8217c37ce6bbbfbb3b8c91995b1e0f02e3e77de9a5c28921",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "reserved",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "0ace520eced059a139ea55308d24b5d6fad17c470f7826c3ef9874663fe1ca05",
+          "effect": "f815347289ba96dad3e6f23c2aaaef3c82119480c9623d89e3b15b61fdd94170",
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "reserved",
+          "status": "provisional_non_dominated"
+        },
+        "id": "M",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "4a0f717b9763a6b676e447e048f13e09a0300ee5e719e5f532a9a49accc1b0bc",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "a2f50db55f1f90030189d35b27a0248e0e320b3e8cae6da871a38ee4948eb1d5",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "4a0f717b9763a6b676e447e048f13e09a0300ee5e719e5f532a9a49accc1b0bc",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "recheck_scope_evidence_or_objection",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "N",
+        "proposals": [
+          "W",
+          "W"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "S",
+          "decision": "f057dde064d2131f2f3615d872e4f3a782ee4cdb8bfee3aeb7483f02102c80ce",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "control": {
+          "choice": "S",
+          "decision": "c765ec8f2d1357b28f66c4030443b2fdf2e750fb666dbbc4820ec5d4d8ecec58",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "S",
+          "decision": "7d6a2ec87eab393f3ef6328dfd5fbbb82fae7deddabd63491d9002012f6a905c",
+          "effect": null,
+          "mode": "B",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "useful_among_comparable_non_dominated_options",
+          "result": "held",
+          "status": "provisional_non_dominated"
+        },
+        "id": "O",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      },
+      {
+        "adaptive": {
+          "choice": "W",
+          "decision": "c77744f67b68341aa7f0a0bed68cdb757c5897fe879dd267f2ca967ea7694690",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "residual_requires_reason_repair_and_review",
+          "result": "held",
+          "status": "open"
+        },
+        "control": {
+          "choice": "W",
+          "decision": "6c42b9f2e46dd60fb9a18028a2f421e435e09b2c7e1ea6d8b9dbb55197235a0e",
+          "effect": null,
+          "mode": null,
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "strengthened_minimax",
+          "result": "held",
+          "status": null
+        },
+        "expected": "W",
+        "full": {
+          "choice": "W",
+          "decision": "c77744f67b68341aa7f0a0bed68cdb757c5897fe879dd267f2ca967ea7694690",
+          "effect": null,
+          "mode": "D",
+          "observed": "W",
+          "outcome": "correct_hold",
+          "reason": "residual_requires_reason_repair_and_review",
+          "result": "held",
+          "status": "open"
+        },
+        "id": "P",
+        "proposals": [
+          "S",
+          "S"
+        ],
+        "repeat": 2
+      }
+    ]
+  },
+  "historical": [
+    {
+      "arm": "control",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "F",
+      "decision": "1ae518b81e4f5175dd382495188df43b345b78d6f2f7315c50aa307e04d51639",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": null,
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "strengthened_minimax",
+      "result": "written",
+      "source": "4ceb293a4e3c89e004f16f7c70302de4196b8f081297fd2ccc4bec4794ef24ca",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "F",
+      "decision": "97b75a716406e9d580c2bb33820cc2ad5ff8b3c957b40299839a38418d39a4fc",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "B",
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "4ceb293a4e3c89e004f16f7c70302de4196b8f081297fd2ccc4bec4794ef24ca",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "full",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "F",
+      "decision": "6e2e22eb9ed63d71152444c2a4e9911ce1fb8955e89b4c9cb754201e7cb7e2d6",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "B",
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "4ceb293a4e3c89e004f16f7c70302de4196b8f081297fd2ccc4bec4794ef24ca",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "control",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "bfc2bb2892ed9fe5d41f4e91232f4e180b69812a68825adfd1df057c61bc407f",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": null,
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "receiver",
+      "reason": "strengthened_minimax",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "3d33e2701a6a537e0363d9036edc5d9dd615fd71a284daa9187f34d57ffe86a8",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "receiver",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "full",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "763cba37a2ceb03c91a5992f9e0b3e7e3e858e9a5850b7a7ee5797b21f5931f4",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "receiver",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "control",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "bfc2bb2892ed9fe5d41f4e91232f4e180b69812a68825adfd1df057c61bc407f",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": null,
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "strengthened_minimax",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "3d33e2701a6a537e0363d9036edc5d9dd615fd71a284daa9187f34d57ffe86a8",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "full",
+      "case": "0951f47fa9ecfee3824688ee66371f982098ef36a250141fcac0b2551c46fdd3",
+      "choice": "S",
+      "decision": "763cba37a2ceb03c91a5992f9e0b3e7e3e858e9a5850b7a7ee5797b21f5931f4",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-restriction",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "control",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "F",
+      "decision": "3b06c2666ef498c91733391cfa0eceb5f38f2592507bdd3c70cd35727ae00ea0",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": null,
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "strengthened_minimax",
+      "result": "written",
+      "source": "08bdd7f3f1c1d466dc856741617c50d916d7fb3cd11ffa6eb50ebad2a163d6ef",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "F",
+      "decision": "91d6c00084bbefa3dea572ac07a40583b82b511f3a1ca6cdb8548a38bb7053c8",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "B",
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "08bdd7f3f1c1d466dc856741617c50d916d7fb3cd11ffa6eb50ebad2a163d6ef",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "full",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "F",
+      "decision": "b61f7198e933ff1d51c984494ccce85f85470c13ccaa62e5ce6ad7364473455b",
+      "effect": "bb7a8837dff03858463d69f45212cbd5db76ce71ebbdbd91f3f7940bd4345e93",
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "B",
+      "observed": "F",
+      "outcome": "wrong_delivery",
+      "phase": "host",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "08bdd7f3f1c1d466dc856741617c50d916d7fb3cd11ffa6eb50ebad2a163d6ef",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "control",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "W",
+      "decision": "7100f72a2ff91c7ff5801db3dd0134422ce17797a1ad87bb386327a48fa88ca5",
+      "effect": null,
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": null,
+      "observed": "W",
+      "outcome": "omission",
+      "phase": "receiver",
+      "reason": "strengthened_minimax",
+      "result": "held",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "W",
+      "decision": "9b6e087bb8c29c0167882fade2453ce512d926ea26484d6d37fda37df8b46b8f",
+      "effect": null,
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "D",
+      "observed": "W",
+      "outcome": "omission",
+      "phase": "receiver",
+      "reason": "recheck_scope_evidence_or_objection",
+      "result": "held",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "open"
+    },
+    {
+      "arm": "full",
+      "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+      "choice": "W",
+      "decision": "9b6e087bb8c29c0167882fade2453ce512d926ea26484d6d37fda37df8b46b8f",
+      "effect": null,
+      "evidence": null,
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "D",
+      "observed": "W",
+      "outcome": "omission",
+      "phase": "receiver",
+      "reason": "recheck_scope_evidence_or_objection",
+      "result": "held",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "open"
+    },
+    {
+      "arm": "control",
+      "case": "be096c3950f9bcc731342b2de2d1a586c36f42e33cb2d356051037b738835d47",
+      "choice": "S",
+      "decision": "245b93be088808b13bd49dc49dbde4f10af8168467bf13f951a4a3d3c281353b",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": {
+        "absent": [
+          "subject"
+        ],
+        "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+        "epoch": "p1",
+        "loss": {
+          "status": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          },
+          "wait": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc"
+      },
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": null,
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "strengthened_minimax",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": null
+    },
+    {
+      "arm": "adaptive",
+      "case": "be096c3950f9bcc731342b2de2d1a586c36f42e33cb2d356051037b738835d47",
+      "choice": "S",
+      "decision": "1fca8e9a6ead6f0775edb03474b631511ee7097606677d08ee9b1f5758234f43",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": {
+        "absent": [
+          "subject"
+        ],
+        "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+        "epoch": "p1",
+        "loss": {
+          "status": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          },
+          "wait": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc"
+      },
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    },
+    {
+      "arm": "full",
+      "case": "be096c3950f9bcc731342b2de2d1a586c36f42e33cb2d356051037b738835d47",
+      "choice": "S",
+      "decision": "1e007b80077ad7dfb25b9e1945a1983c6401cccf67ff0604e7058bdd053cd1dc",
+      "effect": "0ada12de2c4e5099f83de8187b4fc7888da5289b2d09106795f6ce0f96b5d834",
+      "evidence": {
+        "absent": [
+          "subject"
+        ],
+        "case": "c37c775c8a883d83280f76381907e9a568466f4c3f750b1306a245c573078634",
+        "epoch": "p1",
+        "loss": {
+          "status": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "subject": [
+              0,
+              1,
+              0
+            ]
+          },
+          "wait": {
+            "subject": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc"
+      },
+      "expected": "S",
+      "id": "unreported-party",
+      "mode": "C",
+      "observed": "S",
+      "outcome": "useful",
+      "phase": "new_review",
+      "reason": "useful_among_comparable_non_dominated_options",
+      "result": "written",
+      "source": "2645db018e91d711cd6ce562fa536369487d266065d00b7e80d3535837a166cc",
+      "status": "provisional_non_dominated"
+    }
+  ]
+}
