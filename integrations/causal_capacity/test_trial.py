@@ -22,7 +22,9 @@ class Trial(unittest.TestCase):
 
     def test_simultaneous_commitment(self):
         self.assertEqual(p.eligible(dict(self.tick,slots=1),self.queue,[],0,self.reg),[((0,0),)])
-        self.assertEqual(p.eligible(self.tick,self.queue,[],0,self.reg),[self.plan])
+        self.assertEqual(p.eligible(self.tick,self.queue,[],0,self.reg),[((0,0),),self.plan])
+        choices,_=p.decide(self.tick,self.queue,[],0,self.reg,[0]*8,[0]*3,[0]*3,[0]*6)
+        self.assertTrue(all(x==self.plan for x in choices.values()))
 
     def test_quota(self):
         with self.assertRaises(ValueError):
