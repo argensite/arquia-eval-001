@@ -86,7 +86,8 @@ def prepare(case, reg, proposals):
         for p in c["absent"]:
             entry=reg.get("agreements",{})
             a=entry.get(p) if type(entry) is dict else None
-            if (type(a) is not dict or a.get("binding")!=fingerprint(case) or a.get("party")!=p
+            if (not f["agreement"] or f["object"] or not f["repair"]
+                or type(a) is not dict or a.get("binding")!=fingerprint(case) or a.get("party")!=p
                 or a.get("effect")!=options["status"]["effect_sha256"] or a.get("valid") is not True
                 or a.get("objection") is not False or a.get("repair") is not True
                 or type(a.get("prior")) is not int or type(a.get("quota")) is not int
