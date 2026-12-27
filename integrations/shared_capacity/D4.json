@@ -1,0 +1,336 @@
+{
+  "advantage": false,
+  "independent_validation": false,
+  "summary": {
+    "burst": {
+      "paired": {
+        "edf": {
+          "loss": 0,
+          "tie": 26,
+          "win": 6
+        },
+        "no_history": {
+          "loss": 0,
+          "tie": 27,
+          "win": 5
+        },
+        "reinforced": {
+          "loss": 0,
+          "tie": 32,
+          "win": 0
+        },
+        "rotation": {
+          "loss": 5,
+          "tie": 17,
+          "win": 10
+        }
+      },
+      "passes": {
+        "edf": false,
+        "no_history": false,
+        "reinforced": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 861,
+          "critical": 34,
+          "missed": 205,
+          "peak_staff": 234,
+          "served": 656,
+          "total": 239,
+          "wait_ticks": 575,
+          "worst": 87
+        },
+        "edf": {
+          "arrived": 861,
+          "critical": 34,
+          "missed": 204,
+          "peak_staff": 235,
+          "served": 657,
+          "total": 238,
+          "wait_ticks": 590,
+          "worst": 95
+        },
+        "no_history": {
+          "arrived": 861,
+          "critical": 34,
+          "missed": 204,
+          "peak_staff": 235,
+          "served": 657,
+          "total": 238,
+          "wait_ticks": 590,
+          "worst": 93
+        },
+        "reinforced": {
+          "arrived": 861,
+          "critical": 34,
+          "missed": 205,
+          "peak_staff": 234,
+          "served": 656,
+          "total": 239,
+          "wait_ticks": 575,
+          "worst": 87
+        },
+        "rotation": {
+          "arrived": 861,
+          "critical": 24,
+          "missed": 224,
+          "peak_staff": 233,
+          "served": 637,
+          "total": 248,
+          "wait_ticks": 479,
+          "worst": 94
+        }
+      }
+    },
+    "steady": {
+      "paired": {
+        "edf": {
+          "loss": 0,
+          "tie": 24,
+          "win": 8
+        },
+        "no_history": {
+          "loss": 0,
+          "tie": 27,
+          "win": 5
+        },
+        "reinforced": {
+          "loss": 0,
+          "tie": 32,
+          "win": 0
+        },
+        "rotation": {
+          "loss": 6,
+          "tie": 11,
+          "win": 15
+        }
+      },
+      "passes": {
+        "edf": true,
+        "no_history": true,
+        "reinforced": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 826,
+          "critical": 18,
+          "missed": 197,
+          "peak_staff": 228,
+          "served": 629,
+          "total": 215,
+          "wait_ticks": 486,
+          "worst": 77
+        },
+        "edf": {
+          "arrived": 826,
+          "critical": 19,
+          "missed": 197,
+          "peak_staff": 228,
+          "served": 629,
+          "total": 216,
+          "wait_ticks": 499,
+          "worst": 87
+        },
+        "no_history": {
+          "arrived": 826,
+          "critical": 19,
+          "missed": 197,
+          "peak_staff": 228,
+          "served": 629,
+          "total": 216,
+          "wait_ticks": 495,
+          "worst": 83
+        },
+        "reinforced": {
+          "arrived": 826,
+          "critical": 18,
+          "missed": 197,
+          "peak_staff": 228,
+          "served": 629,
+          "total": 215,
+          "wait_ticks": 486,
+          "worst": 77
+        },
+        "rotation": {
+          "arrived": 826,
+          "critical": 17,
+          "missed": 211,
+          "peak_staff": 224,
+          "served": 615,
+          "total": 228,
+          "wait_ticks": 327,
+          "worst": 90
+        }
+      }
+    },
+    "unequal_access": {
+      "paired": {
+        "edf": {
+          "loss": 0,
+          "tie": 21,
+          "win": 11
+        },
+        "no_history": {
+          "loss": 0,
+          "tie": 24,
+          "win": 8
+        },
+        "reinforced": {
+          "loss": 0,
+          "tie": 32,
+          "win": 0
+        },
+        "rotation": {
+          "loss": 7,
+          "tie": 14,
+          "win": 11
+        }
+      },
+      "passes": {
+        "edf": false,
+        "no_history": false,
+        "reinforced": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 913,
+          "critical": 29,
+          "missed": 293,
+          "peak_staff": 236,
+          "served": 620,
+          "total": 322,
+          "wait_ticks": 466,
+          "worst": 115
+        },
+        "edf": {
+          "arrived": 913,
+          "critical": 29,
+          "missed": 293,
+          "peak_staff": 234,
+          "served": 620,
+          "total": 322,
+          "wait_ticks": 484,
+          "worst": 127
+        },
+        "no_history": {
+          "arrived": 913,
+          "critical": 29,
+          "missed": 293,
+          "peak_staff": 235,
+          "served": 620,
+          "total": 322,
+          "wait_ticks": 479,
+          "worst": 124
+        },
+        "reinforced": {
+          "arrived": 913,
+          "critical": 29,
+          "missed": 293,
+          "peak_staff": 236,
+          "served": 620,
+          "total": 322,
+          "wait_ticks": 466,
+          "worst": 115
+        },
+        "rotation": {
+          "arrived": 913,
+          "critical": 31,
+          "missed": 303,
+          "peak_staff": 235,
+          "served": 610,
+          "total": 334,
+          "wait_ticks": 366,
+          "worst": 123
+        }
+      }
+    },
+    "withdrawals": {
+      "paired": {
+        "edf": {
+          "loss": 2,
+          "tie": 20,
+          "win": 10
+        },
+        "no_history": {
+          "loss": 1,
+          "tie": 22,
+          "win": 9
+        },
+        "reinforced": {
+          "loss": 0,
+          "tie": 32,
+          "win": 0
+        },
+        "rotation": {
+          "loss": 7,
+          "tie": 9,
+          "win": 16
+        }
+      },
+      "passes": {
+        "edf": false,
+        "no_history": false,
+        "reinforced": false,
+        "rotation": false
+      },
+      "totals": {
+        "candidate": {
+          "arrived": 913,
+          "critical": 45,
+          "missed": 348,
+          "peak_staff": 207,
+          "served": 565,
+          "total": 393,
+          "wait_ticks": 510,
+          "worst": 120
+        },
+        "edf": {
+          "arrived": 913,
+          "critical": 44,
+          "missed": 348,
+          "peak_staff": 205,
+          "served": 565,
+          "total": 392,
+          "wait_ticks": 526,
+          "worst": 130
+        },
+        "no_history": {
+          "arrived": 913,
+          "critical": 44,
+          "missed": 348,
+          "peak_staff": 205,
+          "served": 565,
+          "total": 392,
+          "wait_ticks": 516,
+          "worst": 130
+        },
+        "reinforced": {
+          "arrived": 913,
+          "critical": 45,
+          "missed": 348,
+          "peak_staff": 207,
+          "served": 565,
+          "total": 393,
+          "wait_ticks": 510,
+          "worst": 120
+        },
+        "rotation": {
+          "arrived": 913,
+          "critical": 44,
+          "missed": 352,
+          "peak_staff": 204,
+          "served": 561,
+          "total": 396,
+          "wait_ticks": 411,
+          "worst": 133
+        }
+      }
+    }
+  },
+  "trace_sha256": "b28ca271997f646382ec36d68c4b8b6b31e518ad4460cd00747f3f2fa2fcd7c5",
+  "trials": 128
+}
