@@ -49,6 +49,10 @@ jobs:
           python -B integrations/distribution/run.py --out checks/distribution
           python -B integrations/shared_capacity/run.py
           python -B integrations/shared_capacity/replay_planning.py
+      - name: Check causal planning traces D8 to D10 and D6-D7 diagnosis
+        env:
+          PYTHONUTF8: "1"
+        run: python -B integrations/causal_capacity/verify.py --only-new
       - name: Custody pilot controls
         run: python -B -m unittest -v experiments.custody_pilot.test_pilot
       - name: Observed effect controls
