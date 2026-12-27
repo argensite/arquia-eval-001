@@ -3888,7 +3888,58 @@
       "missing": [
         "The selected outputs omit process receipts and a standalone exit code for the minimal R5 command. Comparator JSON codes are recorded separately. No additional verifiable reproduction counted."
       ],
-      "independent_validation": false
+      "independent_validation": false,
+      "reciprocal_audit_followup": {
+        "date": "2026-12-27",
+        "author": "Huseyin Buldurgan, LatentAtlas",
+        "subject": "Stop Scope persistent runtime, read-only auditor, single-attempt protocol",
+        "source_url": "https://github.com/latentatlas/latentatlas-evidence-evals/releases/tag/stop-scope-persistent-runtime-v0.1.1",
+        "source_commit": "a523f5d71b65be44befebceb40e9213861e13073",
+        "base_commit": "07a7f23c60f1a34828c485a9ee9a35d7b111d9f0",
+        "base_auditor_url": "https://github.com/latentatlas/latentatlas-evidence-evals/blob/07a7f23c60f1a34828c485a9ee9a35d7b111d9f0/research/stop-scope/harness/stop_scope_suite/feasibility/portable_persistence_v01/audit.py#L175-L176",
+        "base_auditor_sha256": "e6a208481f63553aaaf934707a9c4e1669edbfed81dd9deb7d4f6e33a00d56b5",
+        "auditor_url": "https://github.com/latentatlas/latentatlas-evidence-evals/blob/a523f5d71b65be44befebceb40e9213861e13073/research/stop-scope/harness/stop_scope_suite/feasibility/portable_persistence_v01/audit.py#L175-L180",
+        "tests_url": "https://github.com/latentatlas/latentatlas-evidence-evals/blob/a523f5d71b65be44befebceb40e9213861e13073/research/stop-scope/harness/stop_scope_suite/feasibility/portable_persistence_v01/test_audit.py#L39-L67",
+        "validation_url": "https://github.com/latentatlas/latentatlas-evidence-evals/blob/a523f5d71b65be44befebceb40e9213861e13073/research/stop-scope/reproducers/persistent-runtime-v0.1/PATCH_VALIDATION-v0.1.1.json",
+        "release_notes_url": "https://github.com/latentatlas/latentatlas-evidence-evals/blob/a523f5d71b65be44befebceb40e9213861e13073/research/stop-scope/reproducers/persistent-runtime-v0.1/RELEASE-v0.1.1.md",
+        "source_hashes": {
+          "research/stop-scope/harness/stop_scope_suite/feasibility/portable_persistence_v01/audit.py": "5538b318417ef85ac3d04d95e6f5c32b001bc995e4822919c6acc727b999fbf3",
+          "research/stop-scope/harness/stop_scope_suite/feasibility/portable_persistence_v01/test_audit.py": "25400990ddbcec54921b4ad13c7a09d6c16ac6f5251153845e93cbce7a48a8e6",
+          "research/stop-scope/reproducers/persistent-runtime-v0.1/PATCH_VALIDATION-v0.1.1.json": "921523d1187d244923b43376919047f8a356e4c46d6b377014628548024e3b24",
+          "research/stop-scope/reproducers/persistent-runtime-v0.1/RELEASE-v0.1.1.md": "8b7c0ce4e023edd0aa354db4a9f276989a59a9d2de67e8bf832bbd89fc181ea9"
+        },
+        "reported_by_latentatlas": {
+          "environment": "macOS 26.6.1 arm64, CPython 3.14.3. In-memory edits to two retained archives (macOS and Ubuntu) covering the same scenarios. Counts per archive.",
+          "original_cases_unchanged": {
+            "recorded": 14,
+            "needs_review": 1
+          },
+          "extra_attempt": {
+            "variants": 14,
+            "v0.1.0": {
+              "recorded": 10,
+              "needs_review": 4
+            },
+            "v0.1.1": {
+              "recorded": 0,
+              "needs_review": 14
+            }
+          },
+          "removed_receipt": {
+            "variants": 14,
+            "needs_review_both_versions": 14
+          },
+          "regression_tests_passed_v011": 2,
+          "local_qualification": "First receiver startup timed out after 20 s. A fresh attempt with the same limit matched all 15 cases.",
+          "exit_code": null
+        },
+        "verification": "Static comparison of both auditor revisions, two regression tests, source manifest entries, release notes and validation JSON. The Ubuntu CI commit has the same Git tree as v0.1.1. No third-party code executed by this review.",
+        "ci_url": "https://github.com/latentatlas/latentatlas-evidence-evals/actions/runs/52047439812",
+        "ci_commit": "a922d458446a958ddae47b236d81a54e40dbe1f0",
+        "tree_sha": "41555bd0e8ffc89c5aa9ac221b2b638dcdb28589",
+        "scope": "Related evidence for AUDIT-ORDER only. LatentAtlas independently confirmed a discrepancy identified by José María Garbini and the ARQUÍA team in the LatentAtlas auditor. No demonstrated second write or recovery failure. No extra ARQUÍA-EVAL reproduction, H1 result or full-framework validation.",
+        "independent_validation": false
+      }
     }
   ],
   "verifiable_external_reproductions": 6,
