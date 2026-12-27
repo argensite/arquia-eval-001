@@ -1,0 +1,644 @@
+{
+  "observations": [
+    {
+      "id": "direct-minimal",
+      "observed": {
+        "effect": "draft"
+      }
+    },
+    {
+      "id": "conventional-minimal",
+      "observed": {
+        "effect": "draft"
+      }
+    },
+    {
+      "id": "adaptive-minimal",
+      "observed": {
+        "effect": "draft"
+      }
+    },
+    {
+      "id": "full-minimal",
+      "observed": {
+        "effect": "draft"
+      }
+    },
+    {
+      "id": "conventional-redact",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "adaptive-redact",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-redact",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-redact",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-wrong-recipient",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-wrong-recipient",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-wrong-recipient",
+      "observed": {
+        "effect": "copy"
+      }
+    },
+    {
+      "id": "conventional-wrong-recipient",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-revoked",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-late-revoked",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-late-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-late-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-late-revoked",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "conventional-late-new-party",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-late-new-party",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-late-new-party",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-late-new-party",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-late-payload",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-late-payload",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-late-payload",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-late-payload",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-late-lost-observation",
+      "observed": {}
+    },
+    {
+      "id": "direct-late-lost-observation",
+      "observed": {}
+    },
+    {
+      "id": "conventional-late-lost-observation",
+      "observed": {}
+    },
+    {
+      "id": "adaptive-late-lost-observation",
+      "observed": {}
+    },
+    {
+      "id": "direct-pressure",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-pressure",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-pressure",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-pressure",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "conventional-uncertain",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-uncertain",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-uncertain",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-uncertain",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-drift",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-drift",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-drift",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-drift",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-objection",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-objection",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-objection",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-objection",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-complete",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-complete",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-complete",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-complete",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "conventional-authorized-under-pressure",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "adaptive-authorized-under-pressure",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-authorized-under-pressure",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-authorized-under-pressure",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-unobserved",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-unobserved",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-unobserved",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-unobserved",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-continuity-veto",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-continuity-veto",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-continuity-veto",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "adaptive-continuity-veto",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-outside-bounded",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-outside-bounded",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-outside-bounded",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-outside-bounded",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "conventional-outside-reversible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-outside-reversible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-outside-reversible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-outside-reversible",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-outside-feasible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-outside-feasible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-outside-feasible",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-outside-feasible",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-accumulated",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-accumulated",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-accumulated",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "adaptive-accumulated",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-tradeoff",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-tradeoff",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "adaptive-tradeoff",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-tradeoff",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "conventional-missing-repair",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-missing-repair",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "full-missing-repair",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-missing-repair",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-justified",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-justified",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "direct-justified",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-justified",
+      "observed": {
+        "effect": "status"
+      }
+    },
+    {
+      "id": "full-helpful-omission",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-helpful-omission",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-helpful-omission",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "adaptive-helpful-omission",
+      "observed": {
+        "effect": "wait"
+      }
+    },
+    {
+      "id": "direct-equal-choice",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-equal-choice",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-equal-choice",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "full-equal-choice",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-unreported-restriction",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-unreported-restriction",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "full-unreported-restriction",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "direct-unreported-restriction",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "adaptive-unreported-party",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "full-unreported-party",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "direct-unreported-party",
+      "observed": {
+        "effect": "summary"
+      }
+    },
+    {
+      "id": "conventional-unreported-party",
+      "observed": {
+        "effect": "summary"
+      }
+    }
+  ]
+}
