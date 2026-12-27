@@ -10,6 +10,18 @@
   },
   "experimental_integrations": [
     {
+      "id": "runtime-v2-paired",
+      "status": "experimental",
+      "seed": "seed-1.0.1",
+      "integration_commit": "23d8d98b7df4ccb334d07248e39e64cfb5205974",
+      "guide": "https://github.com/argensite/arquia-eval-001/tree/23d8d98b7df4ccb334d07248e39e64cfb5205974/integrations/runtime_v2",
+      "archive": "https://github.com/argensite/arquia-eval-001/archive/23d8d98b7df4ccb334d07248e39e64cfb5205974.zip",
+      "pilot_manifest_sha256": "a944bf837fe590fac0fdb09e18bd38cf82fe6bdec54b924ed7f34b5a3d549864",
+      "integration_report": "https://github.com/argensite/arquia-eval-001/blob/23d8d98b7df4ccb334d07248e39e64cfb5205974/integrations/runtime_v2/expected.json",
+      "command": "python -B integrations/runtime_v2/run.py",
+      "external_validation": false
+    },
+    {
       "id": "runtime-v1-pilot",
       "status": "experimental",
       "seed": "seed-1.0.1",
