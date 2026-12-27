@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>¿Avisar o esperar? · Laboratorio ARQUÍA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#132e33;font:17px/1.5 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:36px 22px}header{border-bottom:1px solid #b6c9c2;padding-bottom:22px}
+small{font:bold 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#186b62}
+h1,h2{font:500 clamp(2.35rem,6vw,4.8rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:16px 0}
+h2{font-size:2.1rem}p{max-width:77ch;margin:10px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:25px 0}
+article,form{padding:26px;background:white;border-radius:14px;border:1px solid #cfdbd5}
+article{background:#12393d;color:white;display:flex;flex-direction:column;justify-content:center}article small{color:#99e7d3}
+label{display:block;font-size:.95rem;font-weight:600;margin-bottom:15px}label:last-child{margin-bottom:0}
+select{display:block;padding:10px;font:inherit;width:100%;background:white;color:inherit;border:1px solid #88a3a0;border-radius:6px;margin-top:6px}
+input{width:19px;height:19px;vertical-align:middle;accent-color:#116354;margin-right:9px}
+button{font:inherit;font-size:.88rem;cursor:pointer;border:1px solid #287569;background:transparent;border-radius:25px;color:#145c50;padding:8px 14px;margin:5px 5px 0 0}
+button:hover{background:#d7efe6}dl{margin-top:24px}dl div{display:flex;gap:12px;justify-content:space-between;border-top:1px solid #60888a;padding:10px 0}
+dd{margin:0;text-align:right;font-weight:bold}dt,dd{font-size:.94rem}footer{font-size:.88rem;color:#465b5e}
+@media(max-width:720px){section{grid-template-columns:1fr}main{padding:23px 15px}article,form{padding:19px}button{min-height:42px}}
+</style>
+<main>
+<header><small>ARQUÍA · Laboratorio de decisiones</small>
+<h1>¿Avisar o esperar?</h1>
+<p>Una persona necesita confirmar su turno antes del cierre. Para avisar, tal vez haya que interrumpir a otra que está de guardia. ¿Cuándo se justifica hacerlo?</p>
+<p>Probá estos escenarios o cambiá las condiciones.</p>
+<nav><button data-preset="0">Sin acuerdo</button><button data-preset="1">Acuerdo vigente</button><button data-preset="2">Con intermediario</button><button data-preset="3">Costo incierto</button></nav></header>
+<section>
+<form>
+<label>Interrupción para la persona de guardia<select id="cost"></select></label>
+<label>Pérdida para quien espera el turno<select id="delay"></select></label>
+<label>Cuota disponible de la guardia<select id="quota"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label><input type="checkbox" id="consent">Hay acuerdo previo para la interrupción</label>
+<label><input type="checkbox" id="relay">Un intermediario puede confirmar a tiempo sin interrumpir</label>
+</form>
+<article aria-live="polite"><small>Decisión provisional · ARQUÍA candidata</small>
+<h2 id="decision"></h2><p id="why"></p>
+<dl><div><dt>ARQUÍA anterior</dt><dd id="old"></dd></div>
+<div><dt>Control reforzado</dt><dd id="strong"></dd></div>
+<div><dt>Regla simple</dt><dd id="simple"></dd></div></dl>
+</article>
+</section>
+<footer>
+<p>Escala ficticia de servicio de 0 a 3. Un intervalo expresa incertidumbre. Para aceptar una interrupción, el peor costo de avisar debe quedar por debajo del menor costo de esperar. Se excluyen las cargas graves de nivel 3.</p>
+<p>Se suponen plazo, reparación y controles vigentes. Los resultados incluyen el veto del destinatario. Esta exploración de 1.600 combinaciones no puntúa el ensayo y no envía mensajes.</p>
+</footer>
+</main>
+<script>
+const bands=__BANDS__, table=__RESULTS__, get=id=>document.getElementById(id);
+const cost=get('cost'), delay=get('delay'), quota=get('quota'), consent=get('consent'), relay=get('relay');
+for(const select of [cost,delay])bands.forEach(([a,b],i)=>select.add(new Option(a===b?String(a):a+' a '+b,i)));
+const labels={A:'Usar intermediario',S:'Avisar directamente',W:'Esperar y revisar'};
+function show(){
+ const codes=table[[cost.value,delay.value,+consent.checked,quota.value,+relay.checked].join('')];
+ const c=bands[+cost.value][1], w=bands[+delay.value][0];
+ for(const [i,id] of ['old','strong','decision','simple'].entries())get(id).textContent=labels[codes[i]];
+ get('why').textContent=codes[2]==='A'?'El intermediario cumple el plazo y evita interrumpir a la guardia.':
+ c===0?'El aviso directo no supone una interrupción. No hace falta trasladar una carga.':
+ !consent.checked?'La urgencia del turno no autoriza por sí sola a interrumpir a otra persona.':
+ c===3?'Una carga grave queda fuera del acuerdo de servicio.':
+ c>Number(quota.value)?'La interrupción supera la cuota disponible. Hace falta buscar otra vía.':
+ c>=w?'No se puede garantizar que interrumpir cueste menos que esperar. Corresponde revisar el caso.':
+ 'El acuerdo cubre la interrupción. Su costo máximo ('+c+') es menor que el costo mínimo de esperar ('+w+').';
+}
+function preset(i){
+ [cost.value,delay.value,consent.checked,quota.value,relay.checked]=[[4,7,false,1,false],[4,7,true,1,false],[4,7,false,1,true],[4,6,true,1,false]][i];
+ show();
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>preset(+b.dataset.preset));
+document.querySelector('form').onchange=show;
+preset(0);
+</script>
+</html>

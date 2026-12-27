@@ -1,0 +1,29 @@
+[
+  {
+    "actions": {
+      "base": "wait",
+      "candidate": "status",
+      "reinforced": "status",
+      "simple": "status"
+    },
+    "conflict": "agreement"
+  },
+  {
+    "actions": {
+      "base": "wait",
+      "candidate": "status",
+      "reinforced": "status",
+      "simple": "status"
+    },
+    "conflict": "object"
+  },
+  {
+    "actions": {
+      "base": "wait",
+      "candidate": "status",
+      "reinforced": "status",
+      "simple": "status"
+    },
+    "conflict": "repair"
+  }
+]

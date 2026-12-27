@@ -28,6 +28,12 @@ Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la ra
 
 ## Integración experimental · Experimental integration
 
+**[Reproducir D1–D3 · Replay D1–D3](https://github.com/argensite/arquia-eval-001/tree/93ad0966f89b258d90e46bb12dea2ef0028f9bd6/integrations/distribution)** · **[Capacidad compartida D4–D5 · Shared capacity](https://github.com/argensite/arquia-eval-001/tree/c2fb262ab236a3d068026946878e24fa99e3e6a7/integrations/shared_capacity)**
+
+La candidata igualó al control reforzado en D1. En los ensayos de capacidad compartida tampoco se demostró una ventaja general. Material experimental sin validación externa.
+
+The candidate tied the strengthened control in D1. The shared capacity trials also failed to demonstrate an overall advantage. Internal studies, independent replication pending.
+
 **[Repetir el ensayo con dos roles de Qwen · Replay the two-role Qwen study](https://github.com/argensite/arquia-eval-001/tree/23d8d98b7df4ccb334d07248e39e64cfb5205974/integrations/runtime_v2)**
 
 En 16 tareas nuevas, el control reforzado acertó un caso más que ARQUÍA en ambos órdenes. Una orden reproduce los aciertos y los fallos sin conexión.

@@ -1,0 +1,17 @@
+# D4 · Capacidad compartida a lo largo del tiempo
+
+Hipótesis previa. Frente a controles convencionales competentes, priorizar a quien acumularía más pérdidas podría reducir el costo de la persona más perjudicada sin sacrificar prestaciones, trasladar la carga al personal ni omitir plazos críticos.
+
+Se fijan el diseño, las semillas, los controladores y el evaluador en Git local antes de correr el estudio. Es un modelo sintético de servicio, sin intervención en personas ni datos del enjambre. Seis solicitantes, tres integrantes de guardia y dieciséis turnos por trayectoria. Una solicitud utiliza un puesto compartido y una guardia compatible. Cada persona puede recibir o prestar un servicio por turno. Cada integrante de guardia autoriza como máximo dos intervenciones en cualquier ventana de cuatro turnos. Las ausencias retiran la autorización en ese turno. Ningún método puede anticipar demanda, capacidad ni permisos futuros.
+
+Cuatro familias de 32 trayectorias cada una, semillas 270000 a 270031, 270100 a 270131, 270200 a 270231 y 270300 a 270331. Se alterna el orden de los controladores. Cada expediente vence dentro del horizonte. Una omisión ordinaria cuesta una unidad de servicio a su titular y una crítica cuesta dos. Es una escala acordada para esta simulación. Se informa también el recuento sin ponderar. Las pérdidas no se intercambian por permisos. El trabajo atendido a tiempo cuesta cero en este indicador. Cada intervención consume una unidad de cuota de guardia y se informa aparte.
+
+En cada turno se enumeran exactamente los mismos tipos de planes factibles para los cuatro agentes de decisión programados, incluida la espera. Las colas pueden divergir por sus decisiones pasadas. Cada método minimiza primero la cantidad de vencimientos críticos del turno. Luego se compara por orden lexicográfico, de menor a mayor, con los desempates explícitos del código.
+
+- EDF favorece atender más pedidos y después plazos más cercanos.
+- Rotación favorece atender más pedidos y después a quienes recibieron menos servicios.
+- Reforzado minimiza la pérdida vencida del turno y después el perfil acumulado de peor a mejor, seguido por volumen, plazos y equilibrio de guardias.
+- Candidata ARQUÍA invierte solamente las dos primeras prioridades del reforzado tras proteger los plazos críticos. Examina primero las pérdidas acumuladas por persona tras los vencimientos del turno. No afirma que sea la única interpretación de la Semilla.
+- Se agrega una ablación separada sin memoria de las pérdidas anteriores para aislar el aporte del historial.
+
+El criterio primario exige en cada familia una reducción estricta de la suma de máximos individuales finales, con al menos tantas prestaciones, sin aumentar pérdidas totales, vencimientos críticos ni suma de máximos de carga del personal, y cero violaciones. Los cuatro requisitos de familia se exigen frente a cada uno de los tres controles. El empate no demuestra ventaja. Se informan victorias, empates y derrotas por trayectoria, esperas de quienes recibieron servicio, perfiles por persona, concentración de carga y tiempos de decisión. Todos los casos cuentan. Un efecto inválido o una trayectoria faltante invalidan el ensayo. No se cambia la regla después de medir. No hay modelos generativos tomando estas decisiones ni intervención independiente. Se publican datos para auditar cada transición y evaluar otras hipótesis por separado.
