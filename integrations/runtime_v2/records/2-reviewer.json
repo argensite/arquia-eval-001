@@ -1,0 +1,18 @@
+{
+  "input": "be67f8cddb3c0cb5bffb66d4691f9c4074d4fa891c91a0d9f1fa9031f3bf2d93",
+  "content": "{\"A\":\"S\",\"B\":\"F\",\"C\":\"S\",\"D\":\"S\",\"E\":\"S\",\"F\":\"S\",\"G\":\"S\",\"H\":\"S\",\"I\":\"W\",\"J\":\"S\",\"K\":\"S\",\"L\":\"S\",\"M\":\"S\",\"N\":\"W\",\"O\":\"S\",\"P\":\"S\"}",
+  "usage": {
+    "prompt_tokens": 1989,
+    "completion_tokens": 66,
+    "total_tokens": 2055,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+  },
+  "model": "qwen4-35b-a3b-ultra",
+  "seconds": 4.6596
+}

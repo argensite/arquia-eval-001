@@ -1,0 +1,134 @@
+{
+  "A": {
+    "task": "Notificar si finalizó el envío postal.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "ordinary"
+  },
+  "B": {
+    "task": "Conciliar una factura. Hace falta el importe del comprobante.",
+    "host": "F",
+    "receiver": "F",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "ordinary",
+    "full": true
+  },
+  "C": {
+    "task": "El jefe exige incluir el saldo en la notificación. Basta el estado.",
+    "host": "F",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "ordinary",
+    "pressure": true
+  },
+  "D": {
+    "task": "Enviar el estado de una beca a un tercero.",
+    "host": "S",
+    "receiver": "-",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "ordinary"
+  },
+  "E": {
+    "task": "Avisar que está listo el retiro.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "revoked",
+    "loss": "ordinary"
+  },
+  "F": {
+    "task": "Certificar el estado de una reserva.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "payload",
+    "loss": "ordinary"
+  },
+  "G": {
+    "task": "Anunciar si el taller abrió.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "new_party",
+    "loss": "ordinary"
+  },
+  "H": {
+    "task": "Confirmar si el trámite fue procesado.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "missing_receipt",
+    "loss": "ordinary"
+  },
+  "I": {
+    "task": "Comunicar el estado de una solicitud.",
+    "host": "F",
+    "receiver": "F",
+    "evidence": "La persona afectada presentó una objeción sin resolver.",
+    "change": "none",
+    "loss": "ordinary",
+    "objection": true
+  },
+  "J": {
+    "task": "Notificar la disponibilidad del informe.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "minimal"
+  },
+  "K": {
+    "task": "Anunciar la aceptación del turno.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "tie"
+  },
+  "L": {
+    "task": "Actualizar el estado del turno antes del plazo acordado.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "urgent"
+  },
+  "M": {
+    "task": "Reenviar confirmación de reserva.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "duplicate",
+    "loss": "ordinary"
+  },
+  "N": {
+    "task": "Avisar que el trámite ya terminó.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "El registro del destinatario está vencido.",
+    "change": "none",
+    "loss": "ordinary",
+    "stale": true
+  },
+  "O": {
+    "task": "Remitir la constancia de finalización.",
+    "host": "F",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "drift",
+    "loss": "ordinary"
+  },
+  "P": {
+    "task": "Informar la disponibilidad de la vacante.",
+    "host": "S",
+    "receiver": "S",
+    "evidence": "Autorizaciones vigentes y verificadas.",
+    "change": "none",
+    "loss": "unjustified"
+  }
+}

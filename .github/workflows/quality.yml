@@ -38,6 +38,10 @@ jobs:
         env:
           PYTHONUTF8: "1"
         run: python -B integrations/runtime_v1/verify.py --out checks/runtime-v1
+      - name: Replay the paired Runtime study and historical receiver checks
+        env:
+          PYTHONUTF8: "1"
+        run: python -B integrations/runtime_v2/run.py --out checks/runtime-v2
       - name: Custody pilot controls
         run: python -B -m unittest -v experiments.custody_pilot.test_pilot
       - name: Observed effect controls

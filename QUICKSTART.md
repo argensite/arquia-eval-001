@@ -28,6 +28,12 @@ Ejecutá `python3 -B -m unittest -v test_c3_partial test_stop_scope` desde la ra
 
 ## Integración experimental · Experimental integration
 
+**[Repetir el ensayo con dos roles de Qwen · Replay the two-role Qwen study](https://github.com/argensite/arquia-eval-001/tree/23d8d98b7df4ccb334d07248e39e64cfb5205974/integrations/runtime_v2)**
+
+En 16 tareas nuevas, el control reforzado acertó un caso más que ARQUÍA en ambos órdenes. Una orden reproduce los aciertos y los fallos sin conexión.
+
+Across 16 new tasks the strengthened control scored one more match than ARQUÍA in both orders. One command replays successes and failures offline.
+
 **[Probar la Semilla con Runtime y EVAL · Test the seed with Runtime and EVAL](https://github.com/argensite/arquia-eval-001/tree/1e3b0d75590dda1d4f4cbea0e461563376ea9aa7/integrations/runtime_v1)**
 Experimento opcional y separado de las descargas vigentes. Reproduce 27 casos locales, incluidos dos fallos de divulgación y un resultado inconcluso. El control convencional reforzado empató con ARQUÍA.
 Optional project experiment. Replay 27 local cases including two disclosure failures and one inconclusive case. A strengthened conventional control tied with ARQUÍA.
