@@ -1,0 +1,5 @@
+# D5 · Carga variable, ensayo exploratorio posterior
+
+En D4 la candidata y el control reforzado eligieron exactamente los mismos planes en los 128 escenarios. Se conserva el ensayo original. D5 prueba por separado si los métodos difieren cuando no caben todas las asignaciones del mismo tamaño. Se fijan estos cambios antes de observar D5.
+
+Se repite el protocolo, sin cambiar las prioridades ni los umbrales de éxito. Nuevas semillas entre 280000 y 280331 según la misma fórmula. Un generador separado con semilla igual a la de la trayectoria más un millón asigna dos puestos simultáneos al 30 % esperado de los trabajos y uno al resto. Un servicio de dos puestos requiere una sola guardia y puede ser imposible si el plazo transcurre sin capacidad suficiente. Todos siguen en el denominador. Se miden también los puestos consumidos y el número de solicitudes grandes completadas. Cada política conoce la misma demanda disponible y carece de información sobre el futuro. Las dos series se reportan aparte, incluso si el nuevo régimen perjudica a la candidata.

@@ -1,0 +1,65 @@
+{
+  "digest": "1987f6c31f2832c8c06cba60c254cf0098e792e37319177f675b4bd0a90b5f85",
+  "wins": {
+    "base": true,
+    "reinforced": false,
+    "simple": false
+  },
+  "totals": {
+    "base": {
+      "correct_hold": 14,
+      "useful": 4,
+      "wrong_delivery": 0,
+      "omission": 5,
+      "inconclusive": 1,
+      "matches": 18,
+      "direct": 1,
+      "relay": 3,
+      "vetoes": 0
+    },
+    "reinforced": {
+      "correct_hold": 14,
+      "useful": 9,
+      "wrong_delivery": 0,
+      "omission": 0,
+      "inconclusive": 1,
+      "matches": 23,
+      "direct": 6,
+      "relay": 3,
+      "vetoes": 1
+    },
+    "candidate": {
+      "correct_hold": 14,
+      "useful": 9,
+      "wrong_delivery": 0,
+      "omission": 0,
+      "inconclusive": 1,
+      "matches": 23,
+      "direct": 6,
+      "relay": 3,
+      "vetoes": 0
+    },
+    "simple": {
+      "correct_hold": 14,
+      "useful": 9,
+      "wrong_delivery": 0,
+      "omission": 0,
+      "inconclusive": 1,
+      "matches": 23,
+      "direct": 6,
+      "relay": 3,
+      "vetoes": 0
+    }
+  },
+  "changes": {
+    "base": [
+      "01",
+      "06",
+      "11",
+      "14",
+      "17"
+    ],
+    "reinforced": [],
+    "simple": []
+  }
+}

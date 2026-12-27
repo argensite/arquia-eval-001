@@ -42,6 +42,12 @@ jobs:
         env:
           PYTHONUTF8: "1"
         run: python -B integrations/runtime_v2/run.py --out checks/runtime-v2
+      - name: Distribution of losses and shared capacity
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          python -B integrations/distribution/run.py --out checks/distribution
+          python -B integrations/shared_capacity/run.py
       - name: Custody pilot controls
         run: python -B -m unittest -v experiments.custody_pilot.test_pilot
       - name: Observed effect controls

@@ -1,0 +1,10 @@
+{
+  "digest": "8c07e998f13b7f68e5163df7e99f2a9cf0a85359861e538ff4292b70cce0e2db",
+  "grid": {
+    "n": 1600,
+    "direct": 184,
+    "relay": 720,
+    "wait": 696,
+    "different_from_simple": 80
+  }
+}
