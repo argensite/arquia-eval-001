@@ -48,6 +48,7 @@ jobs:
         run: |
           python -B integrations/distribution/run.py --out checks/distribution
           python -B integrations/shared_capacity/run.py
+          python -B integrations/shared_capacity/replay_planning.py
       - name: Custody pilot controls
         run: python -B -m unittest -v experiments.custody_pilot.test_pilot
       - name: Observed effect controls
