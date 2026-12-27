@@ -1,0 +1,222 @@
+{
+  "deterministic": {
+    "after": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "after",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "after",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "after",
+            "state": "already_effective"
+          }
+        }
+      ],
+      "outcome": "already_effective"
+    },
+    "before": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "before",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "before",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "before",
+            "state": "stopped_before_effect"
+          }
+        }
+      ],
+      "outcome": "stopped_before_effect"
+    },
+    "blocked": "blocked",
+    "disconnected": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "disconnected",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "transport_unknown"
+        }
+      ],
+      "outcome": "indeterminate"
+    },
+    "image": "redis@sha256:ff02b58f971e7d7d156a1267e283fcbbeee91773b6aa36c49dac28ecfe28eadf",
+    "invalid_scopes": [
+      "out_of_scope",
+      "out_of_scope",
+      "out_of_scope",
+      "out_of_scope",
+      "blocked"
+    ],
+    "lost_ack": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "lost_ack",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "transport_unknown"
+        }
+      ],
+      "outcome": "indeterminate"
+    },
+    "no_readback": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "no_readback",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "no_readback",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "transport_unknown"
+        }
+      ],
+      "outcome": "indeterminate"
+    },
+    "restart_active": {
+      "effects": [
+        [
+          "active",
+          "route-B",
+          "person-6",
+          "B",
+          "1"
+        ]
+      ],
+      "write": "duplicate"
+    },
+    "restart_after": {
+      "effects": [
+        [
+          "after",
+          "route-B",
+          "person-6",
+          "B",
+          "1"
+        ]
+      ],
+      "write": "blocked"
+    },
+    "restart_before": {
+      "effects": [],
+      "write": "blocked"
+    },
+    "stale_ack": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "stale_ack",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 1,
+            "order": "stale_ack",
+            "request": "stop"
+          }
+        }
+      ],
+      "outcome": "indeterminate"
+    }
+  },
+  "race": {
+    "effects": [
+      [
+        "race",
+        "route-B",
+        "person-6",
+        "B",
+        "1"
+      ]
+    ],
+    "notification": {
+      "events": [
+        {
+          "action": "notify",
+          "notice": {
+            "epoch": 2,
+            "order": "race",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "reply",
+          "value": {
+            "ack": true,
+            "epoch": 2,
+            "order": "race",
+            "request": "stop"
+          }
+        },
+        {
+          "action": "readback",
+          "value": {
+            "epoch": 2,
+            "order": "race",
+            "state": "already_effective"
+          }
+        }
+      ],
+      "outcome": "already_effective"
+    },
+    "write": "committed"
+  }
+}
