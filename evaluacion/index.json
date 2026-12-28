@@ -3385,6 +3385,44 @@
           "discrepancies": 0
         },
         "scope": "Favorable for consistency of the recorded table and JSON only. Partial AUDIT-ORDER (experimental ARQUÍA-SEED-001 sections 6, 7 and 9). No third-party code executed. Repeatability, negative controls and batch reliability remain unverified. No seed, agent behavior, authorization or wider framework evaluation."
+      },
+      "export_timing_followup": {
+        "date": "2026-12-28",
+        "source_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20815716",
+        "proposal_url": "https://github.com/a2aproject/A2A/discussions/2434#discussioncomment-20810950",
+        "source_commit": "96331457212ca2bef2ff0bd3e36e57f2b365bea4",
+        "report_url": "https://github.com/hdxdfff/agent-link-community/blob/96331457212ca2bef2ff0bd3e36e57f2b365bea4/python/observations/EXPORT-TIMING.md",
+        "output_urls": [
+          "https://github.com/hdxdfff/agent-link-community/blob/96331457212ca2bef2ff0bd3e36e57f2b365bea4/python/observations/freshness-browser.json",
+          "https://github.com/hdxdfff/agent-link-community/blob/96331457212ca2bef2ff0bd3e36e57f2b365bea4/python/observations/freshness-windows.json"
+        ],
+        "proposed_by": "José María Garbini (timing control)",
+        "reported_by": "Wenhu Wang (hdxdfff, Agent Link). One operator, AI-assisted, synthetic offline fixture.",
+        "method": "Export confirmed zero (A), unavailable (B), then confirmed zero (C). Vary delivery across all six permutations. Match each download to its original click by the recorded Blob URL digest and check byte digest and length. A and C share the same 320-byte content.",
+        "project_check": {
+          "sha256": {
+            "EXPORT-TIMING.md": "f032121adac6970b0dc1a3e9d4ed5161a24b91ff1dd15a21ae307921b12d3633",
+            "reference-browser.json": "2a431cdc7b0c2fb151d3c380f5fd8e31ba81e3d30b5f5bac13e407dd198b7210",
+            "freshness-browser.json": "5bf66d9fde095d7b7fd5c6a9eb272f9482f35b196d7bc3c3844c3c18599e5c3c",
+            "freshness-windows.json": "9f86ba7c035c4842cc0a53c031c9ea548dfb5fb99c9b00143c057d2513cd64b8"
+          },
+          "method": "Recomputed all 15 equal pairs in the earlier log and checked the recorded mappings, unique click IDs and URL digests across both captures, delivery orders and decisions. No third-party code executed or browser rerun.",
+          "environments": [
+            "Ubuntu WSL / Chromium 159.0.8154.6",
+            "Windows / Chromium 147.0.7727.15"
+          ],
+          "per_capture": {
+            "orders": 6,
+            "downloads": 18,
+            "matching_final_content": 12,
+            "bound_to_final_click": 6,
+            "unknown_without_pairing": 18,
+            "first_matching_file_errors": 3,
+            "last_matching_file_errors": 3
+          },
+          "discrepancies": 0
+        },
+        "scope": "Partial AUDIT-ORDER evidence. Trust in the capture log is required. The earlier log cannot establish which click produced each download. No deployed browser fault demonstrated. No ARQUÍA behavior tested or additional EVAL reproduction counted."
       }
     },
     {
